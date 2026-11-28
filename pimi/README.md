@@ -2,6 +2,8 @@
 
 Pimi is my studio sidekick: a desktop app that runs my short-form video pipeline. It finds topics, writes the scripts, edits the reels and prepares the post, and I press buttons instead of typing into a chat.
 
+![The pipeline board in Pimi: every reel as a frame, grouped by what it needs next](media/web/app-01-pipeline.webp)
+
 Under the hood it is a UI in front of Claude Code. Every button hands Claude Code the same request I used to type, with the same skills, memory and tools on my PC, and the screens are drawn from the files that work already produces. Inside the app the assistant goes by Pimi, powered by Claude.
 
 It is a personal tool, built for one person and one pipeline (the NicoRudu.AI reels). It runs on my own Claude Code login, on my own machine.
@@ -41,6 +43,12 @@ So the process stayed exactly where it was, in a Claude Code skill, and Pimi bec
 | **Activity** | | Every run, with its full thread. Reply in a thread to carry it on. |
 
 Approvals and questions show up in the thread panel and as a banner, and the run waits until I answer.
+
+One reel, three of its steps:
+
+| Script | Finish | Post |
+|---|---|---|
+| ![The Script step: the text to paste into HeyGen, and what is on screen in each beat](media/web/app-02-script.webp) | ![The Finish step: one frame per beat, as checked before rendering, and the finished video](media/web/app-03-finish.webp) | ![The Post step: the caption, the thumbnail with its two lines, and the finished reel](media/web/app-04-post.webp) |
 
 ## Pimi, the mascot
 
@@ -110,6 +118,7 @@ Double-click **Pimi** on the Desktop or in the Start menu. It opens in its own w
 
 - **Server changes** (`server/*.mjs`) need a restart: Settings → Quit, then the shortcut. **UI changes** (`web/`) only need the window reloaded with Ctrl+R.
 - **Check the UI:** `node tools/shot.mjs <name> <route>` saves a full-resolution screenshot to `data/shots/` using the installed Chrome. It starts no Claude job, so it costs no usage. Options are at the top of the file.
+- **The screenshots on this page** are made the same way (1440 px wide), then saved as WebP in `media/web/` with `ffmpeg -i <shot>.png -quality 88 media/web/app-NN-<screen>.webp`. Retake them when a screen changes.
 - **Brand assets:** the artwork as supplied is in `brand/source/`. `tools/brand.py` traces the logo and cuts out the mascot poses; `tools/brand-assets.mjs` rebuilds `web/app/brand.js` and the icons.
 - **Live runs cost Claude usage.** One research run or one script run used roughly 6–7% of a 5-hour window when measured. Test the UI with screenshots, and real jobs sparingly.
 - **Changing the process:** edit the reel skill, not the app. Touch `server/prompts.mjs` only if a button should ask for something different, and `server/milestones.mjs` if a step in the skill gets a new command.

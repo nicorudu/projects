@@ -4,6 +4,10 @@ Newest first. Each entry covers what changed, why, and links to its docs.
 
 ---
 
+## 2026-11-28 — Screenshots of the app
+- The README and the site data now show the app itself: the pipeline board, and the Script, Finish and Post steps of one reel.
+- They are taken from the running app with `tools/shot.mjs` and saved as WebP in `media/web/`. Retake them when a screen changes.
+
 ## 2026-11-28 — The window shows the right icon
 - **What was wrong.** After the rename, the title bar and the taskbar still showed the old green icon, although every icon file was the new one. The app window is an Edge window, and Edge remembers a window's icon by its address for days.
 - **The fix.** The server now adds a stamp of the icon file to the icon links in the page and in the manifest. A new logo gets a new address, so it shows up the next time the window loads.

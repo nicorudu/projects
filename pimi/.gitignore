@@ -1,0 +1,20 @@
+# Dependencies (npm install restores them)
+node_modules/
+
+# Local only: settings, run history, research results, poster frames, screenshots
+data/
+
+# Rebuilt on demand by tools/brand.py
+brand/out/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Secrets (the app has none; never commit any)
+.env
+.env.*
+
+# OS
+Thumbs.db
+.DS_Store

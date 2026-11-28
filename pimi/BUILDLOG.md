@@ -1,0 +1,33 @@
+# Build log — Pimi
+
+Newest first. Each entry covers what changed, why, and links to its docs.
+
+---
+
+## 2026-11-28 — Saved to GitHub, tools and source art moved into the project
+- **Two homes.** A private repo holds the working copy; this folder in the portfolio repo is a snapshot of it.
+- **Nothing left in temp folders.** The logo and mascot artwork as supplied is in `brand/source/`. The scripts that build the assets (`tools/brand.py`, `tools/brand-assets.mjs`) and take UI screenshots (`tools/shot.mjs`) are in `tools/`.
+- **The logo is now rebuilt straight from the source files**, which gives a cleaner trace than the first pass. Rebuilding from source reproduces exactly what the app uses.
+- Next: the first real "finish a reel" run through the app. See the [handoff](HANDOFF.md).
+
+## 2026-11-28 — Renamed to Pimi: new look, logo, mascot and persona
+- **Name.** Content Machine became Pimi everywhere: window, launcher, shortcuts, folder.
+- **Persona.** Inside the app the assistant goes by Pimi, powered by Claude. Asked who it was, it answered: "I'm Pimi, your studio sidekick, powered by Claude and running through Claude Code on your PC." Labels that describe the real engine (sign-in, usage, model) still say Claude.
+- **Look.** Midnight workspace, slate panels, electric coral for Pimi and the next action, soft white for words. Three state colours on top: mint for done, amber for "needs you", and a pinker red for errors so a failure never reads as the brand coral. Headings moved to Poppins, which matches the round shapes of the wordmark. Reel frames keep their own ivory and green, because they are content, not chrome.
+- **Logo.** The supplied artwork was traced into vector paths, so the twin-arch mark and the wordmark stay sharp at any size. The app icon is the mark on a midnight tile.
+- **Mascot.** Three poses, one job each: magnifying glass while research runs, clapperboard when a script is ready to film, wink and thumbs-up when a reel is ready to post. The dark outline and arms vanish on midnight, so each pose got a soft-white sticker edge.
+- **Pimi's eyes.** The two dots of the logo are the activity signal: they look around while a job runs, look up when Pimi needs me, and wink when it is done.
+- **An open window now reloads itself** when the app restarts after an update.
+- Details: [design system](DESIGN.md).
+
+## 2026-11-28 — First version works end to end (as "Content Machine")
+- **The decision: a standalone local app, not a hosted page.** A hosted page can't run FFmpeg, HyperFrames, the research scripts or the DM tool on my machine. A local app that drives Claude Code keeps all of it, with the same skill, memory and sign-in as the chats.
+- **The process was not rewritten.** Each button sends the request I would have typed. The only addition is where to put a result a screen needs (the ranked topics as a small JSON file).
+- **Built:** a pipeline board of 9:16 frames grouped by what's next; Topics (research, pick, script several at once, or start from my own idea, a reference video or the idea shelf); a page per reel with Script → Record → Finish → Post; a live thread panel with approvals and questions answered in place; an ask box on every page; House style; Settings with a health check.
+- **Progress without asking for it.** The checklists tick by watching the commands the skill already runs, so a step that never happened stays unticked.
+- **Tested live through the app:**
+  - Topic research: 5 ranked topics with evidence, keywords and cautions. It flagged overlap with two existing reels on its own.
+  - Scripting: the top topic became a full reel (133 words, 8 beats, 5 real screenshots, DM guide, caption, index row). It dropped a claim it couldn't verify.
+  - The mechanics: approvals, questions, stop, a follow-up in a finished thread, background tasks (how renders run), uploads, the desktop launcher.
+- **Not tested:** finishing a reel from a HeyGen export, and the keyword-DM buttons.
+- **Measured:** loading every connector made each run start about four times heavier on usage, so the default loads the pipeline's tools only.

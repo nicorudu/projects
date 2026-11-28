@@ -1,0 +1,31 @@
+{
+  "slug": "pimi",
+  "title": "Pimi",
+  "tagline": "A studio sidekick for my short videos: one desktop app that finds topics, writes the scripts, edits the reels and gets the post ready.",
+  "status": "build",
+  "status_text": "Building: first version runs my real pipeline; topic research and scripting tested, finishing a reel through the app is next",
+  "updated": "2026-11-28",
+  "tags": "Claude Code, Claude Agent SDK, Node.js, Preact, HyperFrames, FFmpeg",
+  "hero": "media/web/pimi-01-brand.webp",
+  "hero_alt": "The Pimi logo, a coral twin-arch mark beside the wordmark, above the mascot in three poses: looking through a magnifying glass, raising a clapperboard, and giving a wink and a thumbs-up",
+  "repo": "https://github.com/nicorudu/projects/tree/main/pimi",
+  "timeline": [
+    {
+      "date": "2026-11-28",
+      "title": "It has a name, a face and a colour",
+      "summary": "Content Machine became Pimi. The two dots of the logo are the mascot's eyes, and in the app they are the activity light: they look around while a job runs and wink when it is done. Each of the three poses has one job: finding topics, script ready to film, reel ready to post.",
+      "images": [
+        {
+          "src": "media/web/pimi-01-brand.webp",
+          "alt": "The Pimi logo above the mascot in its three poses"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "title": "My video pipeline gets a control room",
+      "summary": "I had been running the whole pipeline as one long chat with Claude Code. Now it is an app: every reel is a frame on a board, each one walks Script, Record, Finish and Post, and I can watch the work and answer when it needs me. The process did not change. The app only sends the requests I used to type.",
+      "images": []
+    }
+  ]
+}

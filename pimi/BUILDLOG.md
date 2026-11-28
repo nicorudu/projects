@@ -4,6 +4,12 @@ Newest first. Each entry covers what changed, why, and links to its docs.
 
 ---
 
+## 2026-11-28 — Thumbnails: every reel gets its cover
+- **Why.** The profile grid is the shop window. The covers used to be whatever frame the video opened on; now every reel gets the same kind of cover: my face, the tool's logo, two short lines.
+- **In the process, not in the app.** The reel skill has a new step after the caption. It writes two lines, the name on top and two icons into the reel's data file, and one script in the reel template draws the cover. The script uses the browser already on the PC, so nothing new is installed.
+- **In the app.** The Post step shows the thumbnail next to what it says, with a button to reveal the file and a box to say what should change. The scripting checklist ticks "Make the thumbnail" when it sees the script run. As always, the app only sends the request and the skill does the work.
+- **Checked:** the script itself (covers for fifteen reels, and a sheet that shows them the way the grid will), the new checklist steps, and the Post screen. **Not tested:** asking for a thumbnail through the app, because a live run costs usage.
+
 ## 2026-11-28 — Saved to GitHub, tools and source art moved into the project
 - **Two homes.** A private repo holds the working copy; this folder in the portfolio repo is a snapshot of it.
 - **Nothing left in temp folders.** The logo and mascot artwork as supplied is in `brand/source/`. The scripts that build the assets (`tools/brand.py`, `tools/brand-assets.mjs`) and take UI screenshots (`tools/shot.mjs`) are in `tools/`.

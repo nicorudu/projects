@@ -4,6 +4,17 @@ Newest first. Each entry covers what changed, why, and links to its docs.
 
 ---
 
+## 2026-11-28 — The first reel finished through the app
+- **It worked end to end.** One reel went from a HeyGen export to "Ready to post" in 19 minutes with no question to me: import, transcript, timing, build, check, frame review, render, loudness, keyword DM, thumbnail to my phone folder, index.
+- **A surprise it handled itself.** The export had white bars instead of black, so the first import kept the bars and made no cut-out. The run noticed it in the frames, taught the import script to look for bars on the inverted picture too, and imported again.
+- **What the run showed, fixed the same day:**
+  - The Finish step showed no frame review when a review was split into two contact sheets.
+  - Three checklist lines were off: transcript and timing stayed unticked when done with a script, and the keyword DM ticked on a mere listing. Replaying the real run through the new rules ticks every line at the right moment.
+  - The Finish button said "About five minutes". It now says 15.
+  - Reels scripted earlier still carried the old import script. They have the fixed one now, and the skill checks for it before importing.
+  - The skill allowed 1,000 characters for the DM; the DM tool refuses more than 640 with a button.
+- **Known limit:** a checklist line ticks when its command starts, so render and loudness can show as done while the render is still running in the background.
+
 ## 2026-11-28 — A bigger logo in the icon, the pipeline as the site picture, one more tick
 - **Icon.** The mark now fills 80% of its tile instead of 66%, so it reads at taskbar and title-bar size. `tools/brand-assets.mjs` rebuilt the icon files. The window picked the new icon up by itself (the stamp from the entry below), and the shortcuts were refreshed.
 - **Site.** The main picture for Pimi in `showcase.json` is now the pipeline board instead of the logo card.

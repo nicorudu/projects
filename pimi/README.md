@@ -19,8 +19,8 @@ So the process stayed exactly where it was, in a Claude Code skill, and Pimi bec
 | Area | State |
 |---|---|
 | App | First version runs my real pipeline ([build log](BUILDLOG.md)) |
-| Tested live | Topic research and scripting, end to end through the app |
-| Not tested yet | Finishing a reel from a HeyGen export through the app; the keyword-DM buttons; asking for a thumbnail |
+| Tested live | Topic research, scripting and finishing a reel, end to end through the app |
+| Not tested yet | The keyword-DM buttons; asking for a thumbnail |
 | Look | Midnight and coral, with the Pimi logo and mascot ([design system](DESIGN.md)) |
 | Platform | Windows 11, Node 20+, Claude Code signed in |
 

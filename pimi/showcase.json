@@ -12,6 +12,12 @@
   "timeline": [
     {
       "date": "2026-11-28",
+      "title": "Every reel gets its cover",
+      "summary": "The pipeline has a new step: a thumbnail for the profile grid, with my face, the tool's logo and two short lines. One script draws it from four fields, and the app shows it on the Post step with a box to ask for changes.",
+      "images": []
+    },
+    {
+      "date": "2026-11-28",
       "title": "It has a name, a face and a colour",
       "summary": "Content Machine became Pimi. The two dots of the logo are the mascot's eyes, and in the app they are the activity light: they look around while a job runs and wink when it is done. Each of the three poses has one job: finding topics, script ready to film, reel ready to post.",
       "images": [

@@ -18,7 +18,7 @@ So the process stayed exactly where it was, in a Claude Code skill, and Pimi bec
 |---|---|
 | App | First version runs my real pipeline ([build log](BUILDLOG.md)) |
 | Tested live | Topic research and scripting, end to end through the app |
-| Not tested yet | Finishing a reel from a HeyGen export through the app; the keyword-DM buttons |
+| Not tested yet | Finishing a reel from a HeyGen export through the app; the keyword-DM buttons; asking for a thumbnail |
 | Look | Midnight and coral, with the Pimi logo and mascot ([design system](DESIGN.md)) |
 | Platform | Windows 11, Node 20+, Claude Code signed in |
 
@@ -35,7 +35,7 @@ So the process stayed exactly where it was, in a Claude Code skill, and Pimi bec
 | **Reel → Script** | "Make the hook punchier" | Read and copy the HeyGen text, edit it by hand, or ask for changes. |
 | **Reel → Record** | "Here's the HeyGen video" | Drop the export (or save it in the reel folder), then Finish this reel: Phase 3. |
 | **Reel → Finish** | "My head is cut off in beat 2" | Live progress, the frame review, the final video, and a box for feedback that triggers a fix and re-render. |
-| **Reel → Post** | "Give me a new test code" | Caption, the pre-post checklist, the keyword DM, and Mark as posted. |
+| **Reel → Post** | "Give me a new test code", "change the thumbnail" | Caption, the thumbnail (the cover for the profile grid), the pre-post checklist, the keyword DM, and Mark as posted. |
 | **House style** | "Tweak the look" | The locked reel style, the playbook, the skill itself, and a box for style changes. |
 | **The box at the bottom** | anything else | A free-form request, exactly like a chat. |
 | **Activity** | | Every run, with its full thread. Reply in a thread to carry it on. |

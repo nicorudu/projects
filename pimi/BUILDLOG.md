@@ -4,6 +4,11 @@ Newest first. Each entry covers what changed, why, and links to its docs.
 
 ---
 
+## 2026-11-28 — The window shows the right icon
+- **What was wrong.** After the rename, the title bar and the taskbar still showed the old green icon, although every icon file was the new one. The app window is an Edge window, and Edge remembers a window's icon by its address for days.
+- **The fix.** The server now adds a stamp of the icon file to the icon links in the page and in the manifest. A new logo gets a new address, so it shows up the next time the window loads.
+- **Checked** on the real window: the title bar, the taskbar, and a fresh start from the shortcut. The Desktop and Start-menu shortcuts were already right.
+
 ## 2026-11-28 — Thumbnails: every reel gets its cover
 - **Why.** The profile grid is the shop window. The covers used to be whatever frame the video opened on; now every reel gets the same kind of cover: my face, the tool's logo, two short lines.
 - **In the process, not in the app.** The reel skill has a new step after the caption. It writes two lines, the name on top and two icons into the reel's data file, and one script in the reel template draws the cover. The script uses the browser already on the PC, so nothing new is installed.

@@ -4,6 +4,11 @@ Newest first. Each entry covers what changed, why, and links to its docs.
 
 ---
 
+## 2026-11-28 — A bigger logo in the icon, the pipeline as the site picture, one more tick
+- **Icon.** The mark now fills 80% of its tile instead of 66%, so it reads at taskbar and title-bar size. `tools/brand-assets.mjs` rebuilt the icon files. The window picked the new icon up by itself (the stamp from the entry below), and the shortcuts were refreshed.
+- **Site.** The main picture for Pimi in `showcase.json` is now the pipeline board instead of the logo card.
+- **Finish checklist.** A new line, "Copy the thumbnail to the phone folder", ticks when the skill runs its thumbnail script again after the render. Not seen live yet: no reel has been finished through the app.
+
 ## 2026-11-28 — Screenshots of the app
 - The README and the site data now show the app itself: the pipeline board, and the Script, Finish and Post steps of one reel.
 - They are taken from the running app with `tools/shot.mjs` and saved as WebP in `media/web/`. Retake them when a screen changes.

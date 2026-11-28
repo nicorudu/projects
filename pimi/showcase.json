@@ -6,8 +6,8 @@
   "status_text": "Building: first version runs my real pipeline; topic research and scripting tested, finishing a reel through the app is next",
   "updated": "2026-11-28",
   "tags": "Claude Code, Claude Agent SDK, Node.js, Preact, HyperFrames, FFmpeg",
-  "hero": "media/web/pimi-01-brand.webp",
-  "hero_alt": "The Pimi logo, a coral twin-arch mark beside the wordmark, above the mascot in three poses: looking through a magnifying glass, raising a clapperboard, and giving a wink and a thumbs-up",
+  "hero": "media/web/app-01-pipeline.webp",
+  "hero_alt": "The pipeline board in Pimi: every reel as a frame, grouped by what it needs next, with the Pimi mascot saying five reels are ready to post",
   "repo": "https://github.com/nicorudu/projects/tree/main/pimi",
   "timeline": [
     {

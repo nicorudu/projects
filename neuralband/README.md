@@ -10,10 +10,10 @@ A camera-free wrist controller for the Mac. The first build uses a gyroscope to 
 
 ## Try the bench build
 
-Download the prebuilt Mac app and XIAO firmware from the [v0.1.0 bench prerelease](https://github.com/nicorudu/projects/releases/tag/neuralband-v0.1.0).
+Download the prebuilt Mac app from the [v0.1.0 bench prerelease](https://github.com/nicorudu/projects/releases/tag/neuralband-v0.1.0).
 
 - The [Mac app guide](software/companion-app/README.md) covers keyboard simulation, building from source, and the first cursor test.
-- The [firmware guide](firmware/README.md) covers the Sense board, flashing the prebuilt package, and rebuilding with the pinned Arduino toolchain.
+- The [firmware guide](firmware/README.md) covers the Sense board, building and flashing with the pinned Arduino toolchain, and reusing a local build.
 - The [parts list](hardware/bom/BOM.csv) records the first-stage hardware and the parts we’re evaluating for muscle input.
 
 ## Project files
@@ -28,4 +28,4 @@ Download the prebuilt Mac app and XIAO firmware from the [v0.1.0 bench prereleas
 | [software/companion-app/](software/companion-app/) | Native Swift app and tests |
 | [showcase.json](showcase.json) | Project summary for the portfolio index |
 
-Keep source, reproducible build instructions, and test results in the project. Attach compiled builds to GitHub Releases. Keep any personal muscle-signal recordings local.
+Keep source, reproducible build instructions, and test results in the project. Use GitHub Releases for Mac app builds and keep the current firmware build in the local build folder for repeat flashing. Keep any personal muscle-signal recordings local.

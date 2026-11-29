@@ -18,7 +18,7 @@ Rendered from the three released 3MF meshes. The top row uses the same scale and
 
 Import the 3MF as a model, center it on the plate, and print pocket up using your printer’s PLA preset. Use a **0.4 mm nozzle, 0.2 mm layers, four walls, and 25% infill**. Apply the support setting for the revision above.
 
-PrusaSlicer 2.9.7 generated 75 layers for v0.3, including support and interface layers beneath the curve. CAD checks confirmed that the v0.2 top and mounting geometry were preserved. Printed wrist fit is still pending.
+PrusaSlicer 2.9.7 generated 75 layers for v0.3, including support and interface layers beneath the curve. CAD checks confirmed that the v0.2 top and mounting geometry were preserved. The first v0.3 print held the taped XIAO through three successful wrist-steered puck drops and a Mac pointer test. [Build log](../../BUILDLOG.md)
 
 ## Fit the board
 

@@ -4,7 +4,7 @@
 
 ## Stage 1 bench
 
-- `B1` is the XIAO nRF52840 **Sense**, SKU `102010469`. Its onboard gyroscope supplies the motion data. The board is on order. [Seeed Studio listing](https://www.seeedstudio.com/Seeed-XIAO-BLE-Sense-nRF52840-p-5253.html)
+- `B1` is the XIAO nRF52840 **Sense**, SKU `102010469`. Its onboard gyroscope supplies the motion data. The board was received, flashed, and tested in the v0.3 cradle. [Seeed Studio listing](https://www.seeedstudio.com/Seeed-XIAO-BLE-Sense-nRF52840-p-5253.html)
 - `B2` is a known data-capable USB cable with a USB-C plug at the board. The cable powers the board and carries the serial stream during the bench test. [Seeed getting-started guide](https://wiki.seeedstudio.com/XIAO_BLE/)
 
 ## Stage 2 proposed parts

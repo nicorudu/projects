@@ -3,37 +3,33 @@
   "title": "AI Agent Controller",
   "tagline": "A desk dock and detachable controller for running AI coding agents: glance, flick, approve, speak.",
   "status": "build",
-  "status_text": "Building: first shell on the printer (screen fixed at 55°); dock screens run in a simulator; display test next",
+  "status_text": "Building: first shell ready to print (screen fixed at 55°, weighted so it stays put); dock screens run in a simulator; display test next",
   "updated": "2026-11-29",
   "tags": "ESP32-S3, LVGL, Python, Whisper, Claude Code, CadQuery, 3D printing",
-  "hero": "media/web/rev3b-print-01-front.webp",
-  "hero_alt": "Render of the agent controller: a small screen fixed at a tilt on a ribbed base, with a detachable controller in front that has three large keys and a joystick block",
+  "hero": "media/web/rev3b-print-v02-01-front.webp",
+  "hero_alt": "Render of the agent controller: a small screen fixed at a tilt in a faceted wedge on a ribbed base, with a detachable controller in front that has three large keys and a joystick block",
   "repo": "https://github.com/nicorudu/projects/tree/main/agent-controller",
   "timeline": [
     {
       "date": "2026-11-29",
       "title": "Fixed-tilt screen, and the first printable dock",
-      "summary": "The screen no longer folds: it sits in a wedge at 55°, so everything fits solidly inside and no display pins get bent. The controller still detaches. The dock is now a printable set of five parts that need no supports, checked by the CAD script for fit before printing.",
+      "summary": "The screen no longer folds: it sits in a wedge at 55°, so everything fits solidly inside and no display pins get bent. The controller still detaches. The dock is a printable set of five parts that need no supports, checked by the CAD script before printing. A second pass the same morning gave it crease lines, a leaning back and coin weights low in the front, so a tap on the screen cannot rock it back.",
       "images": [
         {
-          "src": "media/web/rev3b-print-01-front.webp",
-          "alt": "The fixed-tilt dock with the controller in front"
+          "src": "media/web/rev3b-print-v02-01-front.webp",
+          "alt": "The dock, print set v0.2, with the controller in front"
         },
         {
-          "src": "media/web/rev3b-print-02-back.webp",
-          "alt": "The back: a removable panel with speaker slots, and the USB-C slot"
+          "src": "media/web/rev3b-print-v02-02-back.webp",
+          "alt": "The back: a removable panel with speaker slots, and the USB-C slot in the leaning back wall"
         },
         {
-          "src": "media/web/rev3b-print-04-side.webp",
-          "alt": "Side view through the shell: the display at 55 degrees, its wires and the speaker"
+          "src": "media/web/rev3b-print-v02-04-side.webp",
+          "alt": "See-through side view: the display at 55 degrees, the coin stacks in the front and the dock board at the back"
         },
         {
-          "src": "media/web/rev3b-print-03-xray.webp",
+          "src": "media/web/rev3b-print-v02-03-xray.webp",
           "alt": "See-through view of where the parts sit"
-        },
-        {
-          "src": "media/web/rev3b-print-05-plates.webp",
-          "alt": "The printed parts laid out on two build plates"
         }
       ]
     },

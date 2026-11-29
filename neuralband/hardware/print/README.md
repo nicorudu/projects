@@ -1,15 +1,31 @@
-# XIAO Sense bench cradle
+# XIAO Sense cradle revisions
 
-[Download the v0.1 3MF](https://github.com/nicorudu/projects/releases/download/neuralband-hardware-v0.1.0/neuralband-xiao-sense-bench-cradle-v0.1.3mf). This open cradle holds the Seeed XIAO nRF52840 Sense with unsoldered headers and leaves the USB-C port, LEDs, and reset button accessible. The 46 × 40 × 8.4 mm cradle has a 19 mm open USB throat, a rear finger notch, and two slots for an optional strap up to 20 mm wide.
+These cradles hold a bare Seeed XIAO nRF52840 Sense with the headers unsoldered. Each leaves the USB-C port, LEDs, and reset button accessible.
 
-## Print and fit
+## Downloads and print settings
 
-1. Import the 3MF as a model. Center it on the plate with the broad flat face down and the pocket facing up. Start with PLA or PETG, a 0.4 mm nozzle, 0.2 mm layers, four walls, 25% infill, and supports off. Use the normal filament preset for your printer.
-2. Drop the bare board into the pocket with the USB-C connector facing the open end. It should sit on the shallow rim without force. Check that your cable seats fully and that you can reach the reset button.
-3. Secure both PCB edges to the cradle with small pieces of low-tack tape before moving it. Keep the button and components accessible. The optional strap goes through the two long side slots.
+| Revision | 3MF | Design | Supports |
+| --- | --- | --- | --- |
+| v0.3 wrist fit | [Download](https://github.com/nicorudu/projects/releases/download/neuralband-hardware-v0.3.0/neuralband-xiao-sense-wrist-cradle-v0.3.3mf) | The v0.2 top and board seat with a 2 mm curve across the underside. Set the two flat rails on the bed. | Build plate only |
+| v0.2 sculpted | [Download](https://github.com/nicorudu/projects/releases/download/neuralband-hardware-v0.3.0/neuralband-xiao-sense-sculpted-cradle-v0.2.3mf) | Raised, curved grip wings and outboard strap slots, inspired by the [orange concept](../renders/2026-11-29-concepts/01-usb-bench-concept.webp). | Off |
+| v0.1 bench | [Download](https://github.com/nicorudu/projects/releases/download/neuralband-hardware-v0.1.0/neuralband-xiao-sense-bench-cradle-v0.1.3mf) | The original flat-bottom bench cradle. | Off |
 
-The USB bench cradle was checked against the [Seeed mechanical model](https://wiki.seeedstudio.com/XIAO_BLE/#seeed-studio-xiao-nrf52840-sense). The exported mesh sliced in PrusaSlicer 2.9.7 with those geometry settings and supports off. Physical fit and printer tolerances will be checked with the actual board. The muscle-sensing build will get its own housing once the MyoWare stack, battery, and cable are selected.
+Import the 3MF as a model, center it on the plate, and print pocket up using your printer’s PLA preset. Use a **0.4 mm nozzle, 0.2 mm layers, four walls, and 25% infill**. Apply the support setting for the revision above.
 
-## Rebuild the model
+PrusaSlicer 2.9.7 generated 75 layers for v0.3, including support and interface layers beneath the curve. CAD checks confirmed that the v0.2 top and mounting geometry were preserved. Printed wrist fit is still pending.
 
-Run the [CadQuery model](../cad/rev0-bench/cradle.py) with Python 3.12 and the packages `cadquery==2.7.0`, `trimesh==5.2.2`, `lxml==6.2.0`, and `networkx==3.7`. It exports the mesh to this folder's local `.build` directory.
+## Fit the board
+
+1. Remove the v0.3 supports and try the empty cradle against your wrist.
+2. Drop the bare XIAO into the seat with the port facing the open end. Check that your USB-C plug seats and that Reset is reachable.
+3. Secure the PCB edges with two small pieces of low-tack tape. Thread an optional strap up to 20 mm wide through the slots.
+
+## Editable CAD
+
+| Revision | Source |
+| --- | --- |
+| v0.3 | [Wrist-fit cradle](../cad/rev2-wrist-fit/wrist_cradle.py) |
+| v0.2 | [Sculpted cradle](../cad/rev1-sculpted/bench_cradle.py) |
+| v0.1 | [Bench cradle](../cad/rev0-bench/cradle.py) |
+
+Run the matching source with Python 3.12 and `cadquery==2.7.0`, `trimesh==5.2.2`, `lxml==6.2.0`, and `networkx==3.7`. Each script writes a geometry-only 3MF to the local `.build` directory.

@@ -35,3 +35,5 @@ arduino-cli compile --fqbn Seeeduino:mbed:xiaonRF52840Sense \
 ```
 
 Use the same upload command for the resulting package. Continue with the [first live cursor test](../software/companion-app/README.md#first-live-cursor-test).
+
+The [firmware dependency notes](THIRD_PARTY.md) identify the pinned upstream packages and source materials.

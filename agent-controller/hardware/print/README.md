@@ -81,6 +81,29 @@ All from the M2 kit (S2).
 
 With its feet on, the dock sits 1.2 mm higher than a controller without feet. The controller's shell will get the same feet.
 
+### What to check on the first print
+
+| Check | If it's off |
+|---|---|
+| Does the display's board fit between the screen part's side walls, and is its picture area centred in the window? | Tell Claude how far off, and in which direction |
+| Do the dock board's two USB-C sockets sit inside the slot, and does a USB-C plug go in through the leaning wall? | Measure the board and the socket spacing; say if the plug's body hits the wall |
+| Does the 40 mm speaker drop into the ring on the back panel? | Measure the speaker |
+| Do the M2 screws bite in the 1.8 mm holes, and do the inserts press into the 3.1 mm holes? | Say which were loose or too tight |
+| Does the screen part sit flat on the base, with an even groove at the seam? | A photo is enough |
+| Do 8 nickels drop into each pocket, and do the rubber feet fit their recesses? | Say which are tight or loose |
+| Is 55° comfortable at the standing desk? | Say steeper or flatter |
+| With the display, the coins and the feet in and the controller off, tap the top of the screen. Does the dock rock back or slide? | It should not at any normal tap. If it does, say where you pressed |
+
+### Per-part log
+
+| Date | Part | Revision | Orientation / supports | Result | Fix for next print |
+|---|---|---|---|---|---|
+| | Base ring | v0.2 | Deck down, no supports | | |
+| | Screen part | v0.2 | Face down, no supports | | |
+| | Bottom plate | v0.2 | Flat | | |
+| | Back panel | v0.2 | Outside face down | | |
+| | Display tabs × 4 | v0.2 | Flat | | |
+
 ---
 
 ## Print set v0.1 (2026-11-29, replaced by v0.2 the same morning)
@@ -123,29 +146,6 @@ All from the M2 kit (S2).
 5. Dock board: front end into the pocket in the base's front wall, USB-C sockets into the slot at the back.
 6. Speaker into the ring on the back panel. Screw the panel on with four M2 × 8.
 7. Bottom plate last: five M2 × 6.
-
-### What to check on the first print (v0.2)
-
-| Check | If it's off |
-|---|---|
-| Does the display's board fit between the screen part's side walls, and is its picture area centred in the window? | Tell Claude how far off, and in which direction |
-| Do the dock board's two USB-C sockets sit inside the slot, and does a USB-C plug go in through the leaning wall? | Measure the board and the socket spacing; say if the plug's body hits the wall |
-| Does the 40 mm speaker drop into the ring on the back panel? | Measure the speaker |
-| Do the M2 screws bite in the 1.8 mm holes, and do the inserts press into the 3.1 mm holes? | Say which were loose or too tight |
-| Does the screen part sit flat on the base, with an even groove at the seam? | A photo is enough |
-| Do 8 nickels drop into each pocket, and do the rubber feet fit their recesses? | Say which are tight or loose |
-| Is 55° comfortable at the standing desk? | Say steeper or flatter |
-| With the display, the coins and the feet in and the controller off, tap the top of the screen. Does the dock rock back or slide? | It should not at any normal tap. If it does, say where you pressed |
-
-### Per-part log
-
-| Date | Part | Revision | Orientation / supports | Result | Fix for next print |
-|---|---|---|---|---|---|
-| | Base ring | v0.2 | Deck down, no supports | | |
-| | Screen part | v0.2 | Face down, no supports | | |
-| | Bottom plate | v0.2 | Flat | | |
-| | Back panel | v0.2 | Outside face down | | |
-| | Display tabs × 4 | v0.2 | Flat | | |
 
 ---
 

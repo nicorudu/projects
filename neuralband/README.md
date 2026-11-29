@@ -16,6 +16,11 @@ Download the prebuilt Mac app from the [v0.1.0 bench prerelease](https://github.
 - The [firmware guide](firmware/README.md) covers the Sense board, building and flashing with the pinned Arduino toolchain, and reusing a local build.
 - The [parts list](hardware/bom/BOM.csv) records the first-stage hardware and the parts we’re evaluating for muscle input.
 
+## Hardware previews and print files
+
+- [Prototype render gallery](hardware/renders/2026-11-29-concepts/) includes all six concept views and the printable cradle preview.
+- [XIAO Sense bench cradle](hardware/print/README.md) includes the downloadable 3MF, slicer settings, and editable CAD source.
+
 ## Project files
 
 | Path | What it contains |
@@ -28,4 +33,4 @@ Download the prebuilt Mac app from the [v0.1.0 bench prerelease](https://github.
 | [software/companion-app/](software/companion-app/) | Native Swift app and tests |
 | [showcase.json](showcase.json) | Project summary for the portfolio index |
 
-Keep source, reproducible build instructions, and test results in the project. Use GitHub Releases for Mac app builds and keep the current firmware build in the local build folder for repeat flashing. Keep any personal muscle-signal recordings local.
+Keep source, reproducible build instructions, and test results in the project. Use GitHub Releases for Mac app builds and printable hardware files and keep the current firmware build in the local build folder for repeat flashing. Keep any personal muscle-signal recordings local.

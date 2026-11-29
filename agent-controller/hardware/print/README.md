@@ -12,7 +12,7 @@ Printer: Creality Ender 3 Pro (220 × 220 mm bed), sliced in Creality Print. Mat
 | Supports | Off. Every part is designed to print without them. |
 | Orientation | As the 3MF file places it. Don't rotate the parts. |
 
-Print files (`.3mf`) are generated from `hardware/cad/` and are not committed. Rerun the CAD script to make them again.
+Print files (`.3mf`) are generated from `hardware/cad/`; rerunning the CAD script makes them again. The files as sent to Nico are kept in [`files/`](files/), one folder per print set, so what was printed can always be found.
 
 ---
 

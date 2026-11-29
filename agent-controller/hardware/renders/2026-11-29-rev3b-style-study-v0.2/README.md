@@ -22,6 +22,10 @@ What changed against v0.1:
 - A shadow line where the screen part meets the base.
 - **The back leans.** Its top edge stays where it was; its foot is 25 mm further back. The dock is 97 mm deep on the desk (v0.1: 72 mm).
 
+## The reference picture
+
+Not in the repo (its source is unknown). It is described in `HANDOFF.md` §1. In short: a one-piece brushed-silver wedge with a black glass face, crisp small-radius edges, a crease down each side, and a body that flares outward toward the desk. This study took the crease, the bevels and the tight radius; its corner panels angle in where the picture's sides flare out.
+
 ## What became of it
 
 Print set v0.2 is this look made printable: [`../2026-11-29-rev3b-print-v0.2/`](../2026-11-29-rev3b-print-v0.2/).

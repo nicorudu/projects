@@ -79,41 +79,6 @@
     },
     {
       "date": "2026-11-18",
-      "title": "Option: a fixed-tilt screen (rev 3b)",
-      "summary": "A mock-up of a version where the screen never folds: it sits in a rigid wedge at 60°, with the same base and controller. It removes the hinge, the wires that flex across it and the lid magnets, and gives up closing flat. Not chosen: the folding lid stays the plan.",
-      "images": [
-        {
-          "src": "media/web/rev3b-01-compare.webp",
-          "alt": "The folding lid and the fixed tilt side by side"
-        },
-        {
-          "src": "media/web/rev3b-02-tilt-device.webp",
-          "alt": "Fixed tilt, desktop position"
-        },
-        {
-          "src": "media/web/rev3b-03-tilt-xray.webp",
-          "alt": "Fixed tilt, x-ray view"
-        },
-        {
-          "src": "media/web/rev3b-04-tilt-block-swung-out.webp",
-          "alt": "Fixed tilt with the joystick block swung out"
-        },
-        {
-          "src": "media/web/rev3b-05-tilt-back.webp",
-          "alt": "Fixed tilt from behind: sound and air slots, two USB-C sockets"
-        },
-        {
-          "src": "media/web/rev3b-06-tilt-xray-side.webp",
-          "alt": "Fixed tilt, x-ray from the right side"
-        },
-        {
-          "src": "media/web/rev3b-07-tilt-exploded.webp",
-          "alt": "Fixed tilt base and screen housing, exploded"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
       "title": "Rev 3: the joystick block pivots",
       "summary": "A full re-check of the reference product. The joystick block now swings out 90° under your thumb, the keys became large plates, and the plan and blueprint were rebuilt around that. A 3D concept model places every part and checks that nothing collides.",
       "images": [
@@ -152,6 +117,41 @@
         {
           "src": "media/web/rev3-09-controller-off-dock.webp",
           "alt": "Concept render: the controller lifted off the dock, with its magnets and spring contacts"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Option: a fixed-tilt screen (rev 3b)",
+      "summary": "A mock-up of a version where the screen never folds: it sits in a rigid wedge at 60°, with the same base and controller. It removes the hinge, the wires that flex across it and the lid magnets, and gives up closing flat. Not chosen: the folding lid stays the plan.",
+      "images": [
+        {
+          "src": "media/web/rev3b-01-compare.webp",
+          "alt": "The folding lid and the fixed tilt side by side"
+        },
+        {
+          "src": "media/web/rev3b-02-tilt-device.webp",
+          "alt": "Fixed tilt, desktop position"
+        },
+        {
+          "src": "media/web/rev3b-03-tilt-xray.webp",
+          "alt": "Fixed tilt, x-ray view"
+        },
+        {
+          "src": "media/web/rev3b-04-tilt-block-swung-out.webp",
+          "alt": "Fixed tilt with the joystick block swung out"
+        },
+        {
+          "src": "media/web/rev3b-05-tilt-back.webp",
+          "alt": "Fixed tilt from behind: sound and air slots, two USB-C sockets"
+        },
+        {
+          "src": "media/web/rev3b-06-tilt-xray-side.webp",
+          "alt": "Fixed tilt, x-ray from the right side"
+        },
+        {
+          "src": "media/web/rev3b-07-tilt-exploded.webp",
+          "alt": "Fixed tilt base and screen housing, exploded"
         }
       ]
     },

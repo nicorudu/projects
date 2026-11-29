@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 2026-11-29 — Sculpted cradle and wrist-fit revision
+
+- v0.2 turned the orange concept into a printable cradle with swept grip wings. CAD clearance checks passed, and the model sliced with supports off.
+- v0.3 kept the sculpted top and added a shallow 2 mm underside curve. PrusaSlicer generated support beneath the curve with build-plate-only supports. Physical wrist fit is pending. [All cradle revisions and print settings](hardware/print/README.md)
+
 ## 2026-11-29 — Bench cradle and prototype gallery
 
 - Designed the cradle for the bare XIAO Sense and checked clearance against Seeed’s CAD. PrusaSlicer completed a support-free slice. The first printed fit and USB-C cable check are pending. [CAD and print guide](hardware/print/README.md)

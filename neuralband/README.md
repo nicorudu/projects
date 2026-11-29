@@ -1,16 +1,16 @@
 # NeuralBand
 
-A camera-free wrist controller for the Mac. The first build uses a gyroscope to steer a cursor inside a test window. The next milestone adds forearm muscle sensing for grab, hold, and release.
+A camera-free wrist controller for the Mac. The first build uses a gyroscope to steer the Mac pointer. The next iteration will try joystick-style wrist steering before adding muscle sensing for grab, hold, and release.
 
 ![NeuralBand cursor test after a successful simulated drag](media/web/cursor-test.webp)
 
 ## Status
 
-**Building. Mac simulator tested. First live XIAO test next.** The XIAO nRF52840 Sense firmware compiles, and the Mac test app has keyboard simulation and USB input. The first hardware session will verify upload, live readings, axis mapping, and drag release on disconnect.
+**Building. First live wrist and Mac pointer tests complete. Joystick-style steering is next.** The taped XIAO Sense in the printed v0.3 cradle streamed at about 100 Hz. The live session completed three puck drops and moved the system pointer. [Build log](BUILDLOG.md)
 
 ## Try the bench build
 
-Download the prebuilt Mac app from the [v0.1.0 bench prerelease](https://github.com/nicorudu/projects/releases/tag/neuralband-v0.1.0).
+The [v0.1.0 bench prerelease](https://github.com/nicorudu/projects/releases/tag/neuralband-v0.1.0) has the original puck test. Build the [current app from source](software/companion-app/README.md#build-and-test-from-source) for the desktop pointer trial and saved motion settings.
 
 - The [Mac app guide](software/companion-app/README.md) covers keyboard simulation, building from source, and the first cursor test.
 - The [firmware guide](firmware/README.md) covers the Sense board, building and flashing with the pinned Arduino toolchain, and reusing a local build.

@@ -2,10 +2,17 @@
 
 Newest first.
 
+## 2026-11-29 — Live wrist steering and first desktop pointer test
+
+- Flashed the XIAO Sense and tested it over USB at about 100 Hz. It was fitted into the printed v0.3 cradle with double-sided tape. Tightening the mount and adjusting axes and inversion made the four directions usable.
+- Completed three consecutive wrist-steered puck drops with Space for grab and release. The app verified and reset after each drop. The reference profile is X horizontal, Y vertical, both inverted, 1.5°/s dead zone, and displayed sensitivity/boosts of 11, 21% up, and 35% down. Verified that these settings reload after reopening.
+- Used the saved profile to move the system pointer in the first 20-second macOS test. Nico could steer it, but the wide display exposed a reach limit with the current gyro-rate mapping. The next prototype will keep moving while a tilt is held and stop at neutral. The current test emits pointer movement only. [Mac app guide](software/companion-app/README.md)
+- Five Swift tests passed. A physical disconnect during a puck grab and a measured resting-drift check remain open.
+
 ## 2026-11-29 — Sculpted cradle and wrist-fit revision
 
 - v0.2 turned the orange concept into a printable cradle with swept grip wings. CAD clearance checks passed, and the model sliced with supports off.
-- v0.3 kept the sculpted top and added a shallow 2 mm underside curve. PrusaSlicer generated support beneath the curve with build-plate-only supports. Physical wrist fit is pending. [All cradle revisions and print settings](hardware/print/README.md)
+- v0.3 kept the sculpted top and added a shallow 2 mm underside curve. PrusaSlicer generated support beneath the curve with build-plate-only supports. The printed v0.3 was later used for the first wrist and desktop tests. [All cradle revisions and print settings](hardware/print/README.md)
 
 ## 2026-11-29 — Bench cradle and prototype gallery
 

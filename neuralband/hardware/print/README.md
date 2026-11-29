@@ -2,6 +2,12 @@
 
 These cradles hold a bare Seeed XIAO nRF52840 Sense with the headers unsoldered. Each leaves the USB-C port, LEDs, and reset button accessible.
 
+## Design evolution
+
+![Side-by-side renders of the bench, sculpted, and wrist-fit cradles, with a v0.3 underside view and a cross-section showing 2 mm of relief](../renders/2026-11-29-cradle-revisions/cradle-evolution.webp)
+
+Rendered from the three released 3MF meshes. The top row uses the same scale and viewing angle.
+
 ## Downloads and print settings
 
 | Revision | 3MF | Design | Supports |

@@ -45,3 +45,5 @@ The XIAO Sense, MyoWare 2 and Cable Shield shown with a proposed battery pocket 
 A preview generated from the actual 3MF mesh. The open USB end and two strap slots are visible.
 
 ![Printable bench cradle](07-bench-cradle-cad.webp)
+
+[See how the three printable cradles evolved](../../print/README.md#design-evolution).

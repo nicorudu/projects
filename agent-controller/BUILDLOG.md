@@ -4,6 +4,17 @@ Newest first. Each entry covers what changed, why, and links to its renders and 
 
 ---
 
+## 2026-11-29 — Fixed-tilt screen chosen; the first printable dock
+- Nico chose the screen that never folds, fixed at 55°, with the controller still detachable. Everything sits solidly inside and no display pins get bent.
+- First printable version of the dock (print set v0.1): a base ring, a screen wedge that prints face-down, a removable back panel that holds the speaker, a bottom plate and four display tabs. No supports needed. → [how to print and assemble](hardware/print/README.md) · [pictures](hardware/renders/2026-11-29-rev3b-print-v0.1/) · [CAD script](hardware/cad/rev3b-fixed-tilt/print_tilt_v01.py)
+- The script checks itself: every part is a closed solid, nothing overlaps, both plates fit the 220 × 220 mm bed.
+- Part sizes still come from listings. This print is there to find the misfits.
+- A printable folding-lid base and lid were also worked out the same morning and were not printed. → [script](hardware/cad/rev3-pivot/print_v01.py)
+
+![The fixed-tilt dock](hardware/renders/2026-11-29-rev3b-print-v0.1/01-tilt-front.png)
+
+---
+
 ## 2026-11-26 — M3: the screens, in a simulator and ready for the dock
 - Built the dock's screens with LVGL: the agent list, the detail page, approvals, a voice screen, toasts and a "Disconnected" banner. → [pictures](firmware/sim/snapshots/)
 - They run in a window on the Mac, driven by the real companion app, so they can be tried with real sessions before the display is wired. → [simulator](firmware/sim/README.md)

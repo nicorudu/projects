@@ -6,7 +6,7 @@ A camera-free wrist controller for the Mac. The first build uses a gyroscope to 
 
 ## Status
 
-**In build. Mac simulator tested; first live XIAO test next.** The XIAO nRF52840 Sense firmware compiles, and the Mac test app has keyboard simulation and USB input. The first hardware session will verify upload, live readings, axis mapping, and drag release on disconnect.
+**Building. Mac simulator tested. First live XIAO test next.** The XIAO nRF52840 Sense firmware compiles, and the Mac test app has keyboard simulation and USB input. The first hardware session will verify upload, live readings, axis mapping, and drag release on disconnect.
 
 ## Try the bench build
 

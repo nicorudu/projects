@@ -3,7 +3,7 @@
   "title": "NeuralBand",
   "tagline": "A camera-free wrist controller for pointing, grabbing, and dragging on a computer.",
   "status": "build",
-  "status_text": "In build: Mac simulator tested; first live XIAO test next",
+  "status_text": "Building. Mac simulator tested. First live XIAO test next.",
   "updated": "2026-11-29",
   "tags": "XIAO nRF52840 Sense, Swift, macOS, IMU, sEMG",
   "hero": "media/web/cursor-test.webp",

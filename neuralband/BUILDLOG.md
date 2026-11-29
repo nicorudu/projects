@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 2026-11-29 — Bench cradle and prototype gallery
+
+- Designed the cradle for the bare XIAO Sense and checked clearance against Seeed’s CAD. PrusaSlicer completed a support-free slice. The first printed fit and USB-C cable check are pending. [CAD and print guide](hardware/print/README.md)
+- Archived six concept renders and a preview of the actual 3MF. [Render gallery](hardware/renders/2026-11-29-concepts/)
+
 ## 2026-11-29 — Project packaged for the first bench session
 
 - Packaged the project with a parts list and build instructions. Rebuilt the Stage 1 firmware for the XIAO nRF52840 Sense with Seeed's mbed core 2.9.3 and LSM6DS3 library 2.0.7. [Parts list](hardware/bom/) · [Firmware sketch](firmware/bench/NeuralBandIMU/NeuralBandIMU.ino)

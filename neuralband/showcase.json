@@ -12,6 +12,17 @@
   "timeline": [
     {
       "date": "2026-11-29",
+      "title": "A print file for the first XIAO test",
+      "summary": "The bench cradle leaves room for the USB-C cable and an optional strap. Its mesh was checked against the board CAD and sliced without supports. First printed fit is next.",
+      "images": [
+        {
+          "src": "hardware/renders/2026-11-29-concepts/07-bench-cradle-cad.webp",
+          "alt": "CAD preview of the orange XIAO bench cradle with two strap slots"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "title": "The first bench build is ready",
       "summary": "The gyroscope sketch rebuilt for the XIAO Sense and the Mac test app passed four automated tests. The first physical board session will check live readings, wrist axes, and drag release on disconnect.",
       "images": []

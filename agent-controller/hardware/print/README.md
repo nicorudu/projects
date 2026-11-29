@@ -67,6 +67,7 @@ All from the M2 kit (S2).
 | Do the M2 screws bite in the 1.8 mm holes, and do the inserts press into the 3.1 mm holes? | Say which were loose or too tight |
 | Does the wedge sit flat on the base with no gap at the foot of the screen? | A photo is enough |
 | Is 55° comfortable at the standing desk? | Say steeper or flatter |
+| With the display in and the controller off, tap the top of the screen. Does the dock rock back or slide? | Expected on v0.1: yes, at a firm tap. v0.2 gets a longer back and rubber feet. Say how bad it is |
 
 ### Per-part log
 

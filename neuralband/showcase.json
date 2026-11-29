@@ -1,0 +1,31 @@
+{
+  "slug": "neuralband",
+  "title": "NeuralBand",
+  "tagline": "A camera-free wrist controller for pointing, grabbing, and dragging on a computer.",
+  "status": "build",
+  "status_text": "Building. Mac simulator tested. First live XIAO test next.",
+  "updated": "2026-11-29",
+  "tags": "XIAO nRF52840 Sense, Swift, macOS, IMU, sEMG",
+  "hero": "media/web/cursor-test.webp",
+  "hero_alt": "The Mac cursor test window showing a completed simulated drag",
+  "repo": "https://github.com/nicorudu/projects/tree/main/neuralband",
+  "timeline": [
+    {
+      "date": "2026-11-29",
+      "title": "The first bench build is ready",
+      "summary": "The gyroscope sketch rebuilt for the XIAO Sense and the Mac test app passed four automated tests. The first physical board session will check live readings, wrist axes, and drag release on disconnect.",
+      "images": []
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Point, grab, and drop in the Mac simulator",
+      "summary": "The test app uses the same gyroscope calibration and cursor code for keyboard simulation and USB readings. A simulated drag was completed in the packaged app.",
+      "images": [
+        {
+          "src": "media/web/cursor-test.webp",
+          "alt": "The cursor test window showing a completed simulated drag"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# NeuralBand
+
+A camera-free wrist controller for the Mac. The first build uses a gyroscope to steer a cursor inside a test window. The next milestone adds forearm muscle sensing for grab, hold, and release.
+
+![NeuralBand cursor test after a successful simulated drag](media/web/cursor-test.webp)
+
+## Status
+
+**Building. Mac simulator tested. First live XIAO test next.** The XIAO nRF52840 Sense firmware compiles, and the Mac test app has keyboard simulation and USB input. The first hardware session will verify upload, live readings, axis mapping, and drag release on disconnect.
+
+## Try the bench build
+
+Download the prebuilt Mac app from the [v0.1.0 bench prerelease](https://github.com/nicorudu/projects/releases/tag/neuralband-v0.1.0).
+
+- The [Mac app guide](software/companion-app/README.md) covers keyboard simulation, building from source, and the first cursor test.
+- The [firmware guide](firmware/README.md) covers the Sense board, building and flashing with the pinned Arduino toolchain, and reusing a local build.
+- The [parts list](hardware/bom/BOM.csv) records the first-stage hardware and the parts we’re evaluating for muscle input.
+
+## Project files
+
+| Path | What it contains |
+| --- | --- |
+| [HANDOFF.md](HANDOFF.md) | Current state and the next hardware session |
+| [BUILDLOG.md](BUILDLOG.md) | Dated milestones and what each test proved |
+| [docs/](docs/) | Project plan and design decisions |
+| [hardware/bom/](hardware/bom/) | Parts and purchasing status |
+| [firmware/bench/](firmware/bench/) | XIAO gyroscope test sketch |
+| [software/companion-app/](software/companion-app/) | Native Swift app and tests |
+| [showcase.json](showcase.json) | Project summary for the portfolio index |
+
+Keep source, reproducible build instructions, and test results in the project. Use GitHub Releases for Mac app builds and keep the current firmware build in the local build folder for repeat flashing. Keep any personal muscle-signal recordings local.

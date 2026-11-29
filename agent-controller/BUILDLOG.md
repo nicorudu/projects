@@ -9,6 +9,7 @@ Newest first. Each entry covers what changed, why, and links to its renders and 
 - First printable version of the dock (print set v0.1): a base ring, a screen wedge that prints face-down, a removable back panel that holds the speaker, a bottom plate and four display tabs. No supports needed. → [how to print and assemble](hardware/print/README.md) · [pictures](hardware/renders/2026-11-29-rev3b-print-v0.1/) · [CAD script](hardware/cad/rev3b-fixed-tilt/print_tilt_v01.py)
 - The script checks itself: every part is a closed solid, nothing overlaps, both plates fit the 220 × 220 mm bed.
 - Part sizes still come from listings. This print is there to find the misfits.
+- Next version: Nico wants the crease lines and tight edges of his reference picture. A looks-only style study is drawn and waiting for his reaction. → [pictures](hardware/renders/2026-11-29-rev3b-style-study-v0.2/)
 - A printable folding-lid base and lid were also worked out the same morning and were not printed. → [script](hardware/cad/rev3-pivot/print_v01.py)
 
 ![The fixed-tilt dock](hardware/renders/2026-11-29-rev3b-print-v0.1/01-tilt-front.png)

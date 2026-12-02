@@ -5,18 +5,19 @@ Updated 2026-12-02. Read this first, then the [README](README.md).
 ## 1. Where it stands
 
 - **What it is.** A camera-free wrist controller for the Mac: a XIAO nRF52840 Sense in a printed cradle and a native Swift app that turns wrist motion into pointer movement.
-- **Status.** Building. Gyro rate and joystick modes available. First live joystick trial next.
-- **What works.** In gyro rate mode the band completed three puck drops and moved the real Mac pointer. Joystick mode passed simulated sensor tests. All ten Swift tests pass.
+- **Status.** Building. Guided joystick calibration tested on the Mac. FPV simulator is the next target.
+- **What works.** The wristband completed three gyro-rate puck drops and moved the real Mac pointer. Held-tilt joystick and guided correction were then tested live. Nico completed all 12 guided holds and preferred how the guided profile felt. Pointer traces were mixed across freehand passes. All 17 Swift tests passed.
 - **Two repositories.**
   - Private `nicorudu/neuralband`: the working home, with the app, firmware, CAD, parts list and planning notes.
   - Public `nicorudu/projects`, folder `neuralband/`: this write-up and pictures of real output. No source.
 
 ## 2. Next milestones
 
-1. Flash the joystick firmware and run the first live joystick trial on the widest screen, side by side with gyro rate.
-2. Confirm that Escape, focus loss and unplugging end desktop control, and record a resting-drift check.
-3. Test click and drag with a keyboard key, then add the first forearm muscle sensor.
-4. Later: steer a simulated FPV drone through gates with the band.
+1. **Film the comparisons.** Show gyro rate versus held tilt, then manual versus guided joystick steering. Use short horizontal sweeps, a small target, and a deliberate diagonal. Repeat after refitting the band.
+2. **Close out the desktop checks.** Record resting drift and verify focus loss and unplug behavior during desktop control. The Mac cursor remains the fast test bench.
+3. **Try FPV gates in simulation.** Use the bracelet for steering and goggles for the first-person view. Compare against a conventional controller and verify that switching back to it works reliably before exploring a controlled real-drone trial.
+
+[Read the calibration model and the first A/B results](BUILDLOG.md#2026-12-02--guided-joystick-calibration).
 
 ## 3. Rules
 

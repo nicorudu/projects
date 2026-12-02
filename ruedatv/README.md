@@ -30,4 +30,4 @@ RuedaTV is my take on [Free My TV](https://github.com/simbasjungles/free-my-tv) 
 
 ## Make one for your TV
 
-The installable version is the public fork, [nicorudu/free-my-tv](https://github.com/nicorudu/free-my-tv), with its [setup guide](https://github.com/nicorudu/free-my-tv/blob/main/RUEDATV.md). [nicorueda.com/ruedatv](https://nicorueda.com/ruedatv) has the three Claude Code prompts from the video. My ongoing work happens in a private repository.
+[nicorueda.com/ruedatv](https://nicorueda.com/ruedatv) has the Claude Code prompts from the video. The code is in a private repository for now. This folder holds the write-up.

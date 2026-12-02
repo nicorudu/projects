@@ -2,7 +2,7 @@
 
 Type what you want to show someone in a web app. Aggie does the task once in a test copy of the app, checks that it worked, and writes the how-to guide from that one run, with real screenshots.
 
-[Visit the Aggie landing page](https://aggie.nicorueda-cf.workers.dev/)
+[Visit the Aggie landing page](https://aggie.nicorueda-cf.workers.dev/) · [Watch all five videos in the Aggie case study](https://aggie.nicorueda-cf.workers.dev/case-study/)
 
 ![Aggie Studio shows six recorded steps and confirms that Maple Street Bakery changed from Central to West after reopening the client](media/web/studio-guide.webp)
 

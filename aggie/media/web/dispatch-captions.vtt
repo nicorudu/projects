@@ -3,14 +3,23 @@ WEBVTT
 00:00:00.280 --> 00:00:04.675
 In Aggie Studio, ask to move the Harbor Pump inspection to Thursday afternoon.
 
-00:00:05.118 --> 00:00:09.044
-Start the run. Aggie performs the task in the selected application.
+00:00:05.118 --> 00:00:06.505
+Start the run in Studio.
 
-00:00:09.493 --> 00:00:13.717
+00:00:10.410 --> 00:00:12.501
+Open the inspection and choose Edit.
+
+00:00:12.952 --> 00:00:15.149
+Set the appointment to Thursday afternoon.
+
+00:00:15.577 --> 00:00:16.771
+Save the appointment.
+
+00:00:17.202 --> 00:00:21.426
 Aggie reopens the inspection and confirms Thursday afternoon was saved.
 
-00:00:14.160 --> 00:00:17.275
+00:00:21.868 --> 00:00:24.983
 Open the evidence to see the screenshot behind the result.
 
-00:00:17.702 --> 00:00:21.200
+00:00:25.410 --> 00:00:28.909
 Review the editable walkthrough, with steps generated from the run.

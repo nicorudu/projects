@@ -10,7 +10,7 @@ The demo starts with one request, “Show a new rep how to assign Maple Street B
 
 ## Watch the walkthroughs
 
-[Play the five narrated demos in the portfolio](https://nicorueda.com/lab). Each film follows a real browser run from inside Aggie Studio, from the task request to the verified result and illustrated guide.
+[Play the five narrated demos in the portfolio](https://nicorueda.com/lab). Each film starts with a request in Aggie Studio. The Dispatch, Folio, Harbor, and Verdant films show Aggie making and saving the change in the app, then return to Studio for the verified result and guide.
 
 | Recording | Task | Captions |
 |---|---|---|
@@ -19,6 +19,54 @@ The demo starts with one request, “Show a new rep how to assign Maple Street B
 | [Folio](media/web/folio-walkthrough.mp4) | Create *The Night Orchard* in the Culture section. | [English captions](media/web/folio-captions.vtt) |
 | [Harbor](media/web/harbor-walkthrough.mp4) | Raise the priority of *Damaged sample delivery* to Urgent. | [English captions](media/web/harbor-captions.vtt) |
 | [Verdant](media/web/verdant-walkthrough.mp4) | Set the reorder point for the Marlowe watering can to 24. | [English captions](media/web/verdant-captions.vtt) |
+
+### Walkthrough evidence
+
+Open a gallery to inspect the screenshots from the same run as the film.
+
+<details>
+<summary>Dispatch evidence</summary>
+
+- [Open the inspection](media/web/dispatch-walkthrough-step-01.png)
+- [Open the appointment editor](media/web/dispatch-walkthrough-step-02.png)
+- [Set Thursday afternoon](media/web/dispatch-walkthrough-step-03.png)
+- [Save the appointment](media/web/dispatch-walkthrough-step-04.png)
+- [Inspect the reopened result](media/web/dispatch-walkthrough-result.png)
+
+</details>
+
+<details>
+<summary>Folio evidence</summary>
+
+- [Open the new-story form](media/web/folio-walkthrough-step-01.png)
+- [Enter the title](media/web/folio-walkthrough-step-02.png)
+- [Select Culture](media/web/folio-walkthrough-step-03.png)
+- [Create the story](media/web/folio-walkthrough-step-04.png)
+- [Inspect the reopened result](media/web/folio-walkthrough-result.png)
+
+</details>
+
+<details>
+<summary>Harbor evidence</summary>
+
+- [Open the ticket](media/web/harbor-walkthrough-step-01.png)
+- [Open the priority editor](media/web/harbor-walkthrough-step-02.png)
+- [Set Urgent](media/web/harbor-walkthrough-step-03.png)
+- [Save the priority](media/web/harbor-walkthrough-step-04.png)
+- [Inspect the reopened result](media/web/harbor-walkthrough-result.png)
+
+</details>
+
+<details>
+<summary>Verdant evidence</summary>
+
+- [Open the item](media/web/verdant-walkthrough-step-01.png)
+- [Open the reorder editor](media/web/verdant-walkthrough-step-02.png)
+- [Enter 24](media/web/verdant-walkthrough-step-03.png)
+- [Save the reorder point](media/web/verdant-walkthrough-step-04.png)
+- [Inspect the reopened result](media/web/verdant-walkthrough-result.png)
+
+</details>
 
 ## Why I'm building this
 

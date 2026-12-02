@@ -3,14 +3,23 @@ WEBVTT
 00:00:00.280 --> 00:00:04.845
 In Aggie Studio, ask to set the Marlowe watering can reorder point to twenty-four.
 
-00:00:05.285 --> 00:00:09.210
-Start the run. Aggie performs the task in the selected application.
+00:00:05.285 --> 00:00:06.672
+Start the run in Studio.
 
-00:00:09.660 --> 00:00:13.649
+00:00:10.368 --> 00:00:12.928
+Open the item and choose Edit reorder point.
+
+00:00:13.368 --> 00:00:15.566
+Enter twenty-four for the reorder point.
+
+00:00:15.993 --> 00:00:17.124
+Save the change.
+
+00:00:17.535 --> 00:00:21.524
 Aggie reopens the item and confirms the reorder point is twenty-four.
 
-00:00:14.077 --> 00:00:17.191
+00:00:21.952 --> 00:00:25.066
 Open the evidence to see the screenshot behind the result.
 
-00:00:17.618 --> 00:00:21.117
+00:00:25.493 --> 00:00:28.992
 Review the editable walkthrough, with steps generated from the run.

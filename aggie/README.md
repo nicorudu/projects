@@ -10,7 +10,7 @@ The demo starts with one request, “Show a new rep how to assign Maple Street B
 
 ## Watch the walkthroughs
 
-[Play the five narrated demos in the portfolio](https://nicorueda.com/lab). Each clip follows a real browser run in a fictional app. The Fieldbook film follows the request through Aggie Studio. The other four show the sandbox itself, from the first action through the saved result.
+[Play the five narrated demos in the portfolio](https://nicorueda.com/lab). Each film follows a real browser run from inside Aggie Studio, from the task request to the verified result and illustrated guide.
 
 | Recording | Task | Captions |
 |---|---|---|

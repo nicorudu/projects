@@ -1,19 +1,16 @@
 WEBVTT
 
-00:00:00.280 --> 00:00:04.013
-In Harbor, the priority for Damaged sample delivery is Normal.
+00:00:00.280 --> 00:00:04.653
+In Aggie Studio, ask to mark the damaged sample delivery ticket as urgent.
 
-00:00:04.452 --> 00:00:06.329
-Open Damaged sample delivery.
+00:00:05.077 --> 00:00:09.002
+Start the run. Aggie performs the task in the selected application.
 
-00:00:06.743 --> 00:00:09.389
-Choose Edit priority to change the priority.
+00:00:09.452 --> 00:00:13.121
+Aggie reopens the ticket and confirms the priority is Urgent.
 
-00:00:09.827 --> 00:00:11.533
-Choose Urgent for priority.
+00:00:13.535 --> 00:00:16.650
+Open the evidence to see the screenshot behind the result.
 
-00:00:11.952 --> 00:00:13.082
-Save the change.
-
-00:00:13.493 --> 00:00:18.037
-Aggie reopens Damaged sample delivery. The saved priority is Urgent.
+00:00:17.077 --> 00:00:20.575
+Review the editable walkthrough, with steps generated from the run.

@@ -1,19 +1,16 @@
 WEBVTT
 
-00:00:00.280 --> 00:00:04.397
-In Dispatch, the appointment for Harbor Pump inspection is Tuesday morning.
+00:00:00.280 --> 00:00:04.675
+In Aggie Studio, ask to move the Harbor Pump inspection to Thursday afternoon.
 
-00:00:04.827 --> 00:00:06.533
-Open Harbor Pump inspection.
+00:00:05.118 --> 00:00:09.044
+Start the run. Aggie performs the task in the selected application.
 
-00:00:06.952 --> 00:00:08.829
-Choose Edit to change the appointment.
+00:00:09.493 --> 00:00:13.717
+Aggie reopens the inspection and confirms Thursday afternoon was saved.
 
-00:00:09.243 --> 00:00:11.419
-Choose Thursday afternoon for appointment.
+00:00:14.160 --> 00:00:17.275
+Open the evidence to see the screenshot behind the result.
 
-00:00:11.868 --> 00:00:12.999
-Save the change.
-
-00:00:13.410 --> 00:00:18.381
-Aggie reopens Harbor Pump inspection. The saved appointment is Thursday afternoon.
+00:00:17.702 --> 00:00:21.200
+Review the editable walkthrough, with steps generated from the run.

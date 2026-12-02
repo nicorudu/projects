@@ -35,9 +35,9 @@
       "src": "media/web/dispatch-walkthrough.mp4",
       "poster": "media/web/dispatch-poster.webp",
       "title": "Dispatch · Reschedule an inspection",
-      "description": "Dispatch: Set Appointment for Harbor Pump inspection to Thursday afternoon. Aggie reopened the saved record to verify the result.",
-      "duration_seconds": 19.25,
-      "sha256": "c3b477428eaea3f4e9c26333304827094878b8c4d94f943ebb8ff29b9eb29a56",
+      "description": "In Aggie Studio, ask to move the Harbor Pump inspection to Thursday afternoon. Aggie reopens the inspection and confirms Thursday afternoon was saved. Studio shows the captured evidence and generated walkthrough.",
+      "duration_seconds": 22.083,
+      "sha256": "91cf1c3c2689052b94b2baf42b98280dabbf11c4260d997452bdbc2bf2993eab",
       "captions": "media/web/dispatch-captions.vtt"
     },
     {
@@ -45,9 +45,9 @@
       "src": "media/web/folio-walkthrough.mp4",
       "poster": "media/web/folio-poster.webp",
       "title": "Folio · Create a story",
-      "description": "Folio: Create a story named The Night Orchard with Section set to Culture. Aggie reopened the saved record to verify the result.",
-      "duration_seconds": 16.25,
-      "sha256": "9328833c8cb0953d0ca89ffc36ee347a57bcf88b255dd0a5af6d03af82bae14d",
+      "description": "In Aggie Studio, ask to create The Night Orchard in the Culture section. Aggie reopens the new story and confirms it is in Culture. Studio shows the captured evidence and generated walkthrough.",
+      "duration_seconds": 20.708,
+      "sha256": "8fa40f1d54ed1ddd00d14f1834c39a47d135f07fef11de33e502d235b75ceb89",
       "captions": "media/web/folio-captions.vtt"
     },
     {
@@ -55,9 +55,9 @@
       "src": "media/web/harbor-walkthrough.mp4",
       "poster": "media/web/harbor-poster.webp",
       "title": "Harbor · Escalate a support ticket",
-      "description": "Harbor: Set Priority for Damaged sample delivery to Urgent. Aggie reopened the saved record to verify the result.",
-      "duration_seconds": 18.917,
-      "sha256": "defb15592f76367720cf1685f0ee595718a5bf86fb131992dee10fa48d5b078f",
+      "description": "In Aggie Studio, ask to mark the damaged sample delivery ticket as urgent. Aggie reopens the ticket and confirms the priority is Urgent. Studio shows the captured evidence and generated walkthrough.",
+      "duration_seconds": 21.458,
+      "sha256": "20ba59038cb1209cf899862713d6ef7736691c94b2c6b0591adeac53520c7ecc",
       "captions": "media/web/harbor-captions.vtt"
     },
     {
@@ -65,9 +65,9 @@
       "src": "media/web/verdant-walkthrough.mp4",
       "poster": "media/web/verdant-poster.webp",
       "title": "Verdant · Set a reorder point",
-      "description": "Verdant: Set Reorder point for Marlowe watering can to 24. Aggie reopened the saved record to verify the result.",
-      "duration_seconds": 19.417,
-      "sha256": "1cda3f5279b828918b1b9c2351756bab2e88b6bed8fb9c9404b25d318a368151",
+      "description": "In Aggie Studio, ask to set the Marlowe watering can reorder point to twenty-four. Aggie reopens the item and confirms the reorder point is twenty-four. Studio shows the captured evidence and generated walkthrough.",
+      "duration_seconds": 22.0,
+      "sha256": "e4c500af2b3fcd391d943483469ac4b8f19d4d0fc5fe971deb2404689629b7c6",
       "captions": "media/web/verdant-captions.vtt"
     }
   ],

@@ -14,6 +14,7 @@ Hardware and software builds by Nicolas Rueda. Portfolio: [nicorueda.com/lab](ht
 | [aggie](./aggie) | Software | Building a local Studio for verified territory-assignment guides on a fictional CRM | Type a task; it does it once in a test copy of a web app and writes the how-to guide with real screenshots and a check that it worked (TypeScript + Claude API) |
 | [wispr-faux](./wispr-faux) | Software | In daily use: steps 1–6 of the plan done; a week of real use to find what needs fixing | Push-to-talk dictation for the Mac (and Windows), transcribed and cleaned up on the computer (Swift + C#) |
 | [relay](./relay) | Software | Mac source beta (0.3.0 beta 1), tested with Codex CLI and Claude Code on Apple silicon | Menu-bar app that warns when Codex or Claude Code nears its usage limit and hands the work to the other agent (Swift + Python) |
+| [ruedatv](./ruedatv) | Software | In use every day on our TV | Our living room TV's own home screen: family calendar, weather, sketches from a phone, built on Free My TV (Java + JavaScript) |
 
 Each status line matches the project's `showcase.json`, the file nicorueda.com reads. When a project's status changes, update both.
 

@@ -1,6 +1,6 @@
-# XIAO gyroscope bench firmware
+# XIAO motion bench firmware
 
-Use a **Seeed XIAO nRF52840 Sense** and a data-capable USB-C cable. The sketch reads the onboard gyroscope and emits newline-delimited `NB1,sequence,micros,gx,gy,gz` packets over USB CDC at 115200 baud. It reports about 100 samples per second. The two counters are unsigned 32-bit values and gyroscope rates are in degrees per second.
+Use a **Seeed XIAO nRF52840 Sense** and a data-capable USB-C cable. The current sketch emits newline-delimited `NB2,sequence,micros,gx,gy,gz,ax,ay,az` packets over USB CDC at 115200 baud and about 100 Hz. Counters are unsigned 32-bit values. Gyro rates are in degrees per second. Accelerometer fields are signed 16-bit counts at ±2 g, scaled by 0.000061 g per count by the Mac app. The new app also accepts the [Episode 1 NB1 stream](https://github.com/nicorudu/projects/tree/neuralband-episode-1/neuralband/firmware) in Gyro rate mode. [IMU register reference](https://www.st.com/resource/en/datasheet/lsm6ds3tr-c.pdf)
 
 ## Toolchain
 
@@ -17,18 +17,18 @@ arduino-cli core install Seeeduino:mbed@2.9.3 --additional-urls "$seeed_index"
 ```sh
 arduino-cli lib install 'Seeed Arduino LSM6DS3@2.0.7'
 arduino-cli compile --fqbn Seeeduino:mbed:xiaonRF52840Sense \
-  --build-path firmware/.build/NeuralBandIMU firmware/bench/NeuralBandIMU
+  --build-path firmware/.build/NeuralBandIMU-NB2 firmware/bench/NeuralBandIMU
 ```
 
 ## Flash the board
 
-Keep the generated `NeuralBandIMU.ino.zip` in `firmware/.build/NeuralBandIMU/`. You can reuse it on later uploads while the sketch and board configuration are unchanged. Close any serial monitor and stop the Mac app’s USB session before uploading.
+Keep the generated `NeuralBandIMU.ino.zip` in `firmware/.build/NeuralBandIMU-NB2/`. You can reuse it on later uploads while the sketch and board configuration are unchanged. Close any serial monitor and stop the Mac app’s USB session before uploading.
 
 Connect the board and run `arduino-cli board list`. Replace the example port below with the board’s `/dev/cu.usbmodem…` address.
 
 ```sh
 arduino-cli upload --fqbn Seeeduino:mbed:xiaonRF52840Sense \
-  --port /dev/cu.usbmodem1234 --input-dir firmware/.build/NeuralBandIMU \
+  --port /dev/cu.usbmodem1234 --input-dir firmware/.build/NeuralBandIMU-NB2 \
   firmware/bench/NeuralBandIMU
 ```
 

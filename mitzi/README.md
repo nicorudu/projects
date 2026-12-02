@@ -15,15 +15,15 @@ There's a bigger reason too. I grew up with Spanish and English, and I believe l
 | Area | State |
 |---|---|
 | Idea | Chosen 2026-11-24 after a wide brainstorm of AR glasses uses |
-| Prior work | Checked 2026-11-24 ([research](docs/research.md)) |
-| Plan | Five phases written ([plan](docs/plan.md)) |
-| Phase 0 | Brief, success measures, risk list, label ladder and Suki's profile written ([phase 0](docs/phase0.md)) |
+| Prior work | Checked 2026-11-24 |
+| Plan | Five phases written |
+| Phase 0 | Brief, success measures, risk list, label ladder and Suki's profile written; two test sessions with Suki done |
 | Code | Not started. Phase 1 is a phone prototype that proves the learning works before any hardware |
 | Hardware | Not started. Own design; research runs alongside Phase 1 |
 
-**Picking the project up?** Start with the [handoff](HANDOFF.md): current step, next step, rules and key facts.
+**Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
 
-**Follow along:** [Build log](BUILDLOG.md) · [Decision log](docs/decisions.md) · [Plan](docs/plan.md) · [Phase 0](docs/phase0.md) · [Research](docs/research.md) · [Brainstorm](docs/brainstorm.md)
+The plan, research, Suki's prompts and test notes are in a private repository for now. This folder holds the write-up.
 
 ## How it will work
 
@@ -36,7 +36,7 @@ Rehearse  "Obaachan mode"               ─► practise the conversations that m
 ```
 
 - **Speaking first.** Reading and writing are optional. The top of the learning path is saying the word and using it in a sentence.
-- **Labels that fade.** A new word starts as English plus the Japanese sound. As you learn it, the help drops away until there is no label and the glasses just ask "What's this?" Details: [the label ladder](docs/phase0.md#5-the-label-ladder).
+- **Labels that fade.** A new word starts as English plus the Japanese sound. As you learn it, the help drops away until there is no label and the glasses just ask "What's this?"
 - **Your world is the deck.** Every object becomes a flashcard with a photo of *your* object. Scheduling uses FSRS, the open-source scheduler that modern Anki uses.
 - **Suki.** A goofy, warm friend from Okinawa who speaks casual, everyday Japanese. She sees what you see, steers the chat toward the words you're due to review, and mixes in English when you're stuck. She corrects by repeating your sentence the right way, as a friend would.
 - **Obaachan mode.** Suki plays a grandmother so you can rehearse real family conversations, including the warmer, more polite speech used with elders.
@@ -46,7 +46,7 @@ Rehearse  "Obaachan mode"               ─► practise the conversations that m
 
 ## What already exists
 
-Research prototypes have shown that labels on real objects beat flashcards for remembering words, and a few have run on headsets. I found no product you can buy, and nothing that combines fading labels, a self-building review deck and a conversation partner who uses your due words, aimed at speaking. Sources: [research](docs/research.md).
+Research prototypes have shown that labels on real objects beat flashcards for remembering words, and a few have run on headsets. I found no product you can buy, and nothing that combines fading labels, a self-building review deck and a conversation partner who uses your due words, aimed at speaking.
 
 ## Phases
 
@@ -58,37 +58,9 @@ Research prototypes have shown that labels on real objects beat flashcards for r
 | 3 | Build the glasses | Ugly rig → printed frame → daily wearable |
 | 4 | Validate, share, expand | Other learners, open-source release, a second language, topic packs |
 
-Each phase has a gate that must pass before the next starts. Details: [plan](docs/plan.md).
+Each phase has a gate that must pass before the next starts.
 
-## Layout
-
-```
-mitzi/
-├── README.md          this page
-├── HANDOFF.md         where we are, what's next, rules — updated after every step
-├── BUILDLOG.md        dated progress entries, newest first
-├── showcase.json      short summary for the portfolio site (nicorueda.com)
-├── docs/
-│   ├── plan.md        the five phases and their gates
-│   ├── phase0.md      brief, success measures, risks, label ladder, Suki's profile
-│   ├── research.md    what exists already (with sources)
-│   ├── brainstorm.md  every idea considered and why this one won
-│   ├── suki-log.md    findings from each test session with Suki
-│   └── decisions.md   every decision and why
-├── prompts/
-│   ├── suki-v0.md     the first prompt for testing Suki in any AI voice app
-│   └── suki-v1.md     the current prompt, revised after session 1
-├── app/               phone prototype (Phase 1)
-├── hardware/          optics tests, 3D models, parts lists (Phase 2+)
-├── firmware/          code that runs on the glasses (Phase 3)
-└── media/web/         images and clips for the website and posts
-```
-
-Folders marked with a phase are created when that phase starts.
-
-## Conventions
-- **Dates** are `YYYY-MM-DD` everywhere.
-- **No camera captures, audio, transcripts or keys** in the repo, ever. Photos of my home and practice recordings stay local.
-- **Family privacy.** This repo tells the story in the words above and no more. No names, ages, places, photos or recordings of family members.
+## Ground rules
+- **No camera captures, audio, transcripts or keys** in any repo, ever. Photos of my home and practice recordings stay local.
+- **Family privacy.** This folder tells the story in the words above and no more. No names, ages, places, photos or recordings of family members.
 - **Public use.** A visible light whenever the camera is on, a quiet mode, and no saving of images of other people.
-- **Every step** gets a build log entry, a decision log line if something changed, and an update to `showcase.json` so the website stays current.

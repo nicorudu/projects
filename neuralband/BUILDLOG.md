@@ -12,22 +12,22 @@ Newest first.
 
 - Flashed the XIAO Sense and tested it over USB at about 100 Hz. It was fitted into the printed v0.3 cradle with double-sided tape. Tightening the mount and adjusting axes and inversion made the four directions usable.
 - Completed three consecutive wrist-steered puck drops with Space for grab and release. The app verified and reset after each drop. The reference profile is X horizontal, Y vertical, both inverted, 1.5°/s dead zone, and displayed sensitivity/boosts of 11, 21% up, and 35% down. Verified that these settings reload after reopening.
-- Used the saved profile to move the system pointer in the first 20-second macOS test. Nico could steer it, but the wide display exposed a reach limit with the current gyro-rate mapping. The next prototype will keep moving while a tilt is held and stop at neutral. The current test emits pointer movement only. [Mac app guide](software/companion-app/README.md)
+- Used the saved profile to move the system pointer in the first 20-second macOS test. Nico could steer it, but the wide display exposed a reach limit with the current gyro-rate mapping. The next prototype will keep moving while a tilt is held and stop at neutral. The current test emits pointer movement only.
 - Five Swift tests passed. A physical disconnect during a puck grab and a measured resting-drift check remain open.
 
 ## 2026-11-29 — Sculpted cradle and wrist-fit revision
 
 - v0.2 turned the orange concept into a printable cradle with swept grip wings. CAD clearance checks passed, and the model sliced with supports off.
-- v0.3 kept the sculpted top and added a shallow 2 mm underside curve. PrusaSlicer generated support beneath the curve with build-plate-only supports. The printed v0.3 was later used for the first wrist and desktop tests. [All cradle revisions and print settings](hardware/print/README.md)
+- v0.3 kept the sculpted top and added a shallow 2 mm underside curve. PrusaSlicer generated support beneath the curve with build-plate-only supports. The printed v0.3 was later used for the first wrist and desktop tests.
 
 ## 2026-11-29 — Bench cradle and prototype gallery
 
-- Designed the cradle for the bare XIAO Sense and checked clearance against Seeed’s CAD. PrusaSlicer completed a support-free slice. The first printed fit and USB-C cable check are pending. [CAD and print guide](hardware/print/README.md)
-- Archived six concept renders and a preview of the actual 3MF. [Render gallery](hardware/renders/2026-11-29-concepts/)
+- Designed the cradle for the bare XIAO Sense and checked clearance against Seeed’s CAD. PrusaSlicer completed a support-free slice. The first printed fit and USB-C cable check are pending.
+- Archived six concept renders and a preview of the actual 3MF.
 
 ## 2026-11-29 — Project packaged for the first bench session
 
-- Packaged the project with a parts list and build instructions. Rebuilt the Stage 1 firmware for the XIAO nRF52840 Sense with Seeed's mbed core 2.9.3 and LSM6DS3 library 2.0.7. [Parts list](hardware/bom/) · [Firmware sketch](firmware/bench/NeuralBandIMU/NeuralBandIMU.ino)
+- Packaged the project with a parts list and build instructions. Rebuilt the Stage 1 firmware for the XIAO nRF52840 Sense with Seeed's mbed core 2.9.3 and LSM6DS3 library 2.0.7.
 - The board is on order. Flashing, reading live gyro data, and testing wrist steering are pending.
 
 ## 2026-11-27 — First macOS cursor test and firmware

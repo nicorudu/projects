@@ -28,27 +28,27 @@
       "summary": "AI-generated design studies of where the band is going: the USB bench cradle, the teal muscle-sensing prototype, and finished woven and titanium wearables, with exploded views of both. They are concepts to aim the build, not photos of hardware.",
       "images": [
         {
-          "src": "hardware/renders/2026-11-29-concepts/01-usb-bench-concept.webp",
+          "src": "media/web/concept-01-usb-bench-concept.webp",
           "alt": "AI-generated concept: an orange cradle holds the XIAO, tethered to the Mac cursor test"
         },
         {
-          "src": "hardware/renders/2026-11-29-concepts/02-teal-emg-prototype.webp",
+          "src": "media/web/concept-02-teal-emg-prototype.webp",
           "alt": "AI-generated concept: a translucent teal pod and strap with three gel electrode leads on the forearm"
         },
         {
-          "src": "hardware/renders/2026-11-29-concepts/03-woven-nylon-band.webp",
+          "src": "media/web/concept-03-woven-nylon-band.webp",
           "alt": "AI-generated concept: a graphite band on a woven strap, with dry contacts facing the wrist"
         },
         {
-          "src": "hardware/renders/2026-11-29-concepts/04-titanium-desk-concept.webp",
+          "src": "media/web/concept-04-titanium-desk-concept.webp",
           "alt": "AI-generated concept: a titanium band in a pinch-to-drag gesture at a desk"
         },
         {
-          "src": "hardware/renders/2026-11-29-concepts/05-titanium-exploded.webp",
+          "src": "media/web/concept-05-titanium-exploded.webp",
           "alt": "AI-generated concept: titanium band exploded, with board, battery, flex circuit and dry muscle-sensing contacts"
         },
         {
-          "src": "hardware/renders/2026-11-29-concepts/06-teal-emg-exploded.webp",
+          "src": "media/web/concept-06-teal-emg-exploded.webp",
           "alt": "AI-generated concept: the teal prototype exploded, with the XIAO Sense, MyoWare 2 and Cable Shield"
         }
       ]
@@ -59,7 +59,7 @@
       "summary": "The bench cradle leaves room for the USB-C cable and an optional strap. Its mesh was checked against the board CAD and sliced without supports. First printed fit is next.",
       "images": [
         {
-          "src": "hardware/renders/2026-11-29-concepts/07-bench-cradle-cad.webp",
+          "src": "media/web/concept-07-bench-cradle-cad.webp",
           "alt": "CAD preview of the orange XIAO bench cradle with two strap slots"
         }
       ]

@@ -4,33 +4,51 @@ A camera-free wrist controller for the Mac. The first build steers the Mac point
 
 ![NeuralBand cursor test after a successful simulated drag](media/web/cursor-test.webp)
 
+## Why I'm building this
+
+I want to point, grab and drag on a computer with my forearm resting, without a mouse pad or a camera watching my hands. A motion sensor on the wrist steers the pointer. Later, muscle sensors on the forearm will press and release the button, so a light pinch becomes a click and holding it while moving becomes a drag.
+
 ## Status
 
-**Building. Gyro rate and joystick modes available. First live joystick trial next.** The first wrist session completed three puck drops and moved the system pointer. The joystick mode has passed simulated sensor tests and is ready for its first physical trial. [Build log](BUILDLOG.md)
+**Building. Gyro rate and joystick modes available. First live joystick trial next.**
 
-## Try the bench build
+| Area | State |
+|---|---|
+| Hardware | A Seeed XIAO nRF52840 Sense in a printed curved cradle (v0.3), streaming gyroscope data over USB at about 100 Hz |
+| Gyro rate mode | Tested live: three wrist-steered puck drops, and the band moved the real Mac pointer. Crossing a wide display took more wrist rotation than was comfortable. |
+| Joystick mode | Holding a tilt keeps the pointer moving; returning to neutral stops it. Passed simulated sensor tests; first physical trial next. |
+| Mac app | Native Swift app with both modes, per-mode settings and a cursor test. All ten Swift tests pass. |
+| Muscle input | Planned: one forearm sEMG channel to press and release, then more channels if one is not enough |
 
-The [v0.2.0 joystick prerelease](https://github.com/nicorudu/projects/releases/tag/neuralband-v0.2.0) includes both steering modes. The [Episode 1 desktop source snapshot](https://github.com/nicorudu/projects/tree/neuralband-episode-1/neuralband) and [v0.1.0 bench prerelease](https://github.com/nicorudu/projects/releases/tag/neuralband-v0.1.0) preserve the earlier builds.
+**Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
 
-- The [Mac app guide](software/companion-app/README.md) covers keyboard simulation, building from source, and the first cursor test.
-- The [firmware guide](firmware/README.md) covers the Sense board, building and flashing with the pinned Arduino toolchain, and reusing a local build.
-- The [parts list](hardware/bom/BOM.csv) records the first-stage hardware and the parts we’re evaluating for muscle input.
+The code, firmware, CAD and planning notes are in a private repository for now. This folder holds the write-up and pictures of real output.
 
-## Hardware previews and print files
+## How it works
 
-- [Prototype render gallery](hardware/renders/2026-11-29-concepts/) includes all six concept views and the printable cradle preview.
-- [XIAO Sense bench cradle](hardware/print/README.md) includes the downloadable 3MF, slicer settings, and editable CAD source.
+```
+wrist turn or tilt ─► XIAO Sense (gyro + accelerometer) ─► USB, about 100 Hz ─► Mac app ─► system pointer
+                                                                                 (later: forearm sEMG ─► click and drag)
+```
 
-## Project files
+- **Gyro rate.** The pointer moves while the wrist turns. Small, slow turns give fine control.
+- **Joystick.** The app estimates tilt relative to a calibrated neutral. Hold a tilt to keep moving at a steady speed; return to neutral to stop.
+- **Safety first.** Escape, losing window focus or unplugging the band ends desktop control.
 
-| Path | What it contains |
-| --- | --- |
-| [HANDOFF.md](HANDOFF.md) | Current state and the next hardware session |
-| [BUILDLOG.md](BUILDLOG.md) | Dated milestones and what each test proved |
-| [docs/](docs/) | Project plan and design decisions |
-| [hardware/bom/](hardware/bom/) | Parts and purchasing status |
-| [firmware/bench/](firmware/bench/) | XIAO gyroscope test sketch |
-| [software/companion-app/](software/companion-app/) | Native Swift app and tests |
-| [showcase.json](showcase.json) | Project summary for the portfolio index |
+## Where it's going
 
-Keep source, reproducible build instructions, and test results in the project. Use GitHub Releases for Mac app builds and printable hardware files and keep the current firmware build in the local build folder for repeat flashing. Keep any personal muscle-signal recordings local.
+These are AI-generated design studies of where the band could go, from the USB bench cradle to finished wearables. They are concepts to aim the build, not photos of hardware.
+
+| USB bench cradle | Muscle-sensing prototype |
+|---|---|
+| ![Concept render of the XIAO Sense in a bench cradle on a USB cable](media/web/concept-01-usb-bench-concept.webp) | ![Concept render of a teal prototype band with muscle sensors](media/web/concept-02-teal-emg-prototype.webp) |
+
+| Woven band | Titanium concept |
+|---|---|
+| ![Concept render of a finished woven nylon band](media/web/concept-03-woven-nylon-band.webp) | ![Concept render of a titanium band on a desk](media/web/concept-04-titanium-desk-concept.webp) |
+
+![CAD preview of the printable bench cradle](media/web/concept-07-bench-cradle-cad.webp)
+
+## Next experiment: FPV drone steering
+
+After the Mac joystick tests, I want to fly a simulated drone through gates with the band and first-person goggles: tilt and hold to steer, return to neutral to center. A real-drone trial can follow once simulator steering is repeatable and switching back to a standard controller is immediate.

@@ -21,12 +21,12 @@ So the process stayed exactly where it was, in a Claude Code skill, and Pimi bec
 | App | First version runs my real pipeline ([build log](BUILDLOG.md)) |
 | Tested live | Topic research, scripting and finishing a reel, end to end through the app |
 | Not tested yet | The keyword-DM buttons; asking for a thumbnail |
-| Look | Midnight and coral, with the Pimi logo and mascot ([design system](DESIGN.md)) |
+| Look | Midnight and coral, with the Pimi logo and mascot |
 | Platform | Windows 11, Node 20+, Claude Code signed in |
 
-**Picking the project up?** Start with the [handoff](HANDOFF.md): where it stands, what's next, rules and key facts.
+**Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
 
-**Follow along:** [Build log](BUILDLOG.md) · [Design system](DESIGN.md) · [Handoff](HANDOFF.md)
+The code and design system are in a private repository for now. This folder holds the write-up and screenshots of the real app.
 
 ## What each screen does
 
@@ -54,11 +54,10 @@ One reel, three of its steps:
 
 The coral twin arches are the body and the two dots of the logo are the eyes. Each pose has one job:
 
-| Pose | File | Where |
+| Magnifying glass | Clapperboard | Wink and thumbs-up |
 |---|---|---|
-| Magnifying glass | `web/assets/pimi-search.png` | Research is running; nothing has run yet |
-| Clapperboard | `web/assets/pimi-clapper.png` | A script is ready to film (Record step, pipeline) |
-| Wink and thumbs-up | `web/assets/pimi-thumbs.png` | A reel is rendered and ready to post |
+| ![Pimi with a magnifying glass](media/web/mascot-search.webp) | ![Pimi with a clapperboard](media/web/mascot-clapper.webp) | ![Pimi winking with a thumbs-up](media/web/mascot-thumbs.webp) |
+| Research is running; nothing has run yet | A script is ready to film | A reel is rendered and ready to post |
 
 The eyes on their own are the "I'm on it" signal: they look around while a job runs, look up when Pimi needs me, and wink when it is done.
 
@@ -71,69 +70,7 @@ button ─► local server ─► Claude Code (Agent SDK) ─► the reel skill 
 ```
 
 - **Engine.** `@anthropic-ai/claude-agent-sdk` with the Claude Code system prompt, user settings, all skills, and the same working folder as my Claude Code chats, so runs share their memory. One session per button press. It never uses an API key from the environment.
-- **The process lives in a skill, not in the app.** The reel skill (topics → script → finish) and the skills it calls (last30days, humanizer, create-viral-content, HyperFrames) are unchanged. `server/prompts.mjs` holds only thin wrappers, and `server/milestones.mjs` ticks progress by watching the commands the skill already runs.
+- **The process lives in a skill, not in the app.** The reel skill (topics → script → finish) and the skills it calls (last30days, humanizer, create-viral-content, HyperFrames) are unchanged. The app holds only thin wrappers around it, and ticks progress by watching the commands the skill already runs.
 - **Files are the state.** The app keeps no copy of the content. Scripts, beats, captions, guides and renders are read from the reel folders every time, so work done in a chat shows up here too, and the other way round.
 - **Approvals.** Three modes, chosen on first run: Claude Code's auto mode, ask before commands, or ask before everything. Anything that needs me waits in the app.
 - **Local only.** The server listens on 127.0.0.1, rejects requests from other sites, and only serves files from the content workspace, the research archive and its own data folder.
-
-## Layout
-
-```
-pimi/
-├── README.md            this page
-├── HANDOFF.md           where it stands, what's next, rules — updated after every step
-├── BUILDLOG.md          dated progress entries, newest first
-├── DESIGN.md            the design system: palette, type, how Pimi appears in the interface
-├── showcase.json        short summary for the portfolio site (nicorueda.com)
-├── Pimi.vbs             launcher: starts the server hidden and opens the app window
-├── start.cmd            the same with a visible console
-├── server/
-│   ├── index.mjs        web server on 127.0.0.1:4317, API, file serving, uploads
-│   ├── workspace.mjs    reads the reel index and each reel folder
-│   ├── agent.mjs        runs Claude Code through the Agent SDK, one session per job
-│   ├── prompts.mjs      what each button says to Claude Code, and the Pimi persona
-│   ├── milestones.mjs   progress checklists
-│   └── config.mjs       settings (stored in data/config.json)
-├── web/                 the UI: Preact + htm, no build step
-│   ├── app/             pages, the thread panel, the store, the logo as vector paths
-│   ├── assets/          icon and mascot poses
-│   └── styles.css       colours are the tokens at the top
-├── brand/               the artwork as supplied, the traced logo, mascot poses without the sticker edge
-├── tools/               screenshots for checking the UI, and the scripts that build the brand assets
-├── scripts/             creates the Desktop and Start-menu shortcuts
-├── media/web/           images for the website and posts
-└── data/                run history, research results, settings (local only, never committed)
-```
-
-## Start it
-
-Double-click **Pimi** on the Desktop or in the Start menu. It opens in its own window.
-
-- Closing the window leaves it running, so a render keeps going. Open it again from the shortcut.
-- It shuts itself down after 20 idle minutes. **Settings → Quit** stops it at once.
-- After an update, an open window reloads itself the next time Pimi starts.
-- First time on a machine: `npm install` in this folder, then `powershell -ExecutionPolicy Bypass -File scripts\install-shortcuts.ps1`.
-
-## Working on the app
-
-- **Server changes** (`server/*.mjs`) need a restart: Settings → Quit, then the shortcut. **UI changes** (`web/`) only need the window reloaded with Ctrl+R.
-- **Check the UI:** `node tools/shot.mjs <name> <route>` saves a full-resolution screenshot to `data/shots/` using the installed Chrome. It starts no Claude job, so it costs no usage. Options are at the top of the file.
-- **The screenshots on this page** are made the same way (1440 px wide), then saved as WebP in `media/web/` with `ffmpeg -i <shot>.png -quality 88 media/web/app-NN-<screen>.webp`. Retake them when a screen changes.
-- **Brand assets:** the artwork as supplied is in `brand/source/`. `tools/brand.py` traces the logo and cuts out the mascot poses; `tools/brand-assets.mjs` rebuilds `web/app/brand.js` and the icons.
-- **Live runs cost Claude usage.** One research run or one script run used roughly 6–7% of a 5-hour window when measured. Test the UI with screenshots, and real jobs sparingly.
-- **Changing the process:** edit the reel skill, not the app. Touch `server/prompts.mjs` only if a button should ask for something different, and `server/milestones.mjs` if a step in the skill gets a new command.
-
-## Conventions
-
-- **Dates** are `YYYY-MM-DD` everywhere.
-- **No content, media or run history in the repo.** Reels, scripts, HeyGen exports and renders stay in the content workspace; `data/` stays local.
-- **No keys.** The app has none: it signs in through Claude Code.
-- **Every milestone** gets a build log entry and an update to `showcase.json`, so the website stays current.
-
-## Troubleshooting
-
-- **A run fails immediately with a sign-in message:** open Claude Code once and sign in, then try again.
-- **Health check shows something missing:** Settings lists what and where it expected it.
-- **Port 4317 is taken:** set `PIMI_PORT` before starting, or change `port` in `data/config.json`.
-- **Folder moved:** quit Pimi first, move it, then run `scripts\install-shortcuts.ps1` again.
-- **Update the engine:** `npm update @anthropic-ai/claude-agent-sdk` in this folder.

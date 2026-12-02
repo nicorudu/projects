@@ -5,9 +5,15 @@ Newest first. Each entry covers what changed and why.
 ---
 
 
+## 2026-12-02 — Five narrated sandbox runs
+
+The [walkthrough gallery](README.md#watch-the-walkthroughs) follows one task in each of five fictional apps. The Fieldbook clip follows a territory assignment through Studio, including guide export. Dispatch reschedules an inspection, Folio creates a story, Harbor raises a support ticket’s priority and Verdant updates a reorder point.
+
+For each of the four additional apps, Aggie chose actions from the page’s visible controls, reopened the record and read back the result. A separate grader compared the complete starting and final records, including unrelated records. Each recording has English captions. The four added apps were built for these demonstrations. Independent testing on unfamiliar software remains ahead.
+
 ## 2026-12-02 — A verified Studio run
 
-I ran the Maple Street Bakery assignment in Studio. Fieldbook showed Central before the change and West after Aggie reopened the saved record. The six Studio screens and recording in the [write-up](README.md) follow the same six-step run and its fourteen captured frames. The design section shows the full Studio and identity boards.
+I ran the Maple Street Bakery assignment in Studio. Fieldbook showed Central before the change and West after Aggie reopened the saved record. The six Studio screens and the Fieldbook recording in the [write-up](README.md) follow the same six-step run and its fourteen captured frames. The design section shows the full Studio and identity boards.
 
 ## 2026-12-02 — Studio gets its look, and answers from saved guides
 

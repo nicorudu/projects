@@ -4,6 +4,10 @@ Newest first. Each entry covers what changed and why.
 
 ---
 
+## 2026-12-02 — Studio gets its look, and answers from saved guides
+
+The Studio has a finished design. The workspace keeps the request, the connected test app and the latest guide together, and a guide shows its steps next to the reopened record with the value before and after. A question typed in plain words returns the saved guide that answers it, or a clear no when nothing matches. Six screenshots of the running Studio are in `media/web/`.
+
 ## 2026-12-02 — Browser shutdown check
 
 A new test checks that the runner closes its connection when Chrome exits. All 52 automated tests passed in 26.3 seconds. The production build also passed.

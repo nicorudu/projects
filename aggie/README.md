@@ -2,7 +2,7 @@
 
 Type what you want to show someone in a web app. Aggie does the task once in a test copy of the app, checks that it worked, and writes the how-to guide from that one run, with real screenshots.
 
-![A guide written by Aggie: the request, what you need before you start, and step 1 with a real screenshot of the test CRM](media/web/guide-01-steps.webp)
+![A guide in Aggie Studio: six numbered steps on the left, the reopened client record on the right, and a green panel confirming the territory changed from East to West](media/web/studio-guide.webp)
 
 The request for that guide was one sentence: "Show a new rep how to assign Acme Training to West Territory."
 
@@ -29,6 +29,22 @@ Building a local Studio for verified territory-assignment guides on a fictional 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
 
 The code is in a private repository for now. This folder holds the write-up and real output.
+
+## Aggie Studio
+
+The Studio is the screen around the runner. It runs on my own machine for now.
+
+| Workspace | Run evidence |
+|---|---|
+| ![The Aggie Studio workspace: a box to type what you want to show, the connected test CRM, the latest guide and the list of runs](media/web/studio-workspace.webp) | ![The run evidence page in Aggie Studio: a verified run, the territory before and after, and the fourteen screenshots captured during the run](media/web/studio-evidence.webp) |
+
+| Ask a question | Edit a guide |
+|---|---|
+| ![App knowledge in Aggie Studio: a question answered with the steps of a saved guide and a link to the run it came from](media/web/studio-knowledge.webp) | ![Editing a saved guide in Aggie Studio: each step with its source screenshot, and buttons to move a step up or down](media/web/studio-editor.webp) |
+
+The exported guide is a plain page anyone can follow:
+
+![A guide written by Aggie: the request, what you need before you start, and step 1 with a real screenshot of the test CRM](media/web/guide-01-steps.webp)
 
 ## How it works
 

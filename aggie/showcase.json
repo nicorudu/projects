@@ -6,10 +6,29 @@
   "status_text": "Building a local Studio for verified territory-assignment guides on a fictional CRM",
   "updated": "2026-12-02",
   "tags": "Claude API, TypeScript, Node.js, headless Chrome, browser agents",
-  "hero": "media/web/guide-01-steps.webp",
-  "hero_alt": "A guide written by Aggie: the request, what you need before you start, and step 1 with a real screenshot of the test CRM and the link to click outlined in red",
+  "hero": "media/web/studio-guide.webp",
+  "hero_alt": "A guide in Aggie Studio: six numbered steps on the left, the reopened client record on the right, and a green panel confirming the territory changed from East to West",
   "repo": "https://github.com/nicorudu/projects/tree/main/aggie",
   "timeline": [
+    {
+      "date": "2026-12-02",
+      "title": "Studio gets its look, and answers from saved guides",
+      "summary": "The Studio has a finished design now. The workspace keeps the request, the connected test app and the latest guide together. A guide shows its steps next to the reopened record and the value before and after. I can also ask a question in plain words and get the saved guide that answers it, or a clear no when nothing matches. It runs on my own machine with one fictional CRM.",
+      "images": [
+        {
+          "src": "media/web/studio-workspace.webp",
+          "alt": "The Aggie Studio workspace: a box to type what you want to show, the connected test CRM, the latest guide and the list of runs"
+        },
+        {
+          "src": "media/web/studio-knowledge.webp",
+          "alt": "App knowledge in Aggie Studio: a question answered with the steps of a saved guide and a link to the run it came from"
+        },
+        {
+          "src": "media/web/studio-mobile.webp",
+          "alt": "A guide in Aggie Studio on a phone-sized screen, with the confirmed result near the top"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "title": "Studio browser checks pass",
@@ -20,7 +39,20 @@
       "date": "2026-12-01",
       "title": "The first walkthrough runs in Studio",
       "summary": "I can assign a client to a territory from the local Studio, inspect the screenshots and checked result, edit the guide, and export it as illustrated HTML or text-only Markdown. The December 1 build passed all 51 automated checks.",
-      "images": []
+      "images": [
+        {
+          "src": "media/web/studio-guide.webp",
+          "alt": "A guide in Aggie Studio: six numbered steps on the left, the reopened client record on the right, and a green panel confirming the territory changed from East to West"
+        },
+        {
+          "src": "media/web/studio-evidence.webp",
+          "alt": "The run evidence page in Aggie Studio: a verified run, the territory before and after, and the fourteen screenshots captured during the run"
+        },
+        {
+          "src": "media/web/studio-editor.webp",
+          "alt": "Editing a saved guide in Aggie Studio: each step with its source screenshot, and buttons to move a step up or down"
+        }
+      ]
     },
     {
       "date": "2026-11-27",

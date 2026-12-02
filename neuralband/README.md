@@ -6,18 +6,18 @@ A camera-free wrist controller for the Mac. The first build steers the Mac point
 
 ## Why I'm building this
 
-I want to point, grab and drag on a computer with my forearm resting, without a mouse pad or a camera watching my hands. A motion sensor on the wrist steers the pointer. Later, muscle sensors on the forearm will press and release the button, so a light pinch becomes a click and holding it while moving becomes a drag.
+I started with a camera-free wrist controller for the Mac. Now I want to use the same band to fly a drone in first person. The desktop pointer gives me a way to tune steering and test how predictably it stops. The next step toward flight is a simulator gate course with FPV goggles.
 
 ## Status
 
-**Building. Gyro rate and joystick modes available. First live joystick trial next.**
+**Building. Guided joystick calibration tested on the Mac. FPV simulator is the next target.**
 
 | Area | State |
 |---|---|
-| Hardware | A Seeed XIAO nRF52840 Sense in a printed curved cradle (v0.3), streaming gyroscope data over USB at about 100 Hz |
+| Hardware | A Seeed XIAO nRF52840 Sense in a printed curved cradle (v0.3), streaming gyro and accelerometer data over USB at about 100 Hz |
 | Gyro rate mode | Tested live: three wrist-steered puck drops, and the band moved the real Mac pointer. Crossing a wide display took more wrist rotation than was comfortable. |
-| Joystick mode | Holding a tilt keeps the pointer moving; returning to neutral stops it. Passed simulated sensor tests; first physical trial next. |
-| Mac app | Native Swift app with both modes, per-mode settings and a cursor test. All ten Swift tests pass. |
+| Joystick mode | Holding a tilt keeps the pointer moving. Returning to neutral stops it. Both the original and guided joystick profiles were tried live on the Mac. |
+| Mac app | Native Swift app with saved speed tuning, a guided calibration toggle, and keyboard shortcuts for repeat tests. All 17 Swift tests passed. |
 | Muscle input | Planned: one forearm sEMG channel to press and release, then more channels if one is not enough |
 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
@@ -33,7 +33,7 @@ wrist turn or tilt ─► XIAO Sense (gyro + accelerometer) ─► USB, about 10
 
 - **Gyro rate.** The pointer moves while the wrist turns. Small, slow turns give fine control.
 - **Joystick.** The app estimates tilt relative to a calibrated neutral. Hold a tilt to keep moving at a steady speed; return to neutral to stop.
-- **Safety first.** Escape, losing window focus or unplugging the band ends desktop control.
+- **Guided correction.** Twelve wrist holds teach the app how much a straight tilt tends to drift across the intended direction. The guided toggle lets me compare that correction with my original settings. [Calibration write-up](BUILDLOG.md#2026-12-02--guided-joystick-calibration)
 
 ## Where it's going
 

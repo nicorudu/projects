@@ -2,11 +2,21 @@
 
 Newest first.
 
+## 2026-12-02 — Guided joystick calibration
+
+The live joystick test showed that held tilt could move the Mac pointer across a wide display. I tuned the four directions separately, added mirrored corrections for the wrist's natural outward dip and inward rise, and lowered the overall speed from 1,735 to 1,382 pt/s. **⌘R** now restarts the 20-second desktop test.
+
+The guided calibration prompts for three comfortable holds in each of four directions, with a neutral pause between holds. The app splits each hold into tilt along the requested axis and tilt across it. Medians estimate the usual amount of drift and how much the examples vary. During use, the model trims a small secondary component when a sweep resembles a straight movement. It keeps the primary speed and fades near deliberate diagonals. A toggle lets me return to the original correction with the same settings.
+
+I completed all 12 holds and compared both profiles on the real Mac pointer. One guided leftward pass moved roughly 1,317 screen points with 26 points of net upward drift. Other passes were mixed, and some original-profile passes were already nearly flat. Guided felt better to me, so I kept it enabled. That is a first-session preference from a freehand test. The next comparison will use repeated short sweeps and small targets before taking the bracelet into an FPV gate course.
+
+All 17 Swift tests passed. [What's next](HANDOFF.md#2-next-milestones)
+
 ## 2026-12-02 — Joystick mode and Episode 1 comparison
 
 - Added a separate joystick mode. It uses gyro and accelerometer readings to estimate tilt from a calibrated neutral pose. Hold a tilt for continuous movement, tilt farther for speed, and return inside the neutral dead zone to stop.
 - Preserved the original Gyro rate behavior and profile. The app saves joystick speed, dead zone, axes, and inversions separately. The Episode 1 source snapshot remains available, and the new app supports its older NB1 stream in Gyro rate mode.
-- Built the NB2 firmware for the XIAO Sense and the v0.2.0 Mac app. Ten Swift tests passed, including held tilt, return to neutral, axis direction, and recalibration after a stream gap. First live NB2 and desktop joystick checks are pending. [Episode 2 test checklist](HANDOFF.md#next-session)
+- Built the NB2 firmware for the XIAO Sense and the v0.2.0 Mac app. Ten Swift tests passed, including held tilt, return to neutral, axis direction, and recalibration after a stream gap. The live NB2 and desktop joystick checks are recorded above. [Episode 2 test checklist](HANDOFF.md#2-next-milestones)
 
 ## 2026-11-29 — Live wrist steering and first desktop pointer test
 

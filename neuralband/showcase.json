@@ -3,13 +3,19 @@
   "title": "NeuralBand",
   "tagline": "A camera-free wrist controller for pointing, grabbing, and dragging on a computer.",
   "status": "build",
-  "status_text": "Building. Gyro rate and joystick modes available. First live joystick trial next.",
+  "status_text": "Building. Guided joystick calibration tested on the Mac. FPV simulator is the next target.",
   "updated": "2026-12-02",
   "tags": "XIAO nRF52840 Sense, Swift, macOS, IMU, sEMG",
   "hero": "media/web/cursor-test.webp",
   "hero_alt": "The Mac cursor test window showing a completed simulated drag",
   "repo": "https://github.com/nicorudu/projects/tree/main/neuralband",
   "timeline": [
+    {
+      "date": "2026-12-02",
+      "title": "Guided wrist calibration tested on the Mac",
+      "summary": "Twelve held tilts teach the band how a straight movement tends to drift. The original and guided profiles were both tested live. The pointer traces were mixed, and Nico preferred how guided steering felt. FPV simulator gates are the next target.",
+      "images": []
+    },
     {
       "date": "2026-12-02",
       "title": "Joystick mode for the next wrist test",

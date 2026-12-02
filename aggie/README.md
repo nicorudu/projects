@@ -2,9 +2,9 @@
 
 Type what you want to show someone in a web app. Aggie does the task once in a test copy of the app, checks that it worked, and writes the how-to guide from that one run, with real screenshots.
 
-![A guide in Aggie Studio: six numbered steps on the left, the reopened client record on the right, and a green panel confirming the territory changed from East to West](media/web/studio-guide.webp)
+![Aggie Studio shows six recorded steps and confirms that Maple Street Bakery changed from Central to West after reopening the client](media/web/studio-guide.webp)
 
-The request for that guide was one sentence: "Show a new rep how to assign Acme Training to West Territory."
+The demo starts with one request, “Show a new rep how to assign Maple Street Bakery to West Territory.” Aggie opened Fieldbook, changed the assignment, and reopened the bakery’s record. It captured fourteen screenshots during the run and chose seven illustrations for the six-step guide, including the final result.
 
 ## Why I'm building this
 
@@ -32,7 +32,7 @@ The code is in a private repository for now. This folder holds the write-up and 
 
 ## Aggie Studio
 
-The Studio is the screen around the runner. It runs on my own machine for now.
+These six views come from the same run of my local Studio with the fictional Fieldbook CRM. In App knowledge I can ask how to repeat the assignment, inspect the saved steps, and open the run that supports the answer.
 
 | Workspace | Run evidence |
 |---|---|
@@ -42,7 +42,27 @@ The Studio is the screen around the runner. It runs on my own machine for now.
 |---|---|
 | ![App knowledge in Aggie Studio: a question answered with the steps of a saved guide and a link to the run it came from](media/web/studio-knowledge.webp) | ![Editing a saved guide in Aggie Studio: each step with its source screenshot, and buttons to move a step up or down](media/web/studio-editor.webp) |
 
-The exported guide is a plain page anyone can follow:
+On a phone the verified result appears near the top of the guide, with its screenshots available to open at full size.
+
+![Aggie Studio on a phone-sized screen showing the reopened Maple Street Bakery record and its confirmed territory](media/web/studio-mobile.webp)
+
+## Designing the identity and the guide
+
+The logo began with studies of a face made from two curls. I kept the curls wide, narrowed the face, and paired the violet Spiral with a black Outfit wordmark. The header places the symbol to the left of the name. When the name stands alone, a miniature Spiral takes the place of the dot on the i.
+
+| Developing the Spiral | Approved configurations |
+|---|---|
+| ![Original Aggie design study comparing versions of the Spiral](media/web/design-spiral-study.webp) | ![Approved Aggie symbol, horizontal lockup and standalone wordmark](media/web/design-brand-configurations.webp) |
+
+I designed the guide around the check a reader might need to make: which record changed, and what did it show when it was reopened? The design puts the recorded steps beside the result and links each one to a captured frame.
+
+| Project workspace design | Guide review design |
+|---|---|
+| ![Studio workspace design with the assignment composer and latest guide](media/web/design-project-workspace.webp) | ![Studio guide-review design pairing the numbered steps with the reopened client record](media/web/design-guide-review.webp) |
+
+## Earlier guide exports
+
+This example comes from the November 27 Fieldbook run. It shows how the illustrated guide read before the current Studio design.
 
 ![A guide written by Aggie: the request, what you need before you start, and step 1 with a real screenshot of the test CRM](media/web/guide-01-steps.webp)
 

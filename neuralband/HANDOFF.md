@@ -5,19 +5,19 @@ Updated 2026-12-02. Read this first, then the [README](README.md).
 ## 1. Where it stands
 
 - **What it is.** A camera-free wrist controller for the Mac: a XIAO nRF52840 Sense in a printed cradle and a native Swift app that turns wrist motion into pointer movement.
-- **Status.** Building. Guided joystick calibration tested on the Mac. FPV simulator is the next target.
-- **What works.** The wristband completed three gyro-rate puck drops and moved the real Mac pointer. Held-tilt joystick and guided correction were then tested live. Nico completed all 12 guided holds and preferred how the guided profile felt. Pointer traces were mixed across freehand passes. All 17 Swift tests passed.
+- **Status.** Building. Five-gate FPV simulator running on the Mac. Bracelet comparison next.
+- **What works.** The wristband completed three gyro-rate puck drops and moved the real Mac pointer. Held-tilt joystick and guided correction were then tested live. Nico completed all 12 guided holds and preferred how the guided profile felt. Pointer traces were mixed across freehand passes. The five-gate FPV course now runs on the Mac with both bracelet profiles available. The keyboard cleared gate one in the live app, and all 20 Swift tests passed.
 - **Two repositories.**
   - Private `nicorudu/neuralband`: the working home, with the app, firmware, CAD, parts list and planning notes.
   - Public `nicorudu/projects`, folder `neuralband/`: this write-up and pictures of real output. No source.
 
 ## 2. Next milestones
 
-1. **Film the comparisons.** Show gyro rate versus held tilt, then manual versus guided joystick steering. Use short horizontal sweeps, a small target, and a deliberate diagonal. Repeat after refitting the band.
-2. **Close out the desktop checks.** Record resting drift and verify focus loss and unplug behavior during desktop control. The Mac cursor remains the fast test bench.
-3. **Try FPV gates in simulation.** Use the bracelet for steering and goggles for the first-person view. Compare against a conventional controller and verify that switching back to it works reliably before exploring a controlled real-drone trial.
+1. **Fly both bracelet profiles through the Mac course.** Use the same five gates for Original and Guided. Compare completion time, missed gates, and ease of lining up.
+2. **Film the comparison.** Record the first-person view, then show how the existing Mac pointer test helped tune the wrist controls.
+3. **Work toward goggles.** Try an FPV headset and conventional controller takeover after the simulator runs are repeatable. A controlled real-drone trial comes later.
 
-[Read the calibration model and the first A/B results](BUILDLOG.md#2026-12-02--guided-joystick-calibration).
+[FPV build log](BUILDLOG.md#2026-12-02--first-fpv-gate-course) · [Guided calibration write-up](BUILDLOG.md#2026-12-02--guided-joystick-calibration)
 
 ## 3. Rules
 

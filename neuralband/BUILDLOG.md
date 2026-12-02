@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 2026-12-02 — First FPV gate course
+
+The Mac app now has a first-person simulator with five gates. The bracelet handles pitch and roll, and the keyboard handles altitude and yaw. I can fly the same course with my original joystick settings or the guided correction and compare time and misses. The first version uses assisted flight and the Mac display.
+
+The keyboard cleared the first gate in the live app, and Escape paused the run. The bracelet connected and calibrated at about 100 Hz, and both steering profiles were available. All 20 automated tests passed. A completed bracelet course and side-by-side results are the next checks. [Handoff](HANDOFF.md#2-next-milestones)
+
 ## 2026-12-02 — Guided joystick calibration
 
 The live joystick test showed that held tilt could move the Mac pointer across a wide display. I tuned the four directions separately, added mirrored corrections for the wrist's natural outward dip and inward rise, and lowered the overall speed from 1,735 to 1,382 pt/s. **⌘R** now restarts the 20-second desktop test.

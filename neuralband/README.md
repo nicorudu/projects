@@ -6,11 +6,11 @@ A camera-free wrist controller for the Mac. The first build steers the Mac point
 
 ## Why I'm building this
 
-I started with a camera-free wrist controller for the Mac. Now I want to use the same band to fly a drone in first person. The desktop pointer gives me a way to tune steering and test how predictably it stops. The next step toward flight is a simulator gate course with FPV goggles.
+I started with a camera-free wrist controller for the Mac. Now I want to use the same band to fly a drone in first person. The desktop pointer gives me a way to tune steering and test how predictably it stops. The first five-gate simulator course now runs on the Mac. Goggles are a later step.
 
 ## Status
 
-**Building. Guided joystick calibration tested on the Mac. FPV simulator is the next target.**
+**Building. Five-gate FPV simulator running on the Mac. Bracelet comparison next.**
 
 | Area | State |
 |---|---|
@@ -18,6 +18,7 @@ I started with a camera-free wrist controller for the Mac. Now I want to use the
 | Gyro rate mode | Tested live: three wrist-steered puck drops, and the band moved the real Mac pointer. Crossing a wide display took more wrist rotation than was comfortable. |
 | Joystick mode | Holding a tilt keeps the pointer moving. Returning to neutral stops it. Both the original and guided joystick profiles were tried live on the Mac. |
 | Mac app | Native Swift app with saved speed tuning, a guided calibration toggle, and keyboard shortcuts for repeat tests. All 17 Swift tests passed. |
+| FPV simulator | Five gates with assisted first-person flight. The original and guided bracelet profiles are available for a side-by-side run. |
 | Muscle input | Planned: one forearm sEMG channel to press and release, then more channels if one is not enough |
 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)

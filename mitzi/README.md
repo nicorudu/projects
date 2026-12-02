@@ -67,7 +67,7 @@ mitzi/
 ├── README.md          this page
 ├── HANDOFF.md         where we are, what's next, rules — updated after every step
 ├── BUILDLOG.md        dated progress entries, newest first
-├── showcase.json      short summary for the portfolio site (nicorudu.com)
+├── showcase.json      short summary for the portfolio site (nicorueda.com)
 ├── docs/
 │   ├── plan.md        the five phases and their gates
 │   ├── phase0.md      brief, success measures, risks, label ladder, Suki's profile

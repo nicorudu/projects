@@ -79,6 +79,6 @@ aggie/
 ├── README.md       this page
 ├── HANDOFF.md      where it stands and what's next
 ├── BUILDLOG.md     dated progress entries, newest first
-├── showcase.json   short summary for the portfolio site (nicorudu.com)
+├── showcase.json   short summary for the portfolio site (nicorueda.com)
 └── media/web/      pictures of real output
 ```

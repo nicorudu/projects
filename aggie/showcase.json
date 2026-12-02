@@ -14,6 +14,7 @@
     "poster": "media/web/studio-guide.webp",
     "title": "Aggie Studio walkthrough",
     "duration_seconds": 27,
+    "sha256": "935246a5eef28fc564c3feef858e8d83879ed45ae3e910e719c280bc4815e1a7",
     "description": "Silent recording of Aggie assigning Maple Street Bakery to West, reopening the record to verify the change from Central, and exporting the illustrated guide."
   },
   "timeline": [
@@ -50,24 +51,16 @@
     },
     {
       "date": "2026-12-02",
-      "title": "From the Spiral studies to the Studio guide",
-      "summary": "I kept the full-width curls and narrowed the Spiral face, then paired it with Outfit ExtraBold. The horizontal logo uses the regular dot on the i. In the standalone wordmark a miniature Spiral takes its place. The guide design pairs the recorded instructions with the reopened result.",
+      "title": "The Studio and identity boards",
+      "summary": "The Studio board maps the project workspace, captured evidence and guide editor. The identity board shows how the visual design developed across the full canvas.",
       "images": [
         {
-          "src": "media/web/design-spiral-study.webp",
-          "alt": "Original Aggie Spiral symbol development"
+          "src": "media/web/design-studio-overview.webp",
+          "alt": "Entire Studio design board showing how the workspace, review and editing screens are arranged"
         },
         {
-          "src": "media/web/design-brand-configurations.webp",
-          "alt": "Approved Aggie symbol, horizontal lockup and standalone wordmark"
-        },
-        {
-          "src": "media/web/design-project-workspace.webp",
-          "alt": "Workspace design pairing a natural-language request with the most recent guide"
-        },
-        {
-          "src": "media/web/design-guide-review.webp",
-          "alt": "Studio guide-review design with ordered steps and reopened client record"
+          "src": "media/web/design-identity-overview.webp",
+          "alt": "Entire Aggie visual identity board viewed at a distance"
         }
       ]
     },

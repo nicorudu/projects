@@ -48,19 +48,13 @@ On a phone the verified result appears near the top of the guide, with its scree
 
 ![Aggie Studio on a phone-sized screen showing the reopened Maple Street Bakery record and its confirmed territory](media/web/studio-mobile.webp)
 
-## Designing the identity and the guide
+## Design boards
 
-The logo began with studies of a face made from two curls. I kept the curls wide, narrowed the face, and paired the violet Spiral with a black Outfit wordmark. The header places the symbol to the left of the name. When the name stands alone, a miniature Spiral takes the place of the dot on the i.
+The Studio board maps the workspace, run review, evidence viewer and editor. The identity board shows the design process for Aggie across one canvas.
 
-| Developing the Spiral | Approved configurations |
+| Studio board overview | Identity board overview |
 |---|---|
-| ![Original Aggie design study comparing versions of the Spiral](media/web/design-spiral-study.webp) | ![Approved Aggie symbol, horizontal lockup and standalone wordmark](media/web/design-brand-configurations.webp) |
-
-I designed the guide around the check a reader might need to make: which record changed, and what did it show when it was reopened? The design puts the recorded steps beside the result and links each one to a captured frame.
-
-| Project workspace design | Guide review design |
-|---|---|
-| ![Studio workspace design with the assignment composer and latest guide](media/web/design-project-workspace.webp) | ![Studio guide-review design pairing the numbered steps with the reopened client record](media/web/design-guide-review.webp) |
+| ![Entire Studio design board at a distance, with the workspace and guide review above the evidence and editing flows](media/web/design-studio-overview.webp) | ![Entire visual identity board at a distance, showing how the work is arranged across the canvas](media/web/design-identity-overview.webp) |
 
 ## Earlier guide exports
 

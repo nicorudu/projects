@@ -5,9 +5,9 @@ Newest first. Each entry covers what changed and why.
 ---
 
 
-## 2026-12-02 — The Spiral identity in a verified Studio run
+## 2026-12-02 — A verified Studio run
 
-I applied the approved Spiral and outlined Outfit lettering, then ran Maple Street Bakery’s territory assignment again. Fieldbook showed Central before the change and West after Aggie reopened the saved record. The six Studio screens in the [write-up](README.md) show that same six-step run and its fourteen captured frames. The design section shows the original logo studies, the approved configurations and the guide-review design.
+I ran the Maple Street Bakery assignment in Studio. Fieldbook showed Central before the change and West after Aggie reopened the saved record. The six Studio screens and recording in the [write-up](README.md) follow the same six-step run and its fourteen captured frames. The design section shows the full Studio and identity boards.
 
 ## 2026-12-02 — Studio gets its look, and answers from saved guides
 

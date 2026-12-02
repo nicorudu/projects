@@ -1,0 +1,42 @@
+{
+  "slug": "aggie",
+  "title": "Aggie",
+  "tagline": "Type what you want to show someone in a web app. Aggie does it once in a test copy of the app and writes the how-to guide, with real screenshots and a check that it worked.",
+  "status": "build",
+  "status_text": "Building: writes a checked guide for two kinds of task on a fictional test CRM; not tried on a real app yet",
+  "updated": "2026-12-01",
+  "tags": "Claude API, TypeScript, Node.js, headless Chrome, browser agents",
+  "hero": "media/web/guide-01-steps.webp",
+  "hero_alt": "A guide written by Aggie: the request, what you need before you start, and step 1 with a real screenshot of the test CRM and the link to click outlined in red",
+  "repo": "https://github.com/nicorudu/projects/tree/main/aggie",
+  "timeline": [
+    {
+      "date": "2026-11-27",
+      "title": "41 runs, 41 correct answers",
+      "summary": "I ran every test case five times with a Claude model choosing the steps. All 41 runs gave the right answer, including the right refusals: it asked which client I meant when two had the same name, and it would not call a change saved when the app said saved and wrote nothing. This is one fictional app on one day, so it shows the method works, not that it will hold on a real product.",
+      "images": [
+        {
+          "src": "media/web/guide-02-checked.webp",
+          "alt": "The end of a guide: the record reopened after saving, and a section that says how the result was checked, with the value before and after"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "title": "It can add a record and prove the record is new",
+      "summary": "The second kind of task: add a client. Saying it was created is not enough. The record has to appear for the first time right after the step that sent the form, and no other record with that name may have been on screen. A record that was already there comes back as not confirmed.",
+      "images": []
+    },
+    {
+      "date": "2026-11-25",
+      "title": "The first guide from one real run",
+      "summary": "I typed one sentence: show a new rep how to assign a client to a territory. Aggie signed in to a test CRM, did the task in a real browser, opened the record again to read the result, and wrote the guide from the screens it had just seen. When the check fails there is no guide, only a note of what happened.",
+      "images": [
+        {
+          "src": "media/web/guide-01-steps.webp",
+          "alt": "A guide written by Aggie: the request, what you need before you start, and step 1 with a real screenshot"
+        }
+      ]
+    }
+  ]
+}

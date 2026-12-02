@@ -2,57 +2,64 @@
 
 A desk dock with a 4" screen plus a detachable controller with keys, a thumbstick and mics. It lets you watch, approve and talk to AI coding agents (Claude Code first) without switching windows. A Python companion app on the computer bridges it to your tools over USB or Wi-Fi. Inspired by SlashVibe.
 
-![Rev 3 concept: docked, screen open](media/web/rev3-02-device-open.webp)
-
-![Rev 3 x-ray: where everything sits](media/web/rev3-05-xray.webp)
+![Print set v0.2: the dock with its screen fixed at 55°, and the controller in front](media/web/rev3b-print-v02-01-front.webp)
 
 ## Status: in build
 
+Building: first shell ready to print (screen fixed at 55°, weighted so it stays put); dock screens run in a simulator; display test next.
+
 | Area | State |
 |---|---|
-| Design | **Rev 3** (pivoting joystick block, large key plates) is the current design: [plan](docs/plan.md) and [blueprint](docs/agent-controller-v0-blueprint.md). Print CAD waits for caliper measurements. |
-| Parts | Mostly ordered. See [BOM](hardware/bom/BOM.csv) and the [shopping list](hardware/bom/shopping-list-2026-11-19.md). |
-| Companion app | M0 + M1 done: live Claude Code status, and approvals answered from the fake device (tested against real Claude Code) |
-| Software architecture | Written ([architecture](docs/architecture.md)); next is M2 voice on the Mac mic |
-| Firmware | Not started |
-| Voice pipeline, platform plug-ins | Planned ([blueprint](docs/agent-controller-v0-blueprint.md) §6–7) |
+| Design | Rev 3b: the screen sits in a wedge at a fixed 55° and never folds. The controller still detaches from the dock's front wall. |
+| Shell | Print set v0.2 of the dock is ready: five parts, no supports, with coin weights low in the front so a tap on the screen cannot rock it back. The controller's printable shell is next. |
+| Parts | Mostly ordered, from a shopping list that names one exact product and quantity per line |
+| Companion app | Live Claude Code status, and approvals answered from a stand-in device, tested against real Claude Code |
+| Dock screens | Agent list, detail page, approvals, voice screen, toasts and a disconnect banner, running in a simulator driven by the real companion app |
+| Firmware | Dock board flashed with a hello sketch; display and touch bench test written, waiting on jumper wires |
+| Voice pipeline, platform plug-ins | Planned |
 
-**Picking the project up?** Start with the [handoff](HANDOFF.md), then the [plan](docs/plan.md): current step, next step, rules and key facts.
+**Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
 
-**Follow along:** [Build log](BUILDLOG.md) · [Renders](hardware/renders/) · [Decision log](docs/decisions.md) · [Software architecture](docs/architecture.md)
+The code, CAD and planning notes are in a private repository for now. This folder holds the write-up and pictures of real output.
 
-## Layout
+## The dock
+
+| Front | Back |
+|---|---|
+| ![Print set v0.2 from the front](media/web/rev3b-print-v02-01-front.webp) | ![The back: a removable panel with speaker slots, and the USB-C slot in the leaning back wall](media/web/rev3b-print-v02-02-back.webp) |
+
+| See-through side | Inside |
+|---|---|
+| ![See-through side view: the display at 55°, the coin stacks in the front and the dock board at the back](media/web/rev3b-print-v02-04-side.webp) | ![X-ray of print set v0.2 showing where every part sits](media/web/rev3b-print-v02-03-xray.webp) |
+
+## The screens
+
+The dock's screens are one library that both the simulator and the dock board compile, so the simulator shows what the display will draw.
+
+| Agents | Approval |
+|---|---|
+| ![The agent list: one row per running coding agent with its status](media/web/sim-01-agents.webp) | ![An approval on the dock screen, waiting for Send](media/web/sim-02-approval.webp) |
+
+| Detail | Voice |
+|---|---|
+| ![The detail page for one session: how long it worked and its last message](media/web/sim-03-detail.webp) | ![The voice screen while recording](media/web/sim-10-voice-recording.webp) |
+
+## How it works
 
 ```
-agent-controller/
-├── README.md              this page
-├── HANDOFF.md             where we are, what's next, rules — updated after every step
-├── BUILDLOG.md            dated progress entries, newest first
-├── showcase.json          short summary for the portfolio site (nicorueda.com)
-├── docs/
-│   ├── plan.md                             the complete plan: goal, milestones, parts checks, risks
-│   ├── agent-controller-v0-blueprint.md   how to build it: mechanical design, pins, power, controls, tests
-│   ├── architecture.md                     how the code is organized and built
-│   ├── decisions.md                        every design decision and why
-│   ├── research/slashvibe-reference.md     notes on the reference product
-│   └── agent-controller-v0-spec.md         original clamshell spec (superseded)
-├── hardware/
-│   ├── bom/BOM.csv        every part: spec, supplier, order status
-│   ├── wiring/            wiring diagrams and harness photos (pin maps live in the blueprint)
-│   ├── cad/<rev>/         parametric CadQuery scripts, one folder per revision
-│   ├── renders/<date>-<rev>/   renders from those scripts, never overwritten
-│   └── print/             print settings and a per-part print log
-├── firmware/              dock + controller firmware (planned)
-├── software/companion-app/   Python app on the Mac / PC
-├── tests/                 test results, including the USB vs Wi-Fi shoot-out
-└── media/
-    ├── photos/            real build photos, YYYY-MM-DD-what.jpg
-    └── web/               small WebP versions for the website and social posts
+controller ──(ESP-NOW)──► dock ──(USB or Wi-Fi)──► companion app ──► Claude Code and other agents
+   keys, stick, mics        4" screen, speaker        on the Mac / PC: status, approvals, voice
 ```
 
-## Conventions
-- **Dates** are `YYYY-MM-DD` in every file and folder name, so they sort in order.
-- **Revisions:** a new design revision gets new folders (`cad/revN-…`, `renders/<date>-revN-…`). Old ones stay as history.
-- **Parts** are referred to by their BOM ID (`D2`, `C5` …).
-- **Generated files** (STL, STEP, CAD output) are not committed. Rerun the script, or attach finished print sets to a GitHub Release.
-- **Every milestone** gets a build log entry, a decision log line if something changed, and fresh `media/web/` images if the look changed. Then update `showcase.json` so the website stays current.
+- **Glance.** The dock lists every agent session with its status. Resting the stick on a row brings that session's window forward.
+- **Flick.** Stick right opens a session, stick left goes back.
+- **Approve.** Only Send confirms an approval, so a bump of the stick never approves anything.
+- **Speak (planned).** Hold Voice and talk; the companion app will turn it into a prompt for the selected session.
+
+## Earlier designs
+
+Every revision kept its renders. Rev 1 was a clamshell, rev 2 split it into a dock and a detachable controller, and rev 3 added the pivoting joystick block before the screen was fixed in place.
+
+| Rev 1 | Rev 2 | Rev 3 |
+|---|---|---|
+| ![Rev 1: the clamshell, open](media/web/rev1-01-clamshell-open.webp) | ![Rev 2: dock and controller, docked and open](media/web/rev2-01-docked-open.webp) | ![Rev 3: docked, screen open](media/web/rev3-02-device-open.webp) |

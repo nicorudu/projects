@@ -15,4 +15,4 @@ Hardware and software builds by Nicolas Rueda. Portfolio: [nicorueda.com/lab](ht
 
 Each status line matches the project's `showcase.json`, the file nicorueda.com reads. When a project's status changes, update both.
 
-Each project folder has its own README, build log and layout. Physical projects follow the structure in [agent-controller](./agent-controller#layout).
+Each project folder is a public overview: a README with the story, status and pictures of real output, a build log, a short handoff, `showcase.json` and `media/web/` images. The code, CAD, firmware and planning notes for each project live in its own private repository. Work lands there first, then the overview here is updated.

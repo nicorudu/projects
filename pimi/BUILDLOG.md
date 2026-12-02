@@ -1,6 +1,6 @@
 # Build log — Pimi
 
-Newest first. Each entry covers what changed, why, and links to its docs.
+Newest first. Each entry covers what changed, why, and what it showed.
 
 ---
 
@@ -49,7 +49,6 @@ Newest first. Each entry covers what changed, why, and links to its docs.
 - **Mascot.** Three poses, one job each: magnifying glass while research runs, clapperboard when a script is ready to film, wink and thumbs-up when a reel is ready to post. The dark outline and arms vanish on midnight, so each pose got a soft-white sticker edge.
 - **Pimi's eyes.** The two dots of the logo are the activity signal: they look around while a job runs, look up when Pimi needs me, and wink when it is done.
 - **An open window now reloads itself** when the app restarts after an update.
-- Details: [design system](DESIGN.md).
 
 ## 2026-11-28 — First version works end to end (as "Content Machine")
 - **The decision: a standalone local app, not a hosted page.** A hosted page can't run FFmpeg, HyperFrames, the research scripts or the DM tool on my machine. A local app that drives Claude Code keeps all of it, with the same skill, memory and sign-in as the chats.

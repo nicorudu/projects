@@ -1,49 +1,49 @@
 # Build log — AI Agent Controller
 
-Newest first. Each entry covers what changed, why, and links to its renders and docs.
+Newest first. Each entry covers what changed and why, with pictures where there are any.
 
 ---
 
 ## 2026-11-29 — Fixed-tilt screen chosen; the first printable dock
 - Nico chose the screen that never folds, fixed at 55°, with the controller still detachable. Everything sits solidly inside and no display pins get bent.
-- First printable version of the dock (print set v0.1): a base ring, a screen wedge that prints face-down, a removable back panel that holds the speaker, a bottom plate and four display tabs. No supports needed. → [how to print and assemble](hardware/print/README.md) · [pictures](hardware/renders/2026-11-29-rev3b-print-v0.1/) · [CAD script](hardware/cad/rev3b-fixed-tilt/print_tilt_v01.py)
+- First printable version of the dock (print set v0.1): a base ring, a screen wedge that prints face-down, a removable back panel that holds the speaker, a bottom plate and four display tabs. No supports needed.
 - The script checks itself: every part is a closed solid, nothing overlaps, both plates fit the 220 × 220 mm bed.
 - Part sizes still come from listings. This print is there to find the misfits.
-- Nico then asked for the crease lines and tight edges of his reference picture, and for a dock that does not rock back when the screen is tapped with the controller off. A calculation showed the first version rolls over at a firm tap on the top of the screen. → [style study](hardware/renders/2026-11-29-rev3b-style-study-v0.2/)
-- **Print set v0.2, the same morning:** that look, printable, with a back that leans to a longer foot, 48 nickels as weights low in the front, the dock board at the back and recesses for rubber feet. Lifting the front now takes about six times the push. It replaces v0.1 as the first print. → [how to print and assemble](hardware/print/README.md) · [pictures and checks](hardware/renders/2026-11-29-rev3b-print-v0.2/) · [CAD script](hardware/cad/rev3b-fixed-tilt/print_tilt_v02.py)
-- A printable folding-lid base and lid were also worked out the same morning and were not printed. → [script](hardware/cad/rev3-pivot/print_v01.py)
+- Nico then asked for the crease lines and tight edges of his reference picture, and for a dock that does not rock back when the screen is tapped with the controller off. A calculation showed the first version rolls over at a firm tap on the top of the screen.
+- **Print set v0.2, the same morning:** that look, printable, with a back that leans to a longer foot, 48 nickels as weights low in the front, the dock board at the back and recesses for rubber feet. Lifting the front now takes about six times the push. It replaces v0.1 as the first print.
+- A printable folding-lid base and lid were also worked out the same morning and were not printed.
 
-![Print set v0.2](hardware/renders/2026-11-29-rev3b-print-v0.2/01-v02-front.png)
+![Print set v0.2](media/web/rev3b-print-v02-01-front.webp)
 
-![See-through side view](hardware/renders/2026-11-29-rev3b-print-v0.2/04-v02-side.png)
+![See-through side view](media/web/rev3b-print-v02-04-side.webp)
 
 ---
 
 ## 2026-11-26 — M3: the screens, in a simulator and ready for the dock
-- Built the dock's screens with LVGL: the agent list, the detail page, approvals, a voice screen, toasts and a "Disconnected" banner. → [pictures](firmware/sim/snapshots/)
-- They run in a window on the Mac, driven by the real companion app, so they can be tried with real sessions before the display is wired. → [simulator](firmware/sim/README.md)
+- Built the dock's screens with LVGL: the agent list, the detail page, approvals, a voice screen, toasts and a "Disconnected" banner.
+- They run in a window on the Mac, driven by the real companion app, so they can be tried with real sessions before the display is wired.
 - The screens are one library that the simulator and the dock both compile, so the simulator shows what the display will draw. It already compiles for the dock board.
 - Not yet run on the real display; that follows the display test.
 
-![agent list](firmware/sim/snapshots/02-agents.png)
+![agent list](media/web/sim-01-agents.webp)
 
-![approval](firmware/sim/snapshots/07-approval.png)
+![approval](media/web/sim-02-approval.webp)
 
 ## 2026-11-26 — M1b: the app's controls match the reference
-- Stick right opens a session, stick left goes back, and only Send confirms an approval. The stick click and the Home filters are gone. → [controls table](docs/agent-controller-v0-blueprint.md)
+- Stick right opens a session, stick left goes back, and only Send confirms an approval. The stick click and the Home filters are gone.
 - Resting the stick on a session brings its window to the front after about half a second.
 - The list shows READY and IDLE sessions, and the detail page shows "Worked for 6m 24s" with the whole last message.
 - The fake device follows the new key map, so it can be tried today with real Claude Code sessions.
 - 66 tests pass.
 
 ## 2026-11-26 — Display and touch test written
-- Wrote the bench test for the 4.0" screen (ST7796S) and its touch layer (FT6336U). → [sketch and wiring table](firmware/bench/dock_display/README.md)
+- Wrote the bench test for the 4.0" screen (ST7796S) and its touch layer (FT6336U).
 - It fades the backlight, fills the screen red, green and blue, shows a test card, then asks for a tap in each corner.
 - It compiles, but it is not flashed yet: the jumper wires arrive in two days.
 - One pin added to the plan: the touch reset line on GPIO5.
 
 ## 2026-11-26 — First firmware on the dock board (M4 bench start)
-- Plugged the dock board (ESP32-S3 DevKitC-1 N16R8) into the Mac Mini and flashed a hello sketch that reports what the chip really has. → [sketch](firmware/bench/dock_hello/dock_hello.ino)
+- Plugged the dock board (ESP32-S3 DevKitC-1 N16R8) into the Mac Mini and flashed a hello sketch that reports what the chip really has.
 - **It passes:** 16 MB flash and 8 MB PSRAM, as ordered. A 4 MB PSRAM write/read check passed, and `esptool` read 16 MB from the flash chip itself.
 - Chip: ESP32-S3 rev 2, 2 cores, 240 MHz.
 - Toolchain on the Mac Mini: `arduino-cli` 1.6.0 with the Espressif ESP32 core 4.0.0. Board settings: Flash Size = 16 MB, PSRAM = OPI PSRAM.
@@ -51,17 +51,17 @@ Newest first. Each entry covers what changed, why, and links to its renders and 
 - Next: the display.
 
 ## 2026-11-18 — Option: a fixed-tilt screen (rev 3b)
-- Mocked up a version where the screen never folds: it sits in a rigid wedge at 60°. Same base, same controller, same footprint. → [comparison](docs/option-fixed-tilt.md), [renders](hardware/renders/2026-11-18-rev3b-fixed-tilt/)
+- Mocked up a version where the screen never folds: it sits in a rigid wedge at 60°. Same base, same controller, same footprint.
 - It removes the hinge, the wires that flex across it, the lid magnets and the pin bending. It gives up closing flat.
 - Not chosen. The folding lid stays the plan.
 
 ![folding lid and fixed tilt](media/web/rev3b-01-compare.webp)
 
 ## 2026-11-18 — Rev 3 concept model: the finished look and an x-ray
-- Built the whole device as a 3D model with every part in its place. → [renders](hardware/renders/2026-11-18-rev3-concept/)
+- Built the whole device as a 3D model with every part in its place.
 - Eight views: open, block swung out, controller off the dock, closed, two x-ray views, and both halves exploded with labels.
 - The model checks itself: no two parts overlap, with the lid closed, the block in line, and the block swung out.
-- It found five tight spots, listed in [blueprint §4.7](docs/agent-controller-v0-blueprint.md). The main one: the display's pins were taller than the room behind it in the lid.
+- It found five tight spots, listed in the blueprint. The main one: the display's pins were taller than the room behind it in the lid.
 - **Decision:** the lid grows from 10 to 13 mm and the display's pins are bent flat. The device is about 35 mm tall when closed.
 
 ![rev 3 concept](media/web/rev3-02-device-open.webp)
@@ -69,7 +69,7 @@ Newest first. Each entry covers what changed, why, and links to its renders and 
 ![rev 3 x-ray](media/web/rev3-05-xray.webp)
 
 ## 2026-11-18 — Rev 3: plan and blueprint rebuilt from the reference
-- Went back through every photo in the chat and everything public about SlashVibe: the site, the Kickstarter page, its FAQ, updates and comments, four demo videos and the press coverage. → [reference notes](docs/research/slashvibe-reference.md)
+- Went back through every photo in the chat and everything public about SlashVibe: the site, the Kickstarter page, its FAQ, updates and comments, four demo videos and the press coverage.
 - **The joystick block pivots.** It swings out 90° so your thumb rests on the stick while your fingers stay on the keys. The earlier notes said it didn't; Nico's photo shows it does.
 - Other corrections:
   - The key order is Cancel / Send / Voice.
@@ -77,10 +77,10 @@ Newest first. Each entry covers what changed, why, and links to its renders and 
   - The stick has no click.
   - There is a small green button on the block.
   - The dock has four contacts.
-- New [complete plan](docs/plan.md) and [blueprint rev 3](docs/agent-controller-v0-blueprint.md): the pivot on a hollow pin, hinged key plates, position sensing so stick directions are always right, and a controller that only talks to the dock.
+- New complete plan and blueprint rev 3: the pivot on a hollow pin, hinged key plates, position sensing so stick directions are always right, and a controller that only talks to the dock.
 - Nothing already bought is wasted. One new part: small tactile buttons.
 
-- **Shopping list:** [what to buy now](hardware/bom/shopping-list-2026-11-18.md). A second audit of the build steps added six things earlier lists missed: battery lead connectors, a capacitor kit, a full jumper kit, a USB-C power meter, extra breadboards, and a second data cable.
+- **Shopping list:** a second audit of the build steps added six things earlier lists missed: battery lead connectors, a capacitor kit, a full jumper kit, a USB-C power meter, extra breadboards, and a second data cable.
 
 ![rev 3 layout](media/web/rev3-01-layout.webp)
 
@@ -118,23 +118,23 @@ Newest first. Each entry covers what changed, why, and links to its renders and 
 - Added [HANDOFF.md](HANDOFF.md), updated after every step, so the plan survives any chat reset.
 
 ## 2026-11-11 — Code architecture
-- Wrote the [software architecture](docs/architecture.md): three programs (companion app, dock firmware, controller firmware), one protocol over USB, Wi-Fi and ESP-NOW, screen-by-screen button map, voice pipeline, and platform plug-in contract.
+- Wrote the software architecture: three programs (companion app, dock firmware, controller firmware), one protocol over USB, Wi-Fi and ESP-NOW, screen-by-screen button map, voice pipeline, and platform plug-in contract.
 - Claude Code approvals will use its HTTP `PermissionRequest` hook. The companion app holds the request until you press a key; if the device is off, Claude Code falls back to its normal prompt.
 - Build order puts four milestones (fake device, Claude Code plug-in, voice on the Mac mic, UI simulator) before any hardware arrives.
 
 ## 2026-11-11 — Rev 2 locked: dock + detachable controller
-- Studied SlashVibe's live Kickstarter: its controller is one rigid bar (3 keys and a stick at one end) that charges through magnetic contacts on the dock. We copied that layout. → [research notes](docs/research/slashvibe-reference.md)
+- Studied SlashVibe's live Kickstarter: its controller is one rigid bar (3 keys and a stick at one end) that charges through magnetic contacts on the dock. We copied that layout.
 - Added a **USB data path** (dock native USB, controller → dock over ESP-NOW) next to Wi-Fi. Both get built and timed head to head.
 - Planned our own voice pipeline: local Whisper on the M4, Claude cleanup, a personal dictionary, Send/Cancel.
 - Planned platform plug-ins: Claude Code first (hooks for status and approvals), then Cursor, the chat apps, and the cloud agents.
 - Fixed the rev 1 pin map: I2S was on GPIO35–37, which the N16R8's octal PSRAM uses.
-- Organized the repo as a physical-product project: a [BOM](hardware/bom/BOM.csv) with order status, a [decision log](docs/decisions.md), and folders for wiring, printing, firmware, tests and web images.
-- Concept model and renders of rev 2, with no part collisions. → [renders](hardware/renders/2026-11-11-rev2-dock-controller/) · [CAD script](hardware/cad/rev2-dock-controller/concept.py) · [blueprint rev 2](docs/agent-controller-v0-blueprint.md)
+- Organized the repo as a physical-product project: a BOM with order status, a decision log, and folders for wiring, printing, firmware, tests and web images.
+- Concept model and renders of rev 2, with no part collisions.
 
 ![rev 2 exploded controller](media/web/rev2-05-exploded-controller.webp)
 
 ## 2026-11-09 — Rev 1 clamshell shell, then the pivot
-- Wrote a parametric CadQuery clamshell. It checks fit automatically: part overlaps, how far the lid swings (137°), and joystick tilt clearance. → [renders](hardware/renders/2026-11-09-rev1-clamshell/) · [CAD script](hardware/cad/rev1-clamshell/shell.py)
+- Wrote a parametric CadQuery clamshell. It checks fit automatically: part overlaps, how far the lid swings (137°), and joystick tilt clearance.
 - The checks showed the PS2 joystick forced a 24 mm-thick base. Swapped it for a low-profile Joy-Con-style stick.
 - Decided to drop the clamshell for a desk dock with a detachable controller, closer to the final v1.
 
@@ -144,4 +144,4 @@ Newest first. Each entry covers what changed, why, and links to its renders and 
 - Created this repo.
 
 ## 2026-11-07 — Spec
-- First spec: a physical controller for AI coding agents, inspired by SlashVibe. → [spec (superseded)](docs/agent-controller-v0-spec.md)
+- First spec: a physical controller for AI coding agents, inspired by SlashVibe (since superseded).

@@ -1,0 +1,32 @@
+# Handoff — Aggie
+
+Updated 2026-12-02. Read this first, then the [README](README.md).
+
+## 1. Where it stands
+
+- **What it is.** A tool that takes a plain-language request, carries out the task once in a test copy of a web app, checks the result, and writes a how-to guide from that run.
+- **Status.** Building a local Studio for verified territory-assignment guides on a fictional CRM.
+- **What works.** Studio can assign a client to a territory, show the verification evidence, and export an edited guide. The command-line model planner can also create a client. The automated suite grew from 51 passing checks on December 1 to 52 on December 2. In the separate November 27 trial, all 40 repeated model runs and one additional short-session run passed the grader used that day.
+- **Pending validation.** A person new to the fictional CRM still needs to follow a guide independently. The first test on another application is also pending.
+- **Two repositories.**
+  - Private `nicorudu/aggie`: the working home, with the code and the planning notes.
+  - Public `nicorudu/projects`, folder `aggie/`: this write-up and pictures of real output. No source.
+
+## 2. Next validation milestones
+
+- **Reader test.** Have three people who are new to the fictional CRM follow the exported guide independently on a fresh copy. Check each saved assignment.
+- **Second application.** Choose an authorized sandbox with fictional records and independently verify a supported task’s saved result.
+
+## 3. Rules
+
+1. **Never call something checked when it was not.** A run that cannot be confirmed gets a receipt and no guide.
+2. **Aggie gets an address, a test account and a request.** It never reads the app's code, its database or the answer keys.
+3. **Test data only.** No live product, no real customer records.
+4. **Frozen answer keys stay frozen.** They do not change to fit the runner.
+5. **A run with a real model costs money.** Each one needs Nico's go-ahead.
+6. **Public repo: branch and pull request, never straight to `main`.** Its `main` feeds the website.
+7. **Private first, then this folder.** Update the write-up here after the work lands in the private repository. Keep the status line in `showcase.json`, this page and the top-level README the same.
+
+## 4. Refreshing the pictures
+
+The `guide-*` images document the November 27 illustrated export. The six `studio-*` WebPs show the branded Studio during the same verified Maple Street Bakery run (Central to West). Refresh them together from a verified synthetic portfolio session. The two `design-*-overview.webp` images show the complete Studio and identity canvases at reduced resolution. Keep editable sources and working artwork in the private project archive. Use captured application and guide screenshots to show the workflow in detail.

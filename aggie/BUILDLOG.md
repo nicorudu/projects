@@ -4,6 +4,20 @@ Newest first. Each entry covers what changed and why.
 
 ---
 
+## 2026-12-02 — Studio gets its look, and answers from saved guides
+
+The Studio has a finished design. The workspace keeps the request, the connected test app and the latest guide together, and a guide shows its steps next to the reopened record with the value before and after. A question typed in plain words returns the saved guide that answers it, or a clear no when nothing matches. Six screenshots of the running Studio are in `media/web/`.
+
+## 2026-12-02 — Browser shutdown check
+
+A new test checks that the runner closes its connection when Chrome exits. All 52 automated tests passed in 26.3 seconds. The production build also passed.
+
+## 2026-12-01 — A local Studio for the first walkthrough
+
+A sales-operations lead can type a territory assignment into Studio and follow the run in a local browser. On a clean, confirmed change, the lead gets an illustrated guide for a new rep. They can edit the wording or step order and download illustrated HTML or text-only Markdown. Studio keeps the checked source and labels the edited copy as a draft.
+
+All 51 automated checks passed. A browser test exercised the workflow on the fictional CRM, including checking the saved territory independently, reopening an edit, and downloading both files.
+
 ## 2026-12-01 — The test answers are locked
 - **Why.** While I was building, the answer keys could still change. That makes it too easy to move the target to fit the result. Nine of the ten keys are now frozen and will not change to suit the runner.
 - **One key got stricter first.** For "add a client", the request gives only a name and a territory. The grader now fails a run that fills in a contact or an email nobody asked for.
@@ -12,7 +26,7 @@ Newest first. Each entry covers what changed and why.
 
 ## 2026-11-27 — 41 runs, all correct
 - **The trial.** Each of the seven "assign a territory" cases and the "add a client" case, five times each, plus one run with a sign-in that expires. A Claude model chose every step. All 41 passed the grader, and every repeat of a case gave the same answer.
-- **What it cost.** About $1.60 in model use for all 41. A run took between 3 and 17 seconds.
+- **What it cost.** Estimated $1.62 in model use across all 41 runs, based on token counts at list prices. A run took between 3 and 17 seconds.
 - **What it does not show.** This is one fictional app, one model, one day. The expired sign-in run finished before the sign-in ran out, so a real model has not been through that path yet. Only the rule-based test has.
 
 ## 2026-11-27 — A sign-in that runs out halfway

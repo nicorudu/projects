@@ -84,7 +84,7 @@ pimi/
 ├── HANDOFF.md           where it stands, what's next, rules — updated after every step
 ├── BUILDLOG.md          dated progress entries, newest first
 ├── DESIGN.md            the design system: palette, type, how Pimi appears in the interface
-├── showcase.json        short summary for the portfolio site (nicorudu.com)
+├── showcase.json        short summary for the portfolio site (nicorueda.com)
 ├── Pimi.vbs             launcher: starts the server hidden and opens the app window
 ├── start.cmd            the same with a visible console
 ├── server/

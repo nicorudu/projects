@@ -28,7 +28,7 @@ agent-controller/
 ├── README.md              this page
 ├── HANDOFF.md             where we are, what's next, rules — updated after every step
 ├── BUILDLOG.md            dated progress entries, newest first
-├── showcase.json          short summary for the portfolio site (nicorudu.com)
+├── showcase.json          short summary for the portfolio site (nicorueda.com)
 ├── docs/
 │   ├── plan.md                             the complete plan: goal, milestones, parts checks, risks
 │   ├── agent-controller-v0-blueprint.md   how to build it: mechanical design, pins, power, controls, tests

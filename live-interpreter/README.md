@@ -48,7 +48,7 @@ live-interpreter/
 ├── README.md          this page
 ├── HANDOFF.md         where we are, what's next, rules — updated after every step
 ├── BUILDLOG.md        dated progress entries, newest first
-├── showcase.json      short summary for the portfolio site (nicorudu.com)
+├── showcase.json      short summary for the portfolio site (nicorueda.com)
 ├── docs/
 │   ├── plan.md        the project plan: scope, milestones, decision gates, schedule, budget, risks
 │   ├── spec.md        the technical design: modes, architecture, voice matching, languages, tests

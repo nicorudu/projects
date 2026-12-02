@@ -3,17 +3,23 @@
   "title": "Aggie",
   "tagline": "Type what you want to show someone in a web app. Aggie does it once in a test copy of the app and writes the how-to guide, with real screenshots and a check that it worked.",
   "status": "build",
-  "status_text": "Building: writes a checked guide for two kinds of task on a fictional test CRM; not tried on a real app yet",
-  "updated": "2026-12-01",
+  "status_text": "Building a local Studio for verified territory-assignment guides on a fictional CRM",
+  "updated": "2026-12-02",
   "tags": "Claude API, TypeScript, Node.js, headless Chrome, browser agents",
   "hero": "media/web/guide-01-steps.webp",
   "hero_alt": "A guide written by Aggie: the request, what you need before you start, and step 1 with a real screenshot of the test CRM and the link to click outlined in red",
   "repo": "https://github.com/nicorudu/projects/tree/main/aggie",
   "timeline": [
     {
+      "date": "2026-12-01",
+      "title": "The first walkthrough runs in Studio",
+      "summary": "I can assign a client to a territory from the local Studio, inspect the screenshots and checked result, edit the guide, and export it as illustrated HTML or text-only Markdown. The December 1 build passed all 51 automated checks.",
+      "images": []
+    },
+    {
       "date": "2026-11-27",
       "title": "41 runs, 41 correct answers",
-      "summary": "I ran every test case five times with a Claude model choosing the steps. All 41 runs gave the right answer, including the right refusals: it asked which client I meant when two had the same name, and it would not call a change saved when the app said saved and wrote nothing. This is one fictional app on one day, so it shows the method works, not that it will hold on a real product.",
+      "summary": "A Claude model ran eight cases five times each, plus one separate short-session case. All 41 passed the grader used that day on the fictional CRM. The short-session run completed before sign-in expired.",
       "images": [
         {
           "src": "media/web/guide-02-checked.webp",

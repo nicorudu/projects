@@ -12,16 +12,19 @@ How-to guides for software are written by hand. Someone clicks through the produ
 
 I want the guide to come from a run that really happened, and to say so only when the result was confirmed. If Aggie cannot confirm the result, it should say that instead of handing over a guide.
 
-## Status: building
+## Status
+
+Building a local Studio for verified territory-assignment guides on a fictional CRM.
 
 | Area | State |
 |---|---|
 | Runner | Drives a real browser through the visible pages of a test app, one step at a time |
-| Tasks | Two kinds so far: change a field on a record, and add a new record |
+| Tasks | Studio assigns a client to a territory. The command-line model planner also supports creating a client on the test CRM. |
 | Checking | After saving, it opens the record again and reads the value from the page |
 | Guide | A written guide with numbered screenshots, plus a receipt for every run |
 | Tested on | One fictional CRM I built as a test app. Not tried on a real product yet |
-| Interface | Command line only. A screen for requests and results comes later |
+| Interface | In the local Studio, create a project, connect a test account, enter the request, and inspect the result and screenshots. |
+| Editing and export | Edit a guide’s title, instructions or step order. Export illustrated HTML or text-only Markdown. Edited copies carry a draft label and preserve the verified source. |
 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
 
@@ -30,14 +33,14 @@ The code is in a private repository for now. This folder holds the write-up and 
 ## How it works
 
 ```
-your request ─► Aggie signs in to the test app ─► a Claude model picks one step at a time
+your request ─► Aggie signs in to the test app ─► the planner chooses each step
                                                         │
                     guide with real screenshots ◄─ Aggie reopens the record and reads the result
 ```
 
 - **It only gets what a person would get:** an address, a test account and the request. It never sees the app's code or database.
-- **The model proposes, Aggie decides.** A Claude model looks at each page and suggests the next step. Aggie refuses a step that does not fit the page, and it does not take the model's word for the result.
-- **Five possible answers.** Done and confirmed; it was already that way; I need to know which one you mean; I am not allowed to; I could not confirm it. Only the first one gets a guide.
+- **Choosing the steps.** Studio uses a rule-based planner for territory assignments. The command-line tool can also use a Claude model. Both use the same browser runner to carry out the steps and check what happened.
+- **Five possible answers.** Done and confirmed; it was already that way; I need to know which one you mean; I am not allowed to; I could not confirm it. A confirmed change produces a guide when the run finishes without having to sign in again after the steps have begun.
 - **Test data only.** It works in a sandbox with fictional records, never in a live product.
 
 ## What it refuses to do
@@ -60,13 +63,14 @@ The end of each guide says how the result was checked:
 
 The test app can be reset to a named starting state, including the awkward ones in the table above. A separate grader reads the app's saved data directly and compares it with an answer key that Aggie never sees. A run passes only if the saved data is right, nothing extra was changed, and Aggie reported the right one of the five answers.
 
-On 2026-11-27 I ran each case five times with a Claude model choosing the steps: 41 runs, all 41 correct. That is one fictional app, one model and one day. It shows the method works here. It does not show how reliable it will be on a real product.
+On November 27 I ran eight cases five times each with a Claude model, then ran one short-session case separately. All 41 passed that day’s grader on the fictional CRM. The short-session run finished before the session expired.
 
-## What's next
+On December 1 all 51 automated checks passed. The Studio browser test used its rule-based planner to make a territory assignment, inspect the screenshots, edit and reopen the guide, and download both formats. On December 2 the suite passed 52 of 52 tests in 26.3 seconds, and the production build passed.
 
-1. Three people who have never seen the test app follow a guide, to find out whether it is good enough to work from.
-2. A first real application, in a sandbox with test data.
-3. A screen for typing a request and reading the result.
+## Next validation milestones
+
+- Have three new readers follow the exported guide on a fresh copy of the fictional CRM. Check whether each reader assigns the correct client without coaching.
+- Try a supported task on a second application in an authorized sandbox with fictional records. Check the saved result independently.
 
 ## Layout
 

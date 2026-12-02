@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 2026-12-02 — Joystick mode and Episode 1 comparison
+
+- Added a separate joystick mode. It uses gyro and accelerometer readings to estimate tilt from a calibrated neutral pose. Hold a tilt for continuous movement, tilt farther for speed, and return inside the neutral dead zone to stop.
+- Preserved the original Gyro rate behavior and profile. The app saves joystick speed, dead zone, axes, and inversions separately. The Episode 1 source snapshot remains available, and the new app supports its older NB1 stream in Gyro rate mode.
+- Built the NB2 firmware for the XIAO Sense and the v0.2.0 Mac app. Ten Swift tests passed, including held tilt, return to neutral, axis direction, and recalibration after a stream gap. First live NB2 and desktop joystick checks are pending. [Episode 2 test checklist](HANDOFF.md#next-session)
+
 ## 2026-11-29 — Live wrist steering and first desktop pointer test
 
 - Flashed the XIAO Sense and tested it over USB at about 100 Hz. It was fitted into the printed v0.3 cradle with double-sided tape. Tightening the mount and adjusting axes and inversion made the four directions usable.

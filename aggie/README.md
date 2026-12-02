@@ -6,6 +6,8 @@ Type what you want to show someone in a web app. Aggie does the task once in a t
 
 The demo starts with one request, “Show a new rep how to assign Maple Street Bakery to West Territory.” Aggie opened Fieldbook, changed the assignment, and reopened the bakery’s record. It captured fourteen screenshots during the run and chose seven illustrations for the six-step guide, including the final result.
 
+[Watch the 27-second Studio walkthrough](media/web/studio-walkthrough.mp4) to see the request, the reopened record and the illustrated guide export. The recording is silent.
+
 ## Why I'm building this
 
 How-to guides for software are written by hand. Someone clicks through the product, takes screenshots, writes the steps, and does it all again when a button moves. Tools that write the guide for you usually record a person clicking, or describe steps nobody has checked.

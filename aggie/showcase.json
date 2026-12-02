@@ -9,6 +9,13 @@
   "hero": "media/web/studio-guide.webp",
   "hero_alt": "Aggie Studio shows six recorded steps and confirms Maple Street Bakery changed from Central to West after reopening the record",
   "repo": "https://github.com/nicorudu/projects/tree/main/aggie",
+  "walkthrough": {
+    "src": "media/web/studio-walkthrough.mp4",
+    "poster": "media/web/studio-guide.webp",
+    "title": "Aggie Studio walkthrough",
+    "duration_seconds": 27,
+    "description": "Silent recording of Aggie assigning Maple Street Bakery to West, reopening the record to verify the change from Central, and exporting the illustrated guide."
+  },
   "timeline": [
     {
       "date": "2026-12-02",

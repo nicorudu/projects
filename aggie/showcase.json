@@ -7,27 +7,68 @@
   "updated": "2026-12-02",
   "tags": "Claude API, TypeScript, Node.js, headless Chrome, browser agents",
   "hero": "media/web/studio-guide.webp",
-  "hero_alt": "A guide in Aggie Studio: six numbered steps on the left, the reopened client record on the right, and a green panel confirming the territory changed from East to West",
+  "hero_alt": "Aggie Studio shows six recorded steps and confirms Maple Street Bakery changed from Central to West after reopening the record",
   "repo": "https://github.com/nicorudu/projects/tree/main/aggie",
   "timeline": [
     {
       "date": "2026-12-02",
-      "title": "Studio gets its look, and answers from saved guides",
-      "summary": "The Studio has a finished design now. The workspace keeps the request, the connected test app and the latest guide together. A guide shows its steps next to the reopened record and the value before and after. I can also ask a question in plain words and get the saved guide that answers it, or a clear no when nothing matches. It runs on my own machine with one fictional CRM.",
+      "title": "One verified walkthrough in the branded Studio",
+      "summary": "I asked Aggie to assign Maple Street Bakery to West in the fictional Fieldbook CRM. It reopened the saved record, confirmed the change from Central, and produced six guide steps and fourteen evidence frames. These screens show the same run, from the project workspace through review, editing and mobile reading.",
       "images": [
         {
           "src": "media/web/studio-workspace.webp",
-          "alt": "The Aggie Studio workspace: a box to type what you want to show, the connected test CRM, the latest guide and the list of runs"
+          "alt": "Sales enablement workspace with the latest Maple Street Bakery walkthrough"
+        },
+        {
+          "src": "media/web/studio-guide.webp",
+          "alt": "Aggie Studio shows six recorded steps and confirms Maple Street Bakery changed from Central to West after reopening the record"
+        },
+        {
+          "src": "media/web/studio-evidence.webp",
+          "alt": "Six-step territory assignment with fourteen captured screenshots in the run evidence view"
         },
         {
           "src": "media/web/studio-knowledge.webp",
-          "alt": "App knowledge in Aggie Studio: a question answered with the steps of a saved guide and a link to the run it came from"
+          "alt": "App knowledge answers a territory-assignment question with a saved guide and links to its evidence"
+        },
+        {
+          "src": "media/web/studio-editor.webp",
+          "alt": "Guide editor with each instruction next to its source frame"
         },
         {
           "src": "media/web/studio-mobile.webp",
-          "alt": "A guide in Aggie Studio on a phone-sized screen, with the confirmed result near the top"
+          "alt": "Maple Street Bakery’s saved West territory in the phone-sized guide view"
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "From the Spiral studies to the Studio guide",
+      "summary": "I kept the full-width curls and narrowed the Spiral face, then paired it with Outfit ExtraBold. The horizontal logo uses the regular dot on the i. In the standalone wordmark a miniature Spiral takes its place. The guide design pairs the recorded instructions with the reopened result.",
+      "images": [
+        {
+          "src": "media/web/design-spiral-study.webp",
+          "alt": "Original Aggie Spiral symbol development"
+        },
+        {
+          "src": "media/web/design-brand-configurations.webp",
+          "alt": "Approved Aggie symbol, horizontal lockup and standalone wordmark"
+        },
+        {
+          "src": "media/web/design-project-workspace.webp",
+          "alt": "Workspace design pairing a natural-language request with the most recent guide"
+        },
+        {
+          "src": "media/web/design-guide-review.webp",
+          "alt": "Studio guide-review design with ordered steps and reopened client record"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Studio gets its look, and answers from saved guides",
+      "summary": "The Studio has a finished design now. The workspace keeps the request, the connected test app and the latest guide together. A guide shows its steps next to the reopened record and the value before and after. I can also ask a question in plain words and get the saved guide that answers it, or a clear no when nothing matches. It runs on my own machine with one fictional CRM.",
+      "images": []
     },
     {
       "date": "2026-12-02",
@@ -39,20 +80,7 @@
       "date": "2026-12-01",
       "title": "The first walkthrough runs in Studio",
       "summary": "I can assign a client to a territory from the local Studio, inspect the screenshots and checked result, edit the guide, and export it as illustrated HTML or text-only Markdown. The December 1 build passed all 51 automated checks.",
-      "images": [
-        {
-          "src": "media/web/studio-guide.webp",
-          "alt": "A guide in Aggie Studio: six numbered steps on the left, the reopened client record on the right, and a green panel confirming the territory changed from East to West"
-        },
-        {
-          "src": "media/web/studio-evidence.webp",
-          "alt": "The run evidence page in Aggie Studio: a verified run, the territory before and after, and the fourteen screenshots captured during the run"
-        },
-        {
-          "src": "media/web/studio-editor.webp",
-          "alt": "Editing a saved guide in Aggie Studio: each step with its source screenshot, and buttons to move a step up or down"
-        }
-      ]
+      "images": []
     },
     {
       "date": "2026-11-27",

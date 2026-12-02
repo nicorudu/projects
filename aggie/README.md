@@ -33,7 +33,7 @@ Building a local guide studio with five verified fictional app demos.
 | Area | State |
 |---|---|
 | Runner | Drives a real browser through the visible pages of a test app, one step at a time |
-| Tasks | Studio assigns a client to a territory. The command-line model planner also supports creating a client on the test CRM. |
+| Tasks | Local Studio can assign a Fieldbook client to a territory or create one from an everyday request. “Show me how to add a client” prompts for the name and territory. Studio reopens the saved record before generating the guide. |
 | Checking | After saving, it opens the record again and reads the value from the page |
 | Guide | A written guide with numbered screenshots, plus a receipt for every run |
 | Tested on | Five purpose-built fictional apps. Testing with an independently built, unfamiliar application is still ahead. |
@@ -83,7 +83,7 @@ your request ─► Aggie signs in to the test app ─► the planner chooses ea
 ```
 
 - **It only gets what a person would get:** an address, a test account and the request. It never sees the app's code or database.
-- **Choosing the steps.** Studio uses a rule-based planner for territory assignments. The command-line tool can also use a Claude model. Both use the same browser runner to carry out the steps and check what happened.
+- **Choosing the steps.** Studio uses local rules to interpret supported requests and choose actions from the visible controls. The command-line tool can also use a Claude model. Both use the same browser runner to carry out the steps and check what happened.
 - **Five possible answers.** Done and confirmed; it was already that way; I need to know which one you mean; I am not allowed to; I could not confirm it. A confirmed change produces a guide when the run finishes without having to sign in again after the steps have begun.
 - **Test data only.** It works in a sandbox with fictional records, never in a live product.
 

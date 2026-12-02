@@ -5,6 +5,12 @@ Newest first. Each entry covers what changed and why.
 ---
 
 
+## 2026-12-02 — Asking Studio to add a client
+
+I tried “Could you walk me through adding Northstar Training as a client in the East territory?” in a fresh Fieldbook sandbox. Local Studio created the client, reopened its record to check the territory, and produced a four-step guide. An independent database check found one new client, the requested territory and blank contact details. All ten original clients were unchanged.
+
+“Show me how to add a client” starts with a follow-up for the name and territory. The checks also cover an existing client, a read-only account, and instructions that name two possible territories.
+
 ## 2026-12-02 — Five narrated sandbox runs
 
 The [walkthrough gallery](README.md#watch-the-walkthroughs) follows one task in each of five fictional apps. The Fieldbook clip follows a territory assignment through Studio, including guide export. Dispatch reschedules an inspection, Folio creates a story, Harbor raises a support ticket’s priority and Verdant updates a reorder point.

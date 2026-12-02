@@ -74,6 +74,12 @@
   "timeline": [
     {
       "date": "2026-12-02",
+      "title": "Asking Studio to add a client",
+      "summary": "In the local Fieldbook demo, I can type “Show me how to add a client” and answer a follow-up for the name and territory. Studio reopens the saved record before it writes the guide. The Northstar Training example produced four steps and left all ten original clients unchanged.",
+      "images": []
+    },
+    {
+      "date": "2026-12-02",
       "title": "Five narrated walkthroughs from verified runs",
       "summary": "In Fieldbook, Aggie assigns a sales territory. Four more purpose-built apps exercise scheduling a visit, creating an editorial story, changing a ticket priority and updating a reorder point. Each walkthrough pairs the real browser run with a saved-result check, narration and English captions.",
       "images": []

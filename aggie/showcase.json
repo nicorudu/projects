@@ -11,6 +11,12 @@
   "repo": "https://github.com/nicorudu/projects/tree/main/aggie",
   "timeline": [
     {
+      "date": "2026-12-02",
+      "title": "Studio browser checks pass",
+      "summary": "I fixed a browser shutdown delay. The full suite passed all 52 tests in 26.3 seconds, including an end-to-end check of creating, editing and exporting a guide. The production build passed.",
+      "images": []
+    },
+    {
       "date": "2026-12-01",
       "title": "The first walkthrough runs in Studio",
       "summary": "I can assign a client to a territory from the local Studio, inspect the screenshots and checked result, edit the guide, and export it as illustrated HTML or text-only Markdown. The December 1 build passed all 51 automated checks.",

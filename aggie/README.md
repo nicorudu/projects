@@ -8,7 +8,17 @@ Type what you want to show someone in a web app. Aggie does the task once in a t
 
 The demo starts with one request, “Show a new rep how to assign Maple Street Bakery to West Territory.” Aggie opened Fieldbook, changed the assignment, and reopened the bakery’s record. It captured fourteen screenshots during the run and chose seven illustrations for the six-step guide, including the final result.
 
-[Watch the 27-second Studio walkthrough](media/web/studio-walkthrough.mp4) to see the request, the reopened record and the illustrated guide export. The recording is silent.
+## Watch the walkthroughs
+
+[Play the five narrated demos in the portfolio](https://nicorueda.com/lab). Each clip follows a real browser run in a fictional app. The Fieldbook film follows the request through Aggie Studio. The other four show the sandbox itself, from the first action through the saved result.
+
+| Recording | Task | Captions |
+|---|---|---|
+| [Fieldbook](media/web/fieldbook-walkthrough.mp4) | Move Maple Street Bakery from Central to West and export its guide. | [English captions](media/web/fieldbook-captions.vtt) |
+| [Dispatch](media/web/dispatch-walkthrough.mp4) | Reschedule the Harbor Pump inspection for Thursday afternoon. | [English captions](media/web/dispatch-captions.vtt) |
+| [Folio](media/web/folio-walkthrough.mp4) | Create *The Night Orchard* in the Culture section. | [English captions](media/web/folio-captions.vtt) |
+| [Harbor](media/web/harbor-walkthrough.mp4) | Raise the priority of *Damaged sample delivery* to Urgent. | [English captions](media/web/harbor-captions.vtt) |
+| [Verdant](media/web/verdant-walkthrough.mp4) | Set the reorder point for the Marlowe watering can to 24. | [English captions](media/web/verdant-captions.vtt) |
 
 ## Why I'm building this
 
@@ -18,7 +28,7 @@ I want the guide to come from a run that really happened, and to say so only whe
 
 ## Status
 
-Building a local Studio for verified territory-assignment guides on a fictional CRM.
+Building a local guide studio with five verified fictional app demos.
 
 | Area | State |
 |---|---|
@@ -26,7 +36,7 @@ Building a local Studio for verified territory-assignment guides on a fictional 
 | Tasks | Studio assigns a client to a territory. The command-line model planner also supports creating a client on the test CRM. |
 | Checking | After saving, it opens the record again and reads the value from the page |
 | Guide | A written guide with numbered screenshots, plus a receipt for every run |
-| Tested on | One fictional CRM I built as a test app. Not tried on a real product yet |
+| Tested on | Five purpose-built fictional apps. Testing with an independently built, unfamiliar application is still ahead. |
 | Interface | In the local Studio, create a project, connect a test account, enter the request, and inspect the result and screenshots. |
 | Editing and export | Edit a guide’s title, instructions or step order. Export illustrated HTML or text-only Markdown. Edited copies carry a draft label and preserve the verified source. |
 
@@ -104,7 +114,7 @@ On December 1 all 51 automated checks passed. The Studio browser test used its r
 ## Next validation milestones
 
 - Have three new readers follow the exported guide on a fresh copy of the fictional CRM. Check whether each reader assigns the correct client without coaching.
-- Try a supported task on a second application in an authorized sandbox with fictional records. Check the saved result independently.
+- Trial a supported task on an independently built, unfamiliar application in an authorized sandbox. Keep the workflow instructions hidden and check the saved result independently.
 
 ## Layout
 
@@ -114,5 +124,5 @@ aggie/
 ├── HANDOFF.md      where it stands and what's next
 ├── BUILDLOG.md     dated progress entries, newest first
 ├── showcase.json   short summary for the portfolio site (nicorueda.com)
-└── media/web/      pictures of real output
+└── media/web/      recordings, captions, posters and screenshots
 ```

@@ -3,21 +3,81 @@
   "title": "Aggie",
   "tagline": "Type what you want to show someone in a web app. Aggie does it once in a test copy of the app and writes the how-to guide, with real screenshots and a check that it worked.",
   "status": "build",
-  "status_text": "Building a local Studio for verified territory-assignment guides on a fictional CRM",
+  "status_text": "Building a local guide studio with five verified fictional app demos",
   "updated": "2026-12-02",
   "tags": "Claude API, TypeScript, Node.js, headless Chrome, browser agents",
   "hero": "media/web/studio-guide.webp",
   "hero_alt": "Aggie Studio shows six recorded steps and confirms Maple Street Bakery changed from Central to West after reopening the record",
   "repo": "https://github.com/nicorudu/projects/tree/main/aggie",
   "walkthrough": {
-    "src": "media/web/studio-walkthrough.mp4",
-    "poster": "media/web/studio-guide.webp",
-    "title": "Aggie Studio walkthrough",
-    "duration_seconds": 27,
-    "sha256": "935246a5eef28fc564c3feef858e8d83879ed45ae3e910e719c280bc4815e1a7",
-    "description": "Silent recording of Aggie assigning Maple Street Bakery to West, reopening the record to verify the change from Central, and exporting the illustrated guide."
+    "id": "fieldbook",
+    "src": "media/web/fieldbook-walkthrough.mp4",
+    "poster": "media/web/fieldbook-poster.webp",
+    "title": "Fieldbook · Assign a territory",
+    "description": "Aggie assigns a client to West Territory, checks the saved result, and exports the illustrated guide.",
+    "duration_seconds": 27.875,
+    "sha256": "19512a5bef8192dd3913e0c6736828434c13e6e03f577850eb22bccedc562681",
+    "captions": "media/web/fieldbook-captions.vtt"
   },
+  "walkthroughs": [
+    {
+      "id": "fieldbook",
+      "src": "media/web/fieldbook-walkthrough.mp4",
+      "poster": "media/web/fieldbook-poster.webp",
+      "title": "Fieldbook · Assign a territory",
+      "description": "Aggie assigns a client to West Territory, checks the saved result, and exports the illustrated guide.",
+      "duration_seconds": 27.875,
+      "sha256": "19512a5bef8192dd3913e0c6736828434c13e6e03f577850eb22bccedc562681",
+      "captions": "media/web/fieldbook-captions.vtt"
+    },
+    {
+      "id": "dispatch",
+      "src": "media/web/dispatch-walkthrough.mp4",
+      "poster": "media/web/dispatch-poster.webp",
+      "title": "Dispatch · Reschedule an inspection",
+      "description": "Dispatch: Set Appointment for Harbor Pump inspection to Thursday afternoon. Aggie reopened the saved record to verify the result.",
+      "duration_seconds": 19.25,
+      "sha256": "c3b477428eaea3f4e9c26333304827094878b8c4d94f943ebb8ff29b9eb29a56",
+      "captions": "media/web/dispatch-captions.vtt"
+    },
+    {
+      "id": "folio",
+      "src": "media/web/folio-walkthrough.mp4",
+      "poster": "media/web/folio-poster.webp",
+      "title": "Folio · Create a story",
+      "description": "Folio: Create a story named The Night Orchard with Section set to Culture. Aggie reopened the saved record to verify the result.",
+      "duration_seconds": 16.25,
+      "sha256": "9328833c8cb0953d0ca89ffc36ee347a57bcf88b255dd0a5af6d03af82bae14d",
+      "captions": "media/web/folio-captions.vtt"
+    },
+    {
+      "id": "harbor",
+      "src": "media/web/harbor-walkthrough.mp4",
+      "poster": "media/web/harbor-poster.webp",
+      "title": "Harbor · Escalate a support ticket",
+      "description": "Harbor: Set Priority for Damaged sample delivery to Urgent. Aggie reopened the saved record to verify the result.",
+      "duration_seconds": 18.917,
+      "sha256": "defb15592f76367720cf1685f0ee595718a5bf86fb131992dee10fa48d5b078f",
+      "captions": "media/web/harbor-captions.vtt"
+    },
+    {
+      "id": "verdant",
+      "src": "media/web/verdant-walkthrough.mp4",
+      "poster": "media/web/verdant-poster.webp",
+      "title": "Verdant · Set a reorder point",
+      "description": "Verdant: Set Reorder point for Marlowe watering can to 24. Aggie reopened the saved record to verify the result.",
+      "duration_seconds": 19.417,
+      "sha256": "1cda3f5279b828918b1b9c2351756bab2e88b6bed8fb9c9404b25d318a368151",
+      "captions": "media/web/verdant-captions.vtt"
+    }
+  ],
   "timeline": [
+    {
+      "date": "2026-12-02",
+      "title": "Five narrated walkthroughs from verified runs",
+      "summary": "In Fieldbook, Aggie assigns a sales territory. Four more purpose-built apps exercise scheduling a visit, creating an editorial story, changing a ticket priority and updating a reorder point. Each walkthrough pairs the real browser run with a saved-result check, narration and English captions.",
+      "images": []
+    },
     {
       "date": "2026-12-02",
       "title": "One verified walkthrough in the branded Studio",

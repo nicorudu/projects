@@ -5,9 +5,9 @@ Updated 2026-12-02. Read this first, then the [README](README.md).
 ## 1. Where it stands
 
 - **What it is.** A tool that takes a plain-language request, carries out the task once in a test copy of a web app, checks the result, and writes a how-to guide from that run.
-- **Status.** Building a local Studio for verified territory-assignment guides on a fictional CRM.
-- **What works.** Studio can assign a client to a territory, show the verification evidence, and export an edited guide. The command-line model planner can also create a client. The automated suite grew from 51 passing checks on December 1 to 52 on December 2. In the separate November 27 trial, all 40 repeated model runs and one additional short-session run passed the grader used that day.
-- **Pending validation.** A person new to the fictional CRM still needs to follow a guide independently. The first test on another application is also pending.
+- **Status.** Building a local guide studio with five verified fictional app demos.
+- **What works.** Studio can assign a client to a territory, show the verification evidence, and export an edited guide. Four additional purpose-built sandboxes exercise appointment scheduling, story creation, ticket priority and a numeric reorder point with independently checked results. The command-line model planner can also create a Fieldbook client. The automated suite grew from 51 passing checks on December 1 to 52 on December 2. In the separate November 27 trial, all 40 repeated model runs and one additional short-session run passed the grader used that day.
+- **Pending validation.** A person new to the fictional CRM still needs to follow a guide independently. A held-out trial on an independently built, unfamiliar application is also pending.
 - **Two repositories.**
   - Private `nicorudu/aggie`: the working home, with the code and the planning notes.
   - Public `nicorudu/projects`, folder `aggie/`: this write-up and pictures of real output. No source.
@@ -15,7 +15,7 @@ Updated 2026-12-02. Read this first, then the [README](README.md).
 ## 2. Next validation milestones
 
 - **Reader test.** Have three people who are new to the fictional CRM follow the exported guide independently on a fresh copy. Check each saved assignment.
-- **Second application.** Choose an authorized sandbox with fictional records and independently verify a supported task’s saved result.
+- **Unfamiliar application.** Choose an independently built, authorized sandbox with fictional records, hold out its workflow instructions and independently verify a supported task’s saved result.
 
 ## 3. Rules
 
@@ -29,4 +29,4 @@ Updated 2026-12-02. Read this first, then the [README](README.md).
 
 ## 4. Refreshing the pictures
 
-The `guide-*` images document the November 27 illustrated export. The six `studio-*` WebPs show the branded Studio during the same verified Maple Street Bakery run (Central to West). Refresh them together from a verified synthetic portfolio session. The two `design-*-overview.webp` images show the complete Studio and identity canvases at reduced resolution. Keep editable sources and working artwork in the private project archive. Use captured application and guide screenshots to show the workflow in detail.
+The `guide-*` images document the November 27 illustrated export. The six `studio-*` WebPs show the branded Studio during the same verified Maple Street Bakery run (Central to West). Refresh them together from a verified synthetic portfolio session. The five entries in `showcase.json` pair each verified recording with its poster, English captions and video checksum. The singular `walkthrough` entry repeats Fieldbook for older consumers. The two `design-*-overview.webp` images show the complete Studio and identity canvases at reduced resolution. Keep editable sources and working artwork in the private project archive. Use captured application and guide screenshots to show the workflow in detail.

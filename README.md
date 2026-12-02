@@ -6,12 +6,14 @@ Hardware and software builds by Nicolas Rueda. Portfolio: [nicorueda.com/lab](ht
 
 | Project | Type | Status | Description |
 |---|---|---|---|
-| [agent-controller](./agent-controller) | Hardware | In build: the dock screens run in a simulator; dock board flashed; display test next | Desk dock + detachable controller for Claude Code and other AI agents (hardware + firmware + Python) |
+| [agent-controller](./agent-controller) | Hardware | Building: first shell ready to print (screen fixed at 55°, weighted so it stays put); dock screens run in a simulator; display test next | Desk dock + detachable controller for Claude Code and other AI agents (hardware + firmware + Python) |
 | [mitzi](./mitzi) | Hardware | Planning: idea, research and Phase 0 done; phone prototype next | Glasses with a language tutor inside: they label your world, build your flashcards, and give you a conversation partner who sees what you see (first language: Japanese) |
 | [neuralband](./neuralband) | Hardware | Building. Gyro rate and joystick modes available. First live joystick trial next. | Camera-free wrist controller for pointing, grabbing, and dragging (XIAO firmware + Swift) |
 | [live-interpreter](./live-interpreter) | Software | Planning: formal plan written, build starts next | Real-time translated phone calls and conversations in a natural, matched voice (TypeScript + Python) |
 | [pimi](./pimi) | Software | Building: runs my real pipeline end to end; topic research, scripting and finishing a reel tested through the app | A studio sidekick for my short videos: a desktop app in front of Claude Code that finds topics, writes the scripts, edits the reels and gets the post ready (Node.js + Preact) |
 | [aggie](./aggie) | Software | Building a local Studio for verified territory-assignment guides on a fictional CRM | Type a task; it does it once in a test copy of a web app and writes the how-to guide with real screenshots and a check that it worked (TypeScript + Claude API) |
+| [wispr-faux](./wispr-faux) | Software | In daily use: steps 1–6 of the plan done; a week of real use to find what needs fixing | Push-to-talk dictation for the Mac (and Windows), transcribed and cleaned up on the computer (Swift + C#) |
+| [relay](./relay) | Software | Mac source beta (0.3.0 beta 1), tested with Codex CLI and Claude Code on Apple silicon | Menu-bar app that warns when Codex or Claude Code nears its usage limit and hands the work to the other agent (Swift + Python) |
 
 Each status line matches the project's `showcase.json`, the file nicorueda.com reads. When a project's status changes, update both.
 

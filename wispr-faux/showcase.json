@@ -1,0 +1,26 @@
+{
+  "slug": "wispr-faux",
+  "title": "Wispr Faux",
+  "tagline": "Hold a key, speak, release: the text appears in whatever app you're typing in, transcribed and cleaned up on the Mac.",
+  "status": "build",
+  "status_text": "In daily use: steps 1–6 of the plan done; a week of real use to find what needs fixing",
+  "updated": "2026-11-12",
+  "tags": "Swift, SwiftUI, AppKit, WhisperKit, Whisper large-v3 turbo, MLX, Qwen3, C#/.NET, whisper.cpp",
+  "hero": "",
+  "hero_alt": "",
+  "repo": "https://github.com/nicorudu/projects/tree/main/wispr-faux",
+  "timeline": [
+    {
+      "date": "2026-11-12",
+      "title": "Lists, emails and other languages",
+      "summary": "Cleanup lays out dictated lists and emails, handles longer corrections like \"make that 60k, no sorry, 55,000\", and works in Spanish and French without translating. A Windows version with the same features followed the same day.",
+      "images": []
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Dictation end to end, in one day",
+      "summary": "Hold Control, speak, release: the text is transcribed on the Mac and pasted where the cursor is, in 1.2–1.7 seconds for a long dictation. Stumbles are cleaned up by a small local model, with a guard that rejects any reply that adds or rewords.",
+      "images": []
+    }
+  ]
+}

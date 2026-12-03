@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-03 — Filmed FPV practice
+
+I calibrated the bracelet and recorded a full Guided run, from the simulator start screen to the finish. The scoreboard showed **10.5 seconds, all five gates, and zero misses**. The recording is saved for a future episode.
+
 ## 2026-12-02 — Workspace control preview
 
 I flew several rounds with both bracelet profiles and found them equally easy on the first course. The latest runs on Original and Guided both showed 10.9 seconds with zero misses. The best Guided run stayed at 10.3 seconds. The course left little room for error, and the result is specific to these five gates.

@@ -6,7 +6,7 @@ Newest first.
 
 The Mac app now has a first-person simulator with five gates. The bracelet handles pitch and roll, and the keyboard handles altitude and yaw. I can fly the same course with my original joystick settings or the guided correction and compare time and misses. The first version uses assisted flight and the Mac display.
 
-The keyboard cleared the first gate in the live app, and Escape paused the run. The bracelet connected and calibrated at about 100 Hz, and both steering profiles were available. All 20 automated tests passed. With the Guided bracelet profile, I then cleared all five gates twice with zero misses, first in 15.1 seconds and then in 13.8 seconds. The Original-profile comparison is still ahead. [Handoff](HANDOFF.md#2-next-milestones)
+The keyboard cleared the first gate in the live app, and Escape paused the run. The bracelet connected and calibrated at about 100 Hz, and both steering profiles were available. All 20 automated tests passed. With the Guided bracelet profile, I then cleared all five gates with zero misses in 15.1, 13.8, and 10.3 seconds. The Original-profile comparison is still ahead. [Handoff](HANDOFF.md#2-next-milestones)
 
 ## 2026-12-02 — Guided joystick calibration
 

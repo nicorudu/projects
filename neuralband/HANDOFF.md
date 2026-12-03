@@ -5,7 +5,7 @@ Updated 2026-12-02. Read this first, then the [README](README.md).
 ## 1. Where it stands
 
 - **What it is.** A camera-free wrist controller for the Mac: a XIAO nRF52840 Sense in a printed cradle and a native Swift app that turns wrist motion into pointer movement.
-- **Status.** Building. Five-gate FPV simulator running on the Mac. Bracelet comparison next.
+- **Status.** Building. Mac workspace control preview available. Both bracelet profiles flown in FPV.
 - **What works.** The wristband completed three gyro-rate puck drops and moved the real Mac pointer. Held-tilt joystick and guided correction were then tested live. Nico completed all 12 guided holds and preferred how the guided profile felt. Pointer traces were mixed across freehand passes. The five-gate FPV course now runs on the Mac with both bracelet profiles available. The keyboard cleared gate one in the live app, and all 20 Swift tests passed.
 - **Two repositories.**
   - Private `nicorudu/neuralband`: the working home, with the app, firmware, CAD, parts list and planning notes.
@@ -13,11 +13,11 @@ Updated 2026-12-02. Read this first, then the [README](README.md).
 
 ## 2. Next milestones
 
-1. **Try the Original profile on the same course.** Guided cleared all five gates with zero misses in 15.1, 13.8, and 10.3 seconds. Compare time, misses, and ease of lining up.
-2. **Film the comparison.** Record the first-person view, then show how the existing Mac pointer test helped tune the wrist controls.
-3. **Work toward goggles.** Try an FPV headset and conventional controller takeover after the simulator runs are repeatable. A controlled real-drone trial comes later.
+1. **Try everyday workspace tasks.** Open a file, drag a window, and scroll across apps with wrist steering and keyboard shortcuts. Confirm that disconnect ends control and releases a held button.
+2. **Keep both bracelet profiles in the FPV trainer.** Nico found them equally easy. Latest runs were 10.9 seconds with zero misses in each, and Guided had a 10.3-second best.
+3. **Return to goggles after workspace practice.** Repeatable simulator runs and conventional takeover come before exploring a real-drone trial.
 
-[FPV build log](BUILDLOG.md#2026-12-02--first-fpv-gate-course) · [Guided calibration write-up](BUILDLOG.md#2026-12-02--guided-joystick-calibration)
+[Workspace build log](BUILDLOG.md#2026-12-02--workspace-control-preview) · [Guided calibration write-up](BUILDLOG.md#2026-12-02--guided-joystick-calibration)
 
 ## 3. Rules
 

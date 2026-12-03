@@ -2,11 +2,17 @@
 
 Newest first.
 
+## 2026-12-02 — Workspace control preview
+
+I flew several rounds with both bracelet profiles and found them equally easy on the first course. The latest runs on Original and Guided both showed 10.9 seconds with zero misses. The best Guided run stayed at 10.3 seconds. The course left little room for error, and the result is specific to these five gates.
+
+I’m putting everyday Mac control first while keeping the simulator for practice. The new Workspace tab lets tilt steering stay active across apps. Keyboard shortcuts handle clicking, dragging, right-clicking, and scrolling. I verified clicks in a separate Mac window and that stopping releases a held button. The next trial is using the bracelet to open a file, drag a window, and scroll through an everyday app.
+
 ## 2026-12-02 — First FPV gate course
 
 The Mac app now has a first-person simulator with five gates. The bracelet handles pitch and roll, and the keyboard handles altitude and yaw. I can fly the same course with my original joystick settings or the guided correction and compare time and misses. The first version uses assisted flight and the Mac display.
 
-The keyboard cleared the first gate in the live app, and Escape paused the run. The bracelet connected and calibrated at about 100 Hz, and both steering profiles were available. All 20 automated tests passed. With the Guided bracelet profile, I then cleared all five gates with zero misses in 15.1, 13.8, and 10.3 seconds. The Original-profile comparison is still ahead. [Handoff](HANDOFF.md#2-next-milestones)
+The keyboard cleared the first gate in the live app, and Escape paused the run. The bracelet connected and calibrated at about 100 Hz, and both steering profiles were available. All 20 automated tests passed. With the Guided bracelet profile, I then cleared all five gates with zero misses in 15.1, 13.8, and 10.3 seconds. The subsequent Original/Guided comparison is recorded above. [Handoff](HANDOFF.md#2-next-milestones)
 
 ## 2026-12-02 — Guided joystick calibration
 

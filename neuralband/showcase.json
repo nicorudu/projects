@@ -3,13 +3,19 @@
   "title": "NeuralBand",
   "tagline": "A camera-free wrist controller for pointing, grabbing, and dragging on a computer.",
   "status": "build",
-  "status_text": "Building. Five-gate FPV simulator running on the Mac. Bracelet comparison next.",
+  "status_text": "Building. Mac workspace control preview available. Both bracelet profiles flown in FPV.",
   "updated": "2026-12-02",
   "tags": "XIAO nRF52840 Sense, Swift, macOS, IMU, sEMG",
   "hero": "media/web/cursor-test.webp",
   "hero_alt": "The Mac cursor test window showing a completed simulated drag",
   "repo": "https://github.com/nicorudu/projects/tree/main/neuralband",
   "timeline": [
+    {
+      "date": "2026-12-02",
+      "title": "Workspace control preview",
+      "summary": "Both bracelet steering profiles completed the FPV course. The next priority is everyday Mac control, starting with wrist steering across apps and keyboard shortcuts for click, drag, and scroll.",
+      "images": []
+    },
     {
       "date": "2026-12-02",
       "title": "First FPV gate course on the Mac",

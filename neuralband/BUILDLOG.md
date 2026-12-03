@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-03 — Mac pinch-to-click preview
+
+The Mac app now has a calibrator for a forearm muscle signal. Pinch to press, keep pinching while steering to drag, and relax to release. The detector passed synthetic signal tests, and the keyboard shortcuts still work with the current bracelet. The next step is adding one MyoWare channel over a battery-powered wireless connection.
+
 ## 2026-12-03 — Filmed FPV practice
 
 I calibrated the bracelet and recorded a full Guided run, from the simulator start screen to the finish. The scoreboard showed **10.5 seconds, all five gates, and zero misses**. The recording is saved for a future episode.

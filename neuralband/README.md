@@ -10,17 +10,17 @@ I started with a camera-free wrist controller for the Mac. Now I want to use the
 
 ## Status
 
-**Building. Mac workspace control preview available. Both bracelet profiles flown in FPV.**
+**Building. Mac pinch preview ready for MyoWare integration.**
 
 | Area | State |
 |---|---|
 | Hardware | A Seeed XIAO nRF52840 Sense in a printed curved cradle (v0.3), streaming gyro and accelerometer data over USB at about 100 Hz |
 | Gyro rate mode | Tested live: three wrist-steered puck drops, and the band moved the real Mac pointer. Crossing a wide display took more wrist rotation than was comfortable. |
 | Joystick mode | Holding a tilt keeps the pointer moving. Returning to neutral stops it. Both the original and guided joystick profiles were tried live on the Mac. |
-| Mac app | Native Swift app with saved speed tuning, a guided calibration toggle, and keyboard shortcuts for repeat tests. All 17 Swift tests passed. |
+| Mac app | Native Swift app with saved speed tuning, a guided calibration toggle, and keyboard shortcuts for repeat tests. All 24 Swift tests passed. |
 | FPV simulator | Five gates with assisted first-person flight. The latest Original and Guided runs each took 10.9 seconds with zero misses. |
 | Workspace | Wrist steering stays active across Mac apps in the Workspace preview. Keyboard shortcuts handle click, drag, and scroll. |
-| Muscle input | Planned: one forearm sEMG channel to press and release, then more channels if one is not enough |
+| Muscle input | Mac pinch calibration and click/drag passed synthetic tests. Live testing needs the MyoWare sensor and battery-powered wireless link. |
 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
 

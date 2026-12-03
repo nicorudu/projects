@@ -3,13 +3,19 @@
   "title": "NeuralBand",
   "tagline": "A camera-free wrist controller for pointing, grabbing, and dragging on a computer.",
   "status": "build",
-  "status_text": "Building. Mac workspace control preview available. Both bracelet profiles flown in FPV.",
-  "updated": "2026-12-02",
+  "status_text": "Building. Mac pinch preview ready for MyoWare integration.",
+  "updated": "2026-12-03",
   "tags": "XIAO nRF52840 Sense, Swift, macOS, IMU, sEMG",
   "hero": "media/web/cursor-test.webp",
   "hero_alt": "The Mac cursor test window showing a completed simulated drag",
   "repo": "https://github.com/nicorudu/projects/tree/main/neuralband",
   "timeline": [
+    {
+      "date": "2026-12-03",
+      "title": "Mac pinch-to-click preview",
+      "summary": "The workspace app calibrates a muscle signal for click and held drag. Synthetic tests passed. The current bracelet keeps its keyboard shortcuts while the MyoWare wireless setup is planned.",
+      "images": []
+    },
     {
       "date": "2026-12-02",
       "title": "Workspace control preview",

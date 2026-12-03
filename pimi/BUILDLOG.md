@@ -4,6 +4,11 @@ Newest first. Each entry covers what changed, why, and what it showed.
 
 ---
 
+## 2026-12-03 — The whole system on one page
+- **[ARCHITECTURE.md](ARCHITECTURE.md)** walks through everything behind the reels, bottom to top: the single-purpose skills, the reel skill that puts them in order, the folders where reference reels turn into the house style, the engine, the app, and a day's batch from topic research to posting.
+- **Two diagrams** in `media/web/`: the five layers with the services outside the PC (`architecture-system.svg`), and a day's batch in three lanes with its three checkpoints (`architecture-batch.svg`). Both are SVG in Pimi's colours, checked by rendering them in Chrome.
+- It describes the full setup with HeyGen connected through its API on the Premium plan: Record becomes a phase of the skill, and I approve each script before any credits are spent and each reel before it posts.
+
 ## 2026-11-28 — The first reel finished through the app
 - **It worked end to end.** One reel went from a HeyGen export to "Ready to post" in 19 minutes with no question to me: import, transcript, timing, build, check, frame review, render, loudness, keyword DM, thumbnail to my phone folder, index.
 - **A surprise it handled itself.** The export had white bars instead of black, so the first import kept the bars and made no cut-out. The run noticed it in the frames, taught the import script to look for bars on the inverted picture too, and imported again.

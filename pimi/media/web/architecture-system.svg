@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250" role="img" aria-labelledby="title desc">
+  <title id="title">Pimi: the whole system</title>
+  <desc id="desc">Five layers from top to bottom. Me, with three checkpoints and posting. Pimi, a local app with screens and a local server. The engine, Claude Code through the Agent SDK. The skills: the nicorudu-reels skill with its phases, calling last30days, humanizer, create-viral-content, hyperframes and media-use. The workspace folders: taste (reference reels, breakdowns, playbook, locked template) and state (Topics to Film, the reel index, reel folders, research archive). Outside the PC: Instagram, FewChat, the open web and the HeyGen API. The screens re-read the files directly.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A9ADBC"/></marker>
+    <marker id="ahc" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FF705E"/></marker>
+    <marker id="aha" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F5BC58"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#176B50"/></marker>
+  </defs>
+  <style>
+    .h { font-family: Poppins, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-weight: 600; }
+    .b { font-family: Inter, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .m { font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace; }
+    .lab { font-family: Inter, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1.1px; fill: #A9ADBC; }
+    .band { fill: #1A1D29; stroke: #343849; stroke-width: 1.2; }
+    .box { fill: #242736; stroke: #343849; stroke-width: 1.2; }
+    .out { fill: #242736; stroke: #4A4F65; stroke-width: 1.2; }
+    .me { fill: #F5BC58; fill-opacity: 0.12; stroke: #F5BC58; stroke-width: 1.5; }
+    .file { fill: #F7F3EA; stroke: #176B50; stroke-width: 1.5; }
+    .chip { fill: #2F3345; }
+    .ink { fill: #F5F3EF; }
+    .ink2 { fill: #C6C9D6; }
+    .ink3 { fill: #A9ADBC; }
+    .coral { fill: #FF705E; }
+    .dark { fill: #141414; }
+    .darkish { fill: #4B4F47; }
+    .arrow { fill: none; stroke: #A9ADBC; stroke-width: 1.6; }
+    .wire { fill: none; stroke: #4A4F65; stroke-width: 1.4; }
+  </style>
+
+  <rect x="0" y="0" width="1000" height="1250" rx="24" fill="#151722"/>
+
+  <!-- Title -->
+  <text x="56" y="52" class="h ink" font-size="26">Pimi: the whole system</text>
+  <text x="56" y="80" class="b ink3" font-size="14.5">Each layer has one job. The process lives in one skill, and the files on disk are the state.</text>
+
+  <!-- Outside column header -->
+  <text x="772" y="134" class="lab">OUTSIDE THE PC</text>
+
+  <!-- ============ Band A: me ============ -->
+  <rect x="56" y="112" width="700" height="104" rx="16" class="band"/>
+  <text x="76" y="138" class="lab" fill="#F5BC58" style="fill:#F5BC58">ME · I DECIDE AT THREE POINTS, THEN POST</text>
+
+  <rect x="72" y="154" width="158" height="44" rx="10" class="me"/>
+  <circle cx="92" cy="176" r="11" fill="#F5BC58"/>
+  <text x="92" y="180.5" class="b" font-size="12.5" font-weight="700" fill="#151722" text-anchor="middle">1</text>
+  <text x="110" y="181" class="b ink" font-size="14" font-weight="600">Pick topics</text>
+
+  <rect x="242" y="154" width="158" height="44" rx="10" class="me"/>
+  <circle cx="262" cy="176" r="11" fill="#F5BC58"/>
+  <text x="262" y="180.5" class="b" font-size="12.5" font-weight="700" fill="#151722" text-anchor="middle">2</text>
+  <text x="280" y="181" class="b ink" font-size="14" font-weight="600">Approve scripts</text>
+
+  <rect x="412" y="154" width="158" height="44" rx="10" class="me"/>
+  <circle cx="432" cy="176" r="11" fill="#F5BC58"/>
+  <text x="432" y="180.5" class="b" font-size="12.5" font-weight="700" fill="#151722" text-anchor="middle">3</text>
+  <text x="450" y="181" class="b ink" font-size="14" font-weight="600">Approve reels</text>
+
+  <rect x="582" y="154" width="158" height="44" rx="10" class="me" stroke-dasharray="5 4"/>
+  <text x="661" y="181" class="b ink" font-size="14" font-weight="600" text-anchor="middle">Post on Instagram</text>
+
+  <!-- Instagram -->
+  <rect x="772" y="148" width="196" height="56" rx="10" class="out"/>
+  <text x="790" y="172" class="b ink" font-size="14" font-weight="600">Instagram</text>
+  <text x="790" y="191" class="b ink3" font-size="12">where the reels go</text>
+  <path d="M740 176 H769" class="arrow" stroke="#F5BC58" style="stroke:#F5BC58" marker-end="url(#aha)"/>
+
+  <!-- A <-> B -->
+  <path d="M180 218 V259" class="arrow" marker-end="url(#ah)"/>
+  <text x="192" y="244" class="b ink3" font-size="12.5">a button press</text>
+  <path d="M470 259 V218" class="arrow" marker-end="url(#ah)"/>
+  <text x="482" y="244" class="b ink3" font-size="12.5">progress, approvals, questions</text>
+
+  <!-- ============ Band B: Pimi ============ -->
+  <rect x="56" y="262" width="700" height="216" rx="16" class="band" style="stroke:#FF705E;stroke-width:1.5"/>
+  <text x="76" y="288" class="lab" style="fill:#FF705E">PIMI · A LOCAL APP ON MY PC (127.0.0.1)</text>
+
+  <rect x="72" y="302" width="300" height="160" rx="12" class="box"/>
+  <text x="90" y="328" class="h ink" font-size="15">Screens</text>
+  <text x="90" y="354" class="b ink2" font-size="13">Pipeline board, grouped by what's next</text>
+  <text x="90" y="375" class="b ink2" font-size="13">Topics: find, pick, start reels</text>
+  <text x="90" y="396" class="b ink2" font-size="13">Reel page: Script → Record →</text>
+  <text x="90" y="417" class="b ink2" font-size="13">Finish → Post</text>
+  <text x="90" y="438" class="b ink2" font-size="13">House style · Activity · Settings</text>
+
+  <rect x="388" y="302" width="352" height="160" rx="12" class="box"/>
+  <text x="406" y="328" class="h ink" font-size="15">Local server</text>
+  <text x="406" y="356" class="m coral" font-size="13">prompts</text>
+  <text x="500" y="356" class="b ink2" font-size="13">what each button asks for</text>
+  <text x="406" y="380" class="m coral" font-size="13">agent</text>
+  <text x="500" y="380" class="b ink2" font-size="13">starts runs, waits for my answers</text>
+  <text x="406" y="404" class="m coral" font-size="13">milestones</text>
+  <text x="500" y="404" class="b ink2" font-size="13">ticks steps from real commands</text>
+  <text x="406" y="428" class="m coral" font-size="13">workspace</text>
+  <text x="500" y="428" class="b ink2" font-size="13">reads the files, every time</text>
+
+  <!-- B <-> C -->
+  <path d="M180 480 V521" class="arrow" marker-end="url(#ah)"/>
+  <text x="192" y="506" class="b ink3" font-size="12.5">the request I used to type</text>
+  <path d="M470 521 V480" class="arrow" marker-end="url(#ah)"/>
+  <text x="482" y="506" class="b ink3" font-size="12.5">live activity</text>
+
+  <!-- ============ Band C: engine ============ -->
+  <rect x="56" y="524" width="700" height="92" rx="16" class="band"/>
+  <text x="76" y="550" class="lab">ENGINE · CLAUDE CODE THROUGH THE AGENT SDK</text>
+  <text x="76" y="578" class="b ink" font-size="14">One session per run · my Claude Code sign-in · same skills and memory as my chats</text>
+  <text x="76" y="600" class="b ink2" font-size="13">Up to three runs at once, the rest wait in a queue · approvals and questions go to the app</text>
+
+  <!-- FewChat -->
+  <rect x="772" y="540" width="196" height="60" rx="10" class="out"/>
+  <text x="790" y="565" class="b ink" font-size="14" font-weight="600">FewChat</text>
+  <text x="790" y="584" class="b ink3" font-size="12">keyword DMs, on Cloudflare</text>
+
+  <!-- Instagram <-> FewChat -->
+  <path d="M870 207 V537" class="arrow" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <text x="882" y="364" class="b ink3" font-size="12">comments in,</text>
+  <text x="882" y="381" class="b ink3" font-size="12">DMs out</text>
+
+  <!-- C -> D -->
+  <path d="M180 618 V659" class="arrow" marker-end="url(#ah)"/>
+  <text x="192" y="644" class="b ink3" font-size="12.5">loads the reel skill</text>
+
+  <!-- ============ Band D: skills ============ -->
+  <rect x="56" y="662" width="700" height="212" rx="16" class="band"/>
+  <text x="76" y="688" class="lab">SKILLS · IN CLAUDE CODE'S SKILLS FOLDER</text>
+
+  <rect x="72" y="702" width="668" height="86" rx="12" class="box" style="stroke:#FF705E;stroke-width:1.5"/>
+  <text x="90" y="728" class="m coral" font-size="15" font-weight="700">nicorudu-reels</text>
+  <text x="228" y="728" class="b ink2" font-size="13">my reel skill: the whole process, written once</text>
+
+  <rect x="90" y="744" width="78" height="28" rx="14" class="chip"/>
+  <text x="129" y="763" class="b ink" font-size="13" text-anchor="middle">1 Topics</text>
+  <rect x="176" y="744" width="78" height="28" rx="14" class="chip"/>
+  <text x="215" y="763" class="b ink" font-size="13" text-anchor="middle">2 Script</text>
+  <rect x="262" y="744" width="84" height="28" rx="14" class="chip" style="stroke:#FF705E;stroke-width:1.2"/>
+  <text x="304" y="763" class="b ink" font-size="13" text-anchor="middle">3 Record</text>
+  <rect x="354" y="744" width="78" height="28" rx="14" class="chip"/>
+  <text x="393" y="763" class="b ink" font-size="13" text-anchor="middle">4 Finish</text>
+  <rect x="440" y="744" width="92" height="28" rx="14" class="chip"/>
+  <text x="486" y="763" class="b ink" font-size="13" text-anchor="middle">Thumbnail</text>
+  <rect x="540" y="744" width="116" height="28" rx="14" class="chip"/>
+  <text x="598" y="763" class="b ink" font-size="13" text-anchor="middle">Style changes</text>
+
+  <!-- wires to building blocks -->
+  <path d="M131 788 V806 M253.5 788 V806 M402 788 V806 M558.5 788 V806 M685 788 V806" class="wire"/>
+
+  <rect x="72" y="806" width="118" height="54" rx="10" class="box"/>
+  <text x="131" y="828" class="b ink" font-size="14" font-weight="600" text-anchor="middle">last30days</text>
+  <text x="131" y="846" class="b ink3" font-size="12" text-anchor="middle">topic research</text>
+
+  <rect x="197.5" y="806" width="112" height="54" rx="10" class="box"/>
+  <text x="253.5" y="828" class="b ink" font-size="14" font-weight="600" text-anchor="middle">humanizer</text>
+  <text x="253.5" y="846" class="b ink3" font-size="12" text-anchor="middle">plain words</text>
+
+  <rect x="317" y="806" width="170" height="54" rx="10" class="box"/>
+  <text x="402" y="828" class="b ink" font-size="14" font-weight="600" text-anchor="middle">create-viral-content</text>
+  <text x="402" y="846" class="b ink3" font-size="12" text-anchor="middle">hooks and captions</text>
+
+  <rect x="494.5" y="806" width="128" height="54" rx="10" class="box"/>
+  <text x="558.5" y="828" class="b ink" font-size="14" font-weight="600" text-anchor="middle">hyperframes</text>
+  <text x="558.5" y="846" class="b ink3" font-size="12" text-anchor="middle">capture, edit, render</text>
+
+  <rect x="630" y="806" width="110" height="54" rx="10" class="box"/>
+  <text x="685" y="828" class="b ink" font-size="14" font-weight="600" text-anchor="middle">media-use</text>
+  <text x="685" y="846" class="b ink3" font-size="12" text-anchor="middle">HeyGen, voices</text>
+
+  <!-- Skill -> FewChat (elbow up the gutter) -->
+  <path d="M740 716 H764 V570 H769" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- The open web -->
+  <rect x="772" y="716" width="196" height="56" rx="10" class="out"/>
+  <text x="790" y="740" class="b ink" font-size="14" font-weight="600">The open web</text>
+  <text x="790" y="759" class="b ink3" font-size="12">research, real screenshots</text>
+  <path d="M740 744 H769" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- HeyGen -->
+  <rect x="772" y="806" width="196" height="56" rx="10" class="out" style="stroke:#FF705E;stroke-width:1.2"/>
+  <text x="790" y="830" class="b ink" font-size="14" font-weight="600">HeyGen API</text>
+  <text x="790" y="849" class="b ink3" font-size="12">my avatar and my voice</text>
+  <path d="M740 833 H769" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- D -> E -->
+  <path d="M180 876 V915" class="arrow" marker-end="url(#ah)"/>
+  <text x="192" y="901" class="b ink3" font-size="12.5">reads and writes the files</text>
+
+  <!-- ============ Band E: workspace ============ -->
+  <rect x="56" y="918" width="700" height="274" rx="16" class="band" style="stroke:#3E8F70;stroke-width:1.5"/>
+  <text x="76" y="944" class="lab">WORKSPACE · THE NICORUDU.AI FOLDERS · THE SOURCE OF TRUTH</text>
+  <text x="76" y="970" class="lab" style="font-size:10.5px">TASTE: WHAT A REEL SHOULD BE</text>
+  <text x="408" y="970" class="lab" style="font-size:10.5px">STATE: WHERE EACH REEL IS</text>
+
+  <!-- taste chain -->
+  <rect x="72" y="982" width="320" height="32" rx="8" class="file"/>
+  <text x="88" y="1003" class="m dark" font-size="13">Reference Videos - Reels\</text>
+  <path d="M96 1014 V1034" class="arrow" marker-end="url(#ah)"/>
+  <text x="110" y="1029" class="b ink3" font-size="12">rea-video breakdown, reviewed by eye</text>
+
+  <rect x="72" y="1036" width="320" height="32" rx="8" class="file"/>
+  <text x="88" y="1057" class="m dark" font-size="13">Breakdowns\&lt;id&gt;\style_spec.md</text>
+  <path d="M96 1068 V1088" class="arrow" marker-end="url(#ah)"/>
+  <text x="110" y="1083" class="b ink3" font-size="12">folded into</text>
+
+  <rect x="72" y="1090" width="320" height="32" rx="8" class="file"/>
+  <text x="88" y="1111" class="m dark" font-size="13">CONTENT-PLAYBOOK.md</text>
+  <path d="M96 1122 V1142" class="arrow" marker-end="url(#ah)"/>
+  <text x="110" y="1137" class="b ink3" font-size="12">locks the look</text>
+
+  <rect x="72" y="1144" width="320" height="32" rx="8" class="file"/>
+  <text x="88" y="1165" class="m dark" font-size="13">reel-template\ · STYLE.md</text>
+
+  <!-- state -->
+  <rect x="408" y="982" width="332" height="44" rx="8" class="file"/>
+  <text x="424" y="1001" class="m dark" font-size="13">Topics to Film\</text>
+  <text x="424" y="1018" class="b darkish" font-size="12">videos whose topic I want to cover</text>
+
+  <rect x="408" y="1032" width="332" height="44" rx="8" class="file"/>
+  <text x="424" y="1051" class="m dark" font-size="13">reels\INDEX.md</text>
+  <text x="424" y="1068" class="b darkish" font-size="12">one row per reel: where it stands</text>
+
+  <rect x="408" y="1082" width="332" height="44" rx="8" class="file"/>
+  <text x="424" y="1101" class="m dark" font-size="13">reels\NN-slug\</text>
+  <text x="424" y="1118" class="b darkish" font-size="12">script, beats, shots, guide, caption, video, cover</text>
+
+  <rect x="408" y="1132" width="332" height="44" rx="8" class="file"/>
+  <text x="424" y="1151" class="m dark" font-size="13">Last30Days\</text>
+  <text x="424" y="1168" class="b darkish" font-size="12">every research run, kept</text>
+
+  <!-- Files -> screens (the screens re-read the files) -->
+  <path d="M56 1050 H34 V382 H69" class="arrow" marker-end="url(#ah)"/>
+  <text x="27" y="716" class="b ink3" font-size="12" text-anchor="middle" transform="rotate(-90 27 716)">the screens re-read the files</text>
+
+  <!-- Legend -->
+  <rect x="56" y="1213" width="14" height="14" rx="4" class="me"/>
+  <text x="78" y="1225" class="b ink3" font-size="12.5">I decide</text>
+  <rect x="160" y="1213" width="14" height="14" rx="4" fill="none" stroke="#FF705E" stroke-width="1.5"/>
+  <text x="182" y="1225" class="b ink3" font-size="12.5">Pimi and my reel skill</text>
+  <rect x="346" y="1213" width="14" height="14" rx="4" class="file"/>
+  <text x="368" y="1225" class="b ink3" font-size="12.5">files on disk</text>
+  <rect x="480" y="1213" width="14" height="14" rx="4" class="out"/>
+  <text x="502" y="1225" class="b ink3" font-size="12.5">outside the PC</text>
+</svg>

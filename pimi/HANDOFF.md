@@ -1,6 +1,6 @@
 # Handoff — Pimi
 
-Updated 2026-12-02. Read this first, then the [README](README.md).
+Updated 2026-12-03. Read this first, then the [README](README.md) and the [architecture](ARCHITECTURE.md).
 
 ## 1. Where it stands
 

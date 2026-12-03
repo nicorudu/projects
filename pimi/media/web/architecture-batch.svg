@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" width="1000" height="1200" role="img" aria-labelledby="title desc">
+  <title id="title">A day's batch in Pimi</title>
+  <desc id="desc">Three lanes: me, Pimi with Claude Code, and services outside the PC. Pimi finds topics with last30days. I pick three. Pimi scripts the three at once, capturing the real pages. I approve the scripts; no HeyGen credits are spent before this. Pimi records each one with the HeyGen API, then finishes it: import, transcript, timing, build, check, frame review, render, loudness, keyword DM in FewChat and the cover to my phone folder. I approve each reel or send a fix back to Finish. I post by hand on Instagram, and comments with the keyword get the DM from FewChat.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A9ADBC"/></marker>
+    <marker id="aha" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F5BC58"/></marker>
+  </defs>
+  <style>
+    .h { font-family: Poppins, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-weight: 600; }
+    .b { font-family: Inter, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .m { font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace; }
+    .lab { font-family: Inter, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1.1px; }
+    .lane { fill: #1A1D29; stroke: #343849; stroke-width: 1.2; }
+    .me { fill: #F5BC58; fill-opacity: 0.12; stroke: #F5BC58; stroke-width: 1.5; }
+    .pimi { fill: #242736; stroke: #FF705E; stroke-width: 1.4; }
+    .back { fill: #2F3345; stroke: #FF705E; stroke-width: 1.2; stroke-opacity: 0.45; }
+    .out { fill: #242736; stroke: #4A4F65; stroke-width: 1.2; }
+    .ink { fill: #F5F3EF; }
+    .ink2 { fill: #C6C9D6; }
+    .ink3 { fill: #A9ADBC; }
+    .arrow { fill: none; stroke: #A9ADBC; stroke-width: 1.6; }
+    .fix { fill: none; stroke: #F5BC58; stroke-width: 1.6; stroke-dasharray: 6 4; }
+  </style>
+
+  <rect x="0" y="0" width="1000" height="1200" rx="24" fill="#151722"/>
+
+  <text x="40" y="52" class="h ink" font-size="26">A day's batch</text>
+  <text x="40" y="80" class="b ink3" font-size="14.5">Three checkpoints where I decide. Everything between them runs by itself.</text>
+
+  <!-- Lanes -->
+  <rect x="40" y="104" width="288" height="1032" rx="16" class="lane"/>
+  <rect x="344" y="104" width="380" height="1032" rx="16" class="lane"/>
+  <rect x="740" y="104" width="220" height="1032" rx="16" class="lane"/>
+  <text x="60" y="130" class="lab" fill="#F5BC58">ME</text>
+  <text x="364" y="130" class="lab" fill="#FF705E">PIMI + CLAUDE CODE</text>
+  <text x="760" y="130" class="lab" fill="#A9ADBC">OUTSIDE THE PC</text>
+
+  <!-- R1: Find topics -->
+  <rect x="360" y="152" width="348" height="92" rx="12" class="pimi"/>
+  <text x="378" y="178" class="h ink" font-size="15.5">Find topics</text>
+  <text x="690" y="178" class="m ink3" font-size="12" text-anchor="end">Phase 1</text>
+  <text x="378" y="202" class="b ink2" font-size="13">Reads the reel log so nothing repeats, runs</text>
+  <text x="378" y="222" class="b ink2" font-size="13">last30days, ranks five topics with evidence</text>
+
+  <rect x="756" y="160" width="188" height="76" rx="10" class="out"/>
+  <text x="772" y="184" class="b ink" font-size="14" font-weight="600">Last 30 days online</text>
+  <text x="772" y="204" class="b ink3" font-size="12">Reddit, X, YouTube,</text>
+  <text x="772" y="221" class="b ink3" font-size="12">TikTok, Instagram, GitHub</text>
+  <path d="M711 198 H753" class="arrow" marker-start="url(#ah)" marker-end="url(#ah)"/>
+
+  <!-- R1 -> R2 -->
+  <path d="M360 226 H184 V271" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- R2: Pick topics -->
+  <rect x="56" y="274" width="256" height="78" rx="12" class="me"/>
+  <circle cx="78" cy="296" r="11" fill="#F5BC58"/>
+  <text x="78" y="300.5" class="b" font-size="12.5" font-weight="700" fill="#151722" text-anchor="middle">1</text>
+  <text x="96" y="301" class="h ink" font-size="15.5">Pick topics</text>
+  <text x="72" y="324" class="b ink2" font-size="12">Tick three. Any can be my own idea,</text>
+  <text x="72" y="341" class="b ink2" font-size="12">a Topics to Film video or the shelf.</text>
+
+  <!-- R2 -> R3 -->
+  <path d="M312 313 H546 V367" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- R3: Script x3 -->
+  <rect x="372" y="370" width="348" height="124" rx="12" class="back"/>
+  <rect x="366" y="376" width="348" height="124" rx="12" class="back"/>
+  <rect x="360" y="382" width="348" height="124" rx="12" class="pimi"/>
+  <text x="378" y="408" class="h ink" font-size="15.5">Script ×3, at the same time</text>
+  <text x="690" y="408" class="m ink3" font-size="12" text-anchor="end">Phase 2</text>
+  <text x="378" y="432" class="b ink2" font-size="13">Checks every fact on the real page, captures</text>
+  <text x="378" y="452" class="b ink2" font-size="13">and crops the screenshots, writes the script</text>
+  <text x="378" y="472" class="b ink2" font-size="13">with a humanizer pass, the beats, the guide,</text>
+  <text x="378" y="492" class="b ink2" font-size="13">the caption, the thumbnail and a log row</text>
+
+  <rect x="756" y="400" width="188" height="76" rx="10" class="out"/>
+  <text x="772" y="424" class="b ink" font-size="14" font-weight="600">The real pages</text>
+  <text x="772" y="444" class="b ink3" font-size="12">each claim checked,</text>
+  <text x="772" y="461" class="b ink3" font-size="12">captured as screenshots</text>
+  <path d="M723 438 H753" class="arrow" marker-start="url(#ah)" marker-end="url(#ah)"/>
+
+  <!-- R3 -> R4 -->
+  <path d="M360 494 H184 V533" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- R4: Approve scripts -->
+  <rect x="56" y="536" width="256" height="80" rx="12" class="me"/>
+  <circle cx="78" cy="558" r="11" fill="#F5BC58"/>
+  <text x="78" y="562.5" class="b" font-size="12.5" font-weight="700" fill="#151722" text-anchor="middle">2</text>
+  <text x="96" y="563" class="h ink" font-size="15.5">Approve scripts</text>
+  <text x="72" y="587" class="b ink2" font-size="12">Approve, ask for a change, or hold.</text>
+  <text x="72" y="604" class="b ink2" font-size="12">No HeyGen credits spent before this.</text>
+
+  <!-- R4 -> R5 -->
+  <path d="M312 576 H546 V631" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- R5: Record x3 -->
+  <rect x="372" y="634" width="348" height="96" rx="12" class="back"/>
+  <rect x="366" y="640" width="348" height="96" rx="12" class="back"/>
+  <rect x="360" y="646" width="348" height="96" rx="12" class="pimi"/>
+  <text x="378" y="672" class="h ink" font-size="15.5">Record</text>
+  <text x="690" y="672" class="m ink3" font-size="12" text-anchor="end">Phase 3</text>
+  <text x="378" y="696" class="b ink2" font-size="13">Sends the script to HeyGen: my avatar and</text>
+  <text x="378" y="716" class="b ink2" font-size="13">my voice, 9:16. Waits, then saves the video</text>
+  <text x="378" y="734" class="b ink3" font-size="12">in the reel's heygen folder</text>
+
+  <rect x="756" y="654" width="188" height="76" rx="10" class="out" style="stroke:#FF705E"/>
+  <text x="772" y="678" class="b ink" font-size="14" font-weight="600">HeyGen API</text>
+  <text x="772" y="698" class="b ink3" font-size="12">Premium plan; a re-run</text>
+  <text x="772" y="715" class="b ink3" font-size="12">picks up the same job</text>
+  <path d="M723 692 H753" class="arrow" marker-start="url(#ah)" marker-end="url(#ah)"/>
+
+  <!-- R5 -> R6 -->
+  <path d="M546 742 V757" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- R6: Finish x3 -->
+  <rect x="372" y="760" width="348" height="124" rx="12" class="back"/>
+  <rect x="366" y="766" width="348" height="124" rx="12" class="back"/>
+  <rect x="360" y="772" width="348" height="124" rx="12" class="pimi"/>
+  <text x="378" y="798" class="h ink" font-size="15.5">Finish</text>
+  <text x="690" y="798" class="m ink3" font-size="12" text-anchor="end">Phase 4</text>
+  <text x="378" y="822" class="b ink2" font-size="13">Import, fix the transcript, time the motion,</text>
+  <text x="378" y="842" class="b ink2" font-size="13">build, layout check, frame review, render,</text>
+  <text x="378" y="862" class="b ink2" font-size="13">loudness, keyword DM, cover to my phone</text>
+  <text x="378" y="884" class="b ink3" font-size="12">about 15 to 20 minutes a reel</text>
+
+  <rect x="756" y="772" width="188" height="56" rx="10" class="out"/>
+  <text x="772" y="796" class="b ink" font-size="14" font-weight="600">Phone folder</text>
+  <text x="772" y="815" class="b ink3" font-size="12">the cover, via iCloud</text>
+  <path d="M723 800 H753" class="arrow" marker-end="url(#ah)"/>
+
+  <rect x="756" y="840" width="188" height="56" rx="10" class="out"/>
+  <text x="772" y="864" class="b ink" font-size="14" font-weight="600">FewChat</text>
+  <text x="772" y="883" class="b ink3" font-size="12">the keyword DM goes live</text>
+  <path d="M723 868 H753" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- R6 -> R7 (inner elbow) and fix loop R7 -> R6 (outer elbow) -->
+  <path d="M360 870 H130 V923" class="arrow" marker-end="url(#ah)"/>
+  <path d="M92 926 V846 H357" class="fix" marker-end="url(#aha)"/>
+  <text x="104" y="838" class="b" font-size="12" fill="#F5BC58">a fix goes back to Finish</text>
+
+  <!-- R7: Approve reels -->
+  <rect x="56" y="926" width="256" height="80" rx="12" class="me"/>
+  <circle cx="78" cy="952" r="11" fill="#F5BC58"/>
+  <text x="78" y="956.5" class="b" font-size="12.5" font-weight="700" fill="#151722" text-anchor="middle">3</text>
+  <text x="96" y="957" class="h ink" font-size="15.5">Approve reels</text>
+  <text x="72" y="977" class="b ink2" font-size="12">Watch each reel. Approve it, or say</text>
+  <text x="72" y="994" class="b ink2" font-size="12">what to fix and it renders again.</text>
+
+  <!-- R7 -> R8 -->
+  <path d="M184 1006 V1033" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- R8: Post by hand -->
+  <rect x="56" y="1036" width="256" height="80" rx="12" class="me" stroke-dasharray="5 4"/>
+  <text x="72" y="1063" class="h ink" font-size="15.5">Post by hand</text>
+  <text x="72" y="1087" class="b ink2" font-size="12">Caption, cover, AI label. Then</text>
+  <text x="72" y="1104" class="b ink2" font-size="12">Mark as posted in Pimi.</text>
+
+  <rect x="756" y="1044" width="188" height="56" rx="10" class="out"/>
+  <text x="772" y="1068" class="b ink" font-size="14" font-weight="600">Instagram</text>
+  <text x="772" y="1087" class="b ink3" font-size="12">the reel goes live</text>
+  <path d="M312 1072 H753" class="arrow" stroke="#F5BC58" style="stroke:#F5BC58" marker-end="url(#aha)"/>
+
+  <!-- Instagram <-> FewChat -->
+  <path d="M820 1041 V899" class="arrow" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <text x="832" y="962" class="b ink3" font-size="12">a comment with</text>
+  <text x="832" y="979" class="b ink3" font-size="12">the keyword gets</text>
+  <text x="832" y="996" class="b ink3" font-size="12">the DM</text>
+
+  <!-- Legend -->
+  <rect x="40" y="1159" width="14" height="14" rx="4" class="me"/>
+  <text x="62" y="1171" class="b ink3" font-size="12.5">I decide</text>
+  <rect x="144" y="1159" width="14" height="14" rx="4" class="pimi"/>
+  <text x="166" y="1171" class="b ink3" font-size="12.5">Pimi runs it</text>
+  <rect x="268" y="1159" width="14" height="14" rx="4" class="out"/>
+  <text x="290" y="1171" class="b ink3" font-size="12.5">outside the PC</text>
+  <rect x="404" y="1163" width="14" height="14" rx="4" class="back"/>
+  <rect x="400" y="1159" width="14" height="14" rx="4" class="pimi"/>
+  <text x="430" y="1171" class="b ink3" font-size="12.5">stacked: one run per reel, three at once</text>
+</svg>

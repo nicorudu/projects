@@ -24,7 +24,7 @@ So the process stayed exactly where it was, in a Claude Code skill, and Pimi bec
 | Look | Midnight and coral, with the Pimi logo and mascot |
 | Platform | Windows 11, Node 20+, Claude Code signed in |
 
-**Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
+**Follow along:** [Architecture](ARCHITECTURE.md) · [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
 
 The code and design system are in a private repository for now. This folder holds the write-up and screenshots of the real app.
 
@@ -62,6 +62,8 @@ The coral twin arches are the body and the two dots of the logo are the eyes. Ea
 The eyes on their own are the "I'm on it" signal: they look around while a job runs, look up when Pimi needs me, and wink when it is done.
 
 ## How it works
+
+The whole system, from the skills underneath to a day's batch of reels, with diagrams: [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ```
 button ─► local server ─► Claude Code (Agent SDK) ─► the reel skill and its tools ─► files in the content workspace

@@ -13,7 +13,7 @@ Updated 2026-12-02. Read this first, then the [README](README.md).
 
 ## 2. Next milestones
 
-1. **Fly both bracelet profiles through the Mac course.** Use the same five gates for Original and Guided. Compare completion time, missed gates, and ease of lining up.
+1. **Try the Original profile on the same course.** Guided cleared all five gates twice with zero misses, at 15.1 and 13.8 seconds. Compare time, misses, and ease of lining up.
 2. **Film the comparison.** Record the first-person view, then show how the existing Mac pointer test helped tune the wrist controls.
 3. **Work toward goggles.** Try an FPV headset and conventional controller takeover after the simulator runs are repeatable. A controlled real-drone trial comes later.
 

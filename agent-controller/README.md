@@ -6,16 +6,16 @@ A desk dock with a 4" screen plus a detachable controller with keys, a thumbstic
 
 ## Status: in build
 
-Building: first shell ready to print (screen fixed at 55°, weighted so it stays put); dock screens run in a simulator; display test next.
+Building: the dock's display runs on the bench, showing live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions and a shared to-do list; shell ready to print.
 
 | Area | State |
 |---|---|
 | Design | Rev 3b: the screen sits in a wedge at a fixed 55° and never folds. The controller still detaches from the dock's front wall. |
 | Shell | Print set v0.2 of the dock is ready: five parts, no supports, with coin weights low in the front so a tap on the screen cannot rock it back. The controller's printable shell is next. |
 | Parts | Mostly ordered, from a shopping list that names one exact product and quantity per line |
-| Companion app | Live Claude Code status, and approvals answered from a stand-in device, tested against real Claude Code |
-| Dock screens | Agent list, detail page, approvals, voice screen, toasts and a disconnect banner, running in a simulator driven by the real companion app |
-| Firmware | Dock board flashed with a hello sketch; display and touch bench test written, waiting on jumper wires |
+| Companion app | Live status from Claude Code, Codex, Cursor, the ChatGPT and Claude Mac apps and Grok bots, sent to the dock over USB. Approvals from Claude Code; risky Cursor commands show as "Needs you". A shared to-do list in Apple Reminders |
+| Dock screens | Agent list with each app's logo and the Claude usage in the header, detail page, approvals, a To-dos page, voice screen, toasts and a disconnect banner. They run on the real display and in a simulator |
+| Firmware | The dock board drives the 4" display and its touch layer on the breadboard, talks to the Mac over USB and reconnects by itself. The controller's keys and stick come next |
 | Voice pipeline, platform plug-ins | Planned |
 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
@@ -38,7 +38,7 @@ The dock's screens are one library that both the simulator and the dock board co
 
 | Agents | Approval |
 |---|---|
-| ![The agent list: one row per running coding agent with its status](media/web/sim-01-agents.webp) | ![An approval on the dock screen, waiting for Send](media/web/sim-02-approval.webp) |
+| ![The agent list: one row per session with its app's logo, its status and the start of its reply](media/web/sim-13-agents-app-logos.webp) | ![An approval on the dock screen, waiting for Send](media/web/sim-14-approval.webp) |
 
 | Detail | Voice |
 |---|---|

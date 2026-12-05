@@ -4,6 +4,47 @@ Newest first. Each entry covers what changed and why, with pictures where there 
 
 ---
 
+## 2026-12-04 — Jamie manages the to-dos
+- Jamie, the executive-assistant bot, now keeps the To-dos list: she adds what Nico mentions, ticks what's done, and covers it in her 6:30 am brief and an evening wrap. Her changes show on the dock.
+- Jamie's row now shows her working even while her chat is open in Grok Bot, and shows WAITING when a bot needs Nico.
+
+## 2026-12-04 — To-dos on the dock
+- The dock has a To-dos page next to Agents. Swipe right to see the list, tap a box to tick it off (it ticks on the phone too), swipe left to go back.
+- The dock's touch screen works for the first time: swipes and taps reach the app.
+- Changes made on the phone or by Jamie show on the dock within a few seconds.
+
+## 2026-12-04 — A shared to-do list
+- To-dos now live in one Apple Reminders list, "To-dos", which the phone, Jamie, the companion app and the dock all share.
+- The companion app can list, add and tick to-dos, and agents can add their own.
+
+## 2026-12-04 — Grok bots join the dock
+- Every Grok bot now shows on the dock by its name while it is working on something, and leaves when it is done.
+- Jamie, the pinned executive-assistant bot, always has a row: working, done or idle, with the start of her latest reply.
+- Both were confirmed on the real dock.
+
+## 2026-12-04 — Cursor joins the dock
+- Cursor's agent chats now show on the dock: working, then done, with the start of Cursor's reply and the chat's own title.
+- Risky terminal commands (deleting, pushing, installing, downloading, deploying) show as "Needs you". Until the controller's keys exist, Cursor asks on screen; then the dock will answer.
+- A chat appears once it gets a message, and one stuck working for 30 minutes turns idle.
+- Codex was confirmed on the real dock.
+
+## 2026-12-04 — The display works, every agent shows its app's logo, and Codex, ChatGPT and Claude chats join the dock
+- The dock now talks to the Mac over its USB cable and shows the real sessions as they work. It finds the Mac by itself and reconnects when the app restarts.
+- Wired the 4" display to the dock board on the breadboard. A safety check caught its touch lines at 4.65 V on 5 V, so it now runs on 3.3 V. The touch test and every screen passed on the real display.
+- The dock now shows Codex threads (from the Codex command line and the Codex in the ChatGPT app), ChatGPT chats and Claude chats from the Mac apps, next to Claude Code. Each goes from working to done as it answers.
+- A chat worked in today stays on the dock after Nico moves on; one only opened shows while it is open.
+- Each session shows the logo of the app it runs in: Claude, ChatGPT and Codex, Cursor, Gemini, Grok and Meta AI.
+- Each row shows the session's automatic title on its small line, and on its large line what the agent is doing, then the start of its reply.
+- The Agents header shows how much of the 5-hour and 7-day Claude limits is used, and today's estimated spend.
+- Fixed coloured stripes that took over the real display once rows updated often: the dock now sends pictures to the display through the ESP32's hardware display driver.
+- Rare glitches in the screen's header were the long clock wire ringing: a 100 Ω resistor in that wire, a slower display link and a regular repaint fixed them.
+
+![Agents screen with each app's logo](media/web/sim-13-agents-app-logos.webp)
+
+![The fix: the clock wire runs through a 100 Ω resistor on the breadboard](media/web/dock-01-clock-wire-resistor.webp)
+
+---
+
 ## 2026-11-29 — Fixed-tilt screen chosen; the first printable dock
 - Nico chose the screen that never folds, fixed at 55°, with the controller still detachable. Everything sits solidly inside and no display pins get bent.
 - First printable version of the dock (print set v0.1): a base ring, a screen wedge that prints face-down, a removable back panel that holds the speaker, a bottom plate and four display tabs. No supports needed.

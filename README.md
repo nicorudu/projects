@@ -6,7 +6,7 @@ Hardware and software builds by Nicolas Rueda. Portfolio: [nicorueda.com/lab](ht
 
 | Project | Type | Status | Description |
 |---|---|---|---|
-| [agent-controller](./agent-controller) | Hardware | Building: first shell ready to print (screen fixed at 55°, weighted so it stays put); dock screens run in a simulator; display test next | Desk dock + detachable controller for Claude Code and other AI agents (hardware + firmware + Python) |
+| [agent-controller](./agent-controller) | Hardware | Building: the dock's display runs on the bench, showing live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions and a shared to-do list; shell ready to print | Desk dock + detachable controller for Claude Code and other AI agents (hardware + firmware + Python) |
 | [mitzi](./mitzi) | Hardware | Planning: idea, research and Phase 0 done; phone prototype next | Glasses with a language tutor inside: they label your world, build your flashcards, and give you a conversation partner who sees what you see (first language: Japanese) |
 | [neuralband](./neuralband) | Hardware | Building. Mac pinch preview ready for MyoWare integration. | Camera-free wrist controller for pointing, grabbing, and dragging (XIAO firmware + Swift) |
 | [live-interpreter](./live-interpreter) | Software | Planning: formal plan written, build starts next | Real-time translated phone calls and conversations in a natural, matched voice (TypeScript + Python) |

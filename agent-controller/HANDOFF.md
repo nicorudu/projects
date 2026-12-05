@@ -1,22 +1,23 @@
 # Handoff — AI Agent Controller
 
-Updated 2026-12-02. Read this first, then the [README](README.md).
+Updated 2026-12-04. Read this first, then the [README](README.md).
 
 ## 1. Where it stands
 
 - **What it is.** A desk dock with a 4" screen and a detachable controller for watching, approving and talking to AI coding agents, with a Python companion app on the computer.
-- **Status.** Building: first shell ready to print (screen fixed at 55°, weighted so it stays put); dock screens run in a simulator; display test next.
-- **What works.** The companion app shows live Claude Code status and answers approvals from a stand-in device. The dock's screens run in a simulator driven by the real app and compile for the dock board. Print set v0.2 of the dock passed its CAD checks.
+- **Status.** Building: the dock's display runs on the bench, showing live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions and a shared to-do list; shell ready to print.
+- **What works.** The dock board drives the real 4" display and its touch layer on the breadboard and shows live sessions sent over USB by the companion app: Claude Code, Codex, Cursor, ChatGPT and Claude chats, and Grok bots, each with its app's logo. The dock has a To-dos page that shares one Apple Reminders list with the phone and Jamie, the assistant bot. Print set v0.2 of the dock passed its CAD checks.
 - **Two repositories.**
   - Private `nicorudu/agent-controller`: the working home, with the code, firmware, CAD, parts lists and planning notes.
   - Public `nicorudu/projects`, folder `agent-controller/`: this write-up and pictures of real output. No source.
 
 ## 2. Next milestones
 
-1. Print dock set v0.2 and check the fit.
-2. Bench-test the 4" display and its touch layer, then run the dock screens on the real display.
+1. Send a to-do from the dock to Claude Code, which starts working on it in a new folder.
+2. Print dock set v0.2 and check the fit.
 3. Design the controller's printable shell.
 4. Measure every part with calipers and update the CAD for v0.3.
+5. Later: meetings (they need the mics and speech to text) and custom screens.
 
 ## 3. Rules
 

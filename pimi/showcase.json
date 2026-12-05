@@ -4,12 +4,27 @@
   "tagline": "A studio sidekick for my short videos: one desktop app that finds topics, writes the scripts, edits the reels and gets the post ready.",
   "status": "build",
   "status_text": "Building: runs my real pipeline end to end; topic research, scripting and finishing a reel tested through the app",
-  "updated": "2026-11-28",
+  "updated": "2026-12-03",
   "tags": "Claude Code, Claude Agent SDK, Node.js, Preact, HyperFrames, FFmpeg",
   "hero": "media/web/app-01-pipeline.webp",
   "hero_alt": "The pipeline board in Pimi: every reel as a frame, grouped by what it needs next, with the Pimi mascot saying five reels are ready to post",
   "repo": "https://github.com/nicorudu/projects/tree/main/pimi",
   "timeline": [
+    {
+      "date": "2026-12-03",
+      "title": "The whole system on one page",
+      "summary": "A new architecture page walks through everything behind the reels, bottom to top: the single-purpose skills, the reel skill that puts them in order, the folders where reference reels turn into the house style, the engine, the app, and a day's batch from topic research to posting. It covers the full setup with HeyGen connected through its API: I approve each script before any credits are spent, and each reel before it posts.",
+      "images": [
+        {
+          "src": "media/web/architecture-system.svg",
+          "alt": "Pimi's five layers, from the single-purpose skills up to the app, with the services outside the PC"
+        },
+        {
+          "src": "media/web/architecture-batch.svg",
+          "alt": "A day's batch in three lanes, from topic research to posting, with its three checkpoints"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "title": "The first reel finished through the app",

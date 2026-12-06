@@ -1,15 +1,61 @@
 {
   "slug": "per-my-last-nerve",
   "title": "Per My Last Nerve",
-  "tagline": "Turn a teacher’s classroom recap into a family email they can edit and copy. Drafting runs in the browser.",
+  "tagline": "For teachers who are fed up and tired of turning their frustration into parent-friendly emails. Say what you actually mean, and it rewrites it into a professional email for the family. Drafting runs in the browser.",
   "status": "build",
-  "status_text": "Live demo for fictional classroom notes",
-  "updated": "2026-12-05",
-  "tags": "TypeScript, React, WebGPU, WebLLM, education",
-  "hero": "media/web/home-desktop.webp",
-  "hero_alt": "The desktop workspace offers Speak and Type beside an empty email preview.",
+  "status_text": "Live demo for fictional classroom notes, with an optional account page",
+  "updated": "2026-12-06",
+  "tags": "TypeScript, React, WebGPU, WebLLM, Clerk, Cloudflare Workers, education",
+  "hero": "media/web/desk-desktop.webp",
+  "hero_alt": "The writing desk: \"What happened?\" over a folded paper plane, Speak and Type, and the fictional Objection! example: \"Get your kid together. If I hear 'objection' one more time, I'm going to need a law degree…\"",
   "repo": "https://github.com/nicorudu/projects/tree/main/per-my-last-nerve",
   "timeline": [
+    {
+      "date": "2026-12-06",
+      "title": "The examples talk like a fed-up teacher",
+      "summary": "The three fictional examples now read like what a teacher actually types after a rough day (\"Get your kid together…\"), while the family emails they turn into stay professional. The desk now says what it's for: say what you actually mean, and get a professional email for the family.",
+      "images": [
+        {
+          "src": "media/web/desk-desktop.webp",
+          "alt": "The writing desk with the Objection! example's teacher recap"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "An optional account page, checked on the live site",
+      "summary": "The live site has an Account page with email sign-in through Clerk; the writing desk still works for guests and loads nothing from it. On the public site a clean browser drafted a fictional incident in 197 seconds, and 70 seconds once the model was cached, with no off-site requests."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Family requests and meetings survive the rewrite",
+      "summary": "The writer keeps the facts, the family's requested action and the teacher's offer apart, so a family conversation and an optional meeting appear together. A tone change now rewrites only the request and the invitation, leaving the subject, facts and teacher edits word for word.",
+      "images": [
+        {
+          "src": "media/web/review-desktop.webp",
+          "alt": "Your email: the editable subject and body of the fictional math example, Warm, Neutral and Firm tones, Copy email and Finish & clear"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "A new writing desk",
+      "summary": "The desk was redesigned around a folded paper plane, with equal Speak and Type actions and three fictional examples that switch between the teacher's recap and the family email.",
+      "images": [
+        {
+          "src": "media/web/desk-desktop.webp",
+          "alt": "The writing desk with its three fictional examples"
+        },
+        {
+          "src": "media/web/composer-desktop.webp",
+          "alt": "Type your recap: a What happened? box, three tones, and a note that the writer runs on the device"
+        },
+        {
+          "src": "media/web/review-phone-desk.webp",
+          "alt": "The phone view of the editable fictional math email"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "title": "Fictional demo goes live",

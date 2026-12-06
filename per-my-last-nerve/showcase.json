@@ -4,12 +4,23 @@
   "tagline": "For teachers who are fed up and tired of turning their frustration into parent-friendly emails. Say what you actually mean, and it rewrites it into a professional email for the family. Drafting runs in the browser.",
   "status": "build",
   "status_text": "Live demo for fictional classroom notes, with an optional account page",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "tags": "TypeScript, React, WebGPU, WebLLM, Clerk, Cloudflare Workers, education",
   "hero": "media/web/desk-desktop.webp",
-  "hero_alt": "The writing desk: \"What happened?\" over a folded paper plane, equal Speak and Type actions, and three fictional examples",
+  "hero_alt": "The writing desk: \"What happened?\" over a folded paper plane, Speak and Type, and the fictional Objection! example: \"Get your kid together. If I hear 'objection' one more time, I'm going to need a law degree…\"",
   "repo": "https://github.com/nicorudu/projects/tree/main/per-my-last-nerve",
   "timeline": [
+    {
+      "date": "2026-12-06",
+      "title": "The examples talk like a fed-up teacher",
+      "summary": "The three fictional examples now read like what a teacher actually types after a rough day (\"Get your kid together…\"), while the family emails they turn into stay professional. The desk now says what it's for: say what you actually mean, and get a professional email for the family.",
+      "images": [
+        {
+          "src": "media/web/desk-desktop.webp",
+          "alt": "The writing desk with the Objection! example's teacher recap"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "title": "An optional account page, checked on the live site",

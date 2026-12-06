@@ -1,5 +1,11 @@
 # Build log — Per My Last Nerve
 
+## December 6, 2026
+
+- Rewrote the three fictional examples in a fed-up teacher's voice ("Get your kid together. If I hear 'objection' one more time, I'm going to need a law degree and a drink…"). The family emails they become are unchanged.
+- The desk, page title and search description now say what it's for: say what you actually mean, and get a professional email for the family.
+- Released to the live site and checked there: the new examples, the sign-in page, cache headers and no off-site requests. 27 unit checks and 17 Chrome journeys passed.
+
 ## December 5, 2026 (evening)
 
 - Opened an optional Account page with email sign-in and registration through Clerk, on the live site. The writing desk still works for guests and loads nothing from the sign-in service. Leaving the desk with a recap open offers to clear it, and signing in or out in another tab clears open desks. The production build, 27 unit checks and 17 Chrome journeys passed.

@@ -20,7 +20,7 @@ The demo opens with three fictional examples of its own, like a student who kept
 
 ![The writing desk: "What happened?" over a folded paper plane, equal Speak and Type actions, and three fictional examples with the teacher's recap shown.](media/web/desk-desktop.webp)
 
-*The writing desk. Each fictional example switches between the teacher's recap and the family email it becomes.*
+*The writing desk. Each fictional example switches between what the teacher actually typed and the family email it becomes.*
 
 ## Status
 

@@ -1,5 +1,7 @@
 # Per My Last Nerve
 
+Per My Last Nerve is for teachers who are fed up with a rough day and hate having to turn what they feel into a parent-friendly email. They say what they actually mean, in their own words, and it rewrites that into a professional email for the family: the facts, what happened, and what the teacher needs from home, with the venting left out.
+
 A teacher wants to tell a family about a math lesson. Their rough notes start with “If I hear ‘objection’ one more time, I’m going to need a law degree.” The part the family needs is specific. Their student called out “objection” three times while classmates were explaining their answers. The teacher wants help reminding the student to wait their turn.
 
 That fictional example opens instantly in the writing desk. Teachers can also type a made-up incident of their own, generate an email on their device, edit the subject and body, and copy the version they want to send.

@@ -1,0 +1,29 @@
+{
+  "slug": "per-my-last-nerve",
+  "title": "Per My Last Nerve",
+  "tagline": "Turn a teacher’s classroom recap into a family email they can edit and copy. Drafting runs in the browser.",
+  "status": "build",
+  "status_text": "Typed prototype tested in desktop Chrome with fictional classroom incidents",
+  "updated": "2026-12-05",
+  "tags": "TypeScript, React, WebGPU, WebLLM, education",
+  "hero": "media/web/home-desktop.webp",
+  "hero_alt": "The desktop workspace offers Speak and Type beside an empty email preview.",
+  "repo": "https://github.com/nicorudu/projects/tree/main/per-my-last-nerve",
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "title": "First on-device draft",
+      "summary": "Desktop Chrome generated and rephrased a fictional positive update on an Apple M4. Tests with reported conduct and ambiguous notes exposed gaps in factual accuracy.",
+      "images": [
+        {
+          "src": "media/web/home-desktop.webp",
+          "alt": "The desktop workspace offers Speak and Type beside an empty email preview."
+        },
+        {
+          "src": "media/web/review-phone.webp",
+          "alt": "The phone view shows the editable fictional math email and its Copy email and Finish & clear buttons."
+        }
+      ]
+    }
+  ]
+}

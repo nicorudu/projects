@@ -2,7 +2,9 @@
 
 Updated December 5, 2026.
 
-Typed prototype tested in desktop Chrome with fictional classroom incidents
+Live demo for fictional classroom notes
+
+[Open the public demo](https://permylastnerve.nicorueda.com/). Try one of its fictional examples, or use a supported WebGPU browser to draft from a made-up recap.
 
 The private working repository is `nicorudu/per-my-last-nerve`. It holds the implementation, tests, model configuration, build snapshot and full verification record. This public folder holds the project story and screenshots from fictional sessions.
 

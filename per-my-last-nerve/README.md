@@ -2,9 +2,19 @@
 
 Per My Last Nerve is for teachers who are fed up with a rough day and hate having to turn what they feel into a parent-friendly email. They say what they actually mean, in their own words, and it rewrites that into a professional email for the family: the facts, what happened, and what the teacher needs from home, with the venting left out.
 
-A teacher wants to tell a family about a math lesson. Their rough notes start with “If I hear ‘objection’ one more time, I’m going to need a law degree.” The part the family needs is specific. Their student called out “objection” three times while classmates were explaining their answers. The teacher wants help reminding the student to wait their turn.
+What the teacher types:
 
-That fictional example opens instantly in the writing desk. Teachers can also type a made-up incident of their own, generate an email on their device, edit the subject and body, and copy the version they want to send.
+> Get your kid together. Mason's shitty behavior is wrecking my classroom. Today he yelled over everyone during reading, knocked Ava's work off her desk, and told me "make me" when I asked him to sit. Twenty-six other kids are trying to learn in here. I'm done.
+
+What the family should get instead:
+
+> **Subject:** Mason's behavior in class today
+>
+> Hi, I wanted to let you know about a difficult day for Mason in class. During reading, he spoke over other students several times, knocked a classmate's work off her desk, and refused when I asked him to take his seat. It's getting in the way of his learning and his classmates'. Could you talk with him tonight about following directions in class? I'm glad to set up a time to talk if that would help.
+
+*Made up for this page, to show the idea: the venting goes in, the facts and the ask come out.*
+
+The demo opens with three fictional examples of its own, like a student who kept shouting "objection" during math until the teacher said they'd need a law degree. Teachers can also type a made-up incident of their own, generate an email on their device, edit the subject and body, and copy the version they want to send.
 
 [Try the demo with fictional details](https://permylastnerve.nicorueda.com/)
 

@@ -4,11 +4,15 @@ A teacher wants to tell a family about a math lesson. Their rough notes start wi
 
 That fictional example opens instantly in the prototype. Teachers can also type a made-up incident of their own, generate an email on their device, edit the subject and body, and copy the version they want to send.
 
+[Try the demo with fictional details](https://permylastnerve.nicorueda.com/)
+
 ![The desktop workspace offers Speak and Type beside an empty email preview.](media/web/home-desktop.webp)
+
+*The first desktop prototype.*
 
 ## Status
 
-Typed prototype tested in desktop Chrome with fictional classroom incidents
+Live demo for fictional classroom notes
 
 The live writer runs through WebGPU. In one test on an M4 Mac, it took 56 seconds with the model cached to turn a new note about Bryn returning two paintbrushes after art club into a family email. It kept the count, the teacher’s observation, and the reason for the praise. A repeat test also preserved those details when the teacher chose a firmer tone.
 

@@ -1,12 +1,10 @@
-# Build log — Mouthit
+# Build log — MouthIt
 
 ## December 10, 2026
 
 - Added an English / Español language toggle. Clips, vocabulary, corrections, memory, eval, and cleanup are scoped per language. Spanish built-in training phrases shipped; live Spanish decode stays off until an ONNX model is wired.
-- Bound the Colab personal-finetune runner (time caps, lexicon-first path) and added one-click install of export corrections into personal memory, so a lexicon export can load without leaving a Colab cell running overnight.
-- Hosted a no-upload Colab runner from the app and served it through a public raw URL for notebook use.
-- Added a one-time agent pickup link for large clip exports (gzip JSON, short-lived token).
-- Shipped the personal training studio: prompted mouth-crop recording, vocabulary, clip review/delete/export, a held-out evaluation view, and Save correction on the dictation desk. Hardened `/api/cleanup` with identity checks, body caps, and a per-user rate limit.
+- The personal fine-tune runner in Colab now has time limits and saves vocabulary corrections first. Corrections from an export install in the app with one click.
+- Shipped the personal training studio: prompted mouth-crop recording, vocabulary, clip review/delete/export, a held-out evaluation view, and Save correction on the dictation desk. Text cleanup now needs a signed-in user and is rate-limited.
 - Fixed empty live transcripts: MediaPipe WASM version alignment, freer frame capture, WASM ONNX path, and a longer Mouth Mode hold before decode.
 - First browser silent lip-dictation build: webcam (no mic), MediaPipe lips, 88×88 mouth crops, Auto-AVSR LRS3 int8 CTC in ONNX Runtime Web, Raw vs Cleaned panels, optional LLM cleanup when a key is bound.
 
@@ -14,6 +12,6 @@
 
 ## December 9, 2026
 
-- Audited an overnight Colab hang: unbounded model download / session init and a blocking download dialog. Replaced the path with a lexicon-first, time-capped runner that writes corrections early.
+- Found why an overnight Colab run hung (a model download with no time limit and a dialog that blocked it) and replaced it with a time-limited runner that saves corrections early.
 
 ![Training studio empty state](media/web/train-desktop.webp)

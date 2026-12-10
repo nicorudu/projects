@@ -1,6 +1,6 @@
-# Mouthit
+# MouthIt
 
-Mouthit is a lip-reading input app for people who need to type without speaking out loud. You mouth words silently at a webcam, and it turns that into text. Typical uses are writing in a quiet public place, or at a computer while someone nearby is asleep.
+MouthIt is a lip-reading input app for people who need to type without speaking out loud. You mouth words silently at a webcam, and it turns that into text. Typical uses are writing in a quiet public place, or at a computer while someone nearby is asleep.
 
 It runs in the browser. Recognition stays on the device: the microphone is never requested, and live video is not uploaded for decoding. You get a raw transcript, a cleaned version you can copy, and a confidence meter so weak readings are easier to spot.
 

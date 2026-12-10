@@ -1,4 +1,4 @@
-# Handoff — Mouthit
+# Handoff — MouthIt
 
 Updated December 10, 2026.
 

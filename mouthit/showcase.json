@@ -1,6 +1,6 @@
 {
   "slug": "mouthit",
-  "title": "Mouthit",
+  "title": "MouthIt",
   "tagline": "Mouth words silently at a webcam and it types them. For quiet places and late-night writing when someone nearby is asleep. Recognition stays in the browser.",
   "status": "build",
   "status_text": "Building: silent lip dictation in the browser, with a personal training studio",

@@ -1,21 +1,21 @@
 # Handoff — Live Interpreter
 
-Updated 2026-12-02. Read this first, then the [README](README.md).
+Updated 2026-12-09. Read this first, then the [README](README.md).
 
 ## 1. Where it stands
 
-- **What it is.** Real-time translated phone calls and conversations in a natural, matched voice, on a regular phone call, in a shared web room, or face to face.
-- **Status.** Planning: formal plan written, build starts next.
-- **Done.** Research, use cases, the v0 spec, the decision log and plan version 1.1. v0 is English ↔ Spanish.
+- **What it is.** Real-time translated phone calls to any phone. A matched voice, a web room and in-person mode come after the first release.
+- **Status.** Planning: plan restarted as a production build, phone calls first.
+- **Done.** Research, use cases, the decision log and plan version 2.0 (2026-12-09), which replaces the November plan. Release 1.0 is English ↔ Spanish, for one user, built to production standard on cloud APIs.
 - **Two repositories.**
-  - Private `nicorudu/live-interpreter`: the working home, with the plan, spec, research and, from M0, the code.
+  - Private `nicorudu/live-interpreter`: the working home, with the plan, research and, from Phase 0, the code.
   - Public `nicorudu/projects`, folder `live-interpreter/`: this write-up. No source.
 
 ## 2. Next milestones
 
-1. **M0:** the scaffold, adapter interfaces and an automated end-to-end test with fake engines.
-2. **M1:** a one-way Spanish → English pipe on the Mac, free path first, with latency measured at every stage.
-3. Matched voices, then the web room, the phone bridge and in-person mode, which together make v0.
+1. **Phase 0:** the foundation: design doc, tests on every push, audio conversion and an automated end-to-end test with a fake engine.
+2. **Phase 1:** the first translated phone call, English ↔ Spanish, with the delay measured.
+3. Hardening, the web console and a quality suite, which together make release 1.0.
 
 ## 3. Rules
 

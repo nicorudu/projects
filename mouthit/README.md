@@ -14,9 +14,7 @@ A personal training studio records prompted **mouth crops only** (88×88), not f
 
 Building: silent lip dictation in the browser, with a personal training studio
 
-On a single-speaker export of 27 prompted clips, stock Auto-AVSR LRS3 int8 CTC scored **36.0% raw WER** on 5 held-out clips (22 used for the rest of the set). That is a small personal sample, not a public benchmark. Open-vocabulary webcam lip reading remains noisy; short phrases, good lighting, and the confidence meter help.
-
-The training studio can export clips, install lexicon corrections from a measured export, and run held-out eval (raw vs adapted WER) once clips exist. A private test build is in use behind sign-in; it is not linked here.
+Short phrases, good lighting, and the confidence meter help day-to-day use. The training studio can export clips, install lexicon corrections from an export, and run a held-out evaluation view once clips exist. A private test build is in use behind sign-in; it is not linked here.
 
 ![Training studio with camera off: English prompts, vocabulary box, zero clips, and export controls.](media/web/train-desktop.webp)
 
@@ -25,7 +23,7 @@ The training studio can export clips, install lexicon corrections from a measure
 ## Next
 
 - Wire a Spanish in-browser ONNX when a redistributable pair is available.
-- Grow the personal clip set and re-measure held-out WER after lexicon and any offline fine-tune.
+- Grow the personal clip set and use the held-out evaluation view after lexicon work and any offline fine-tune.
 - Optional: browser extension that inserts cleaned text into the focused field (clipboard copy works today).
 
 [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)

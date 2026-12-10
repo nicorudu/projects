@@ -1,0 +1,16 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Run output and test databases
+runs/
+.data/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

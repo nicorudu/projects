@@ -4,6 +4,14 @@ Newest first. Each entry covers what changed, why, and what it showed.
 
 ---
 
+## 2026-12-09 — Plan restarted as a production build
+- **Nico restarted the plan** to build this professionally as a real service, using paid cloud APIs.
+- **Phone calls come first.** The first release is a translated call to any phone, English ↔ Spanish, with Nico as the only user.
+- **Cloud APIs only.** OpenAI `gpt-realtime-translate` does the live translation. The free path on open models and a Mac mini is parked; a real service can't depend on a computer at home.
+- **Production standard** means sign-in, spend caps, spoken notices when something fails, tests on every push, alerts and a runbook.
+- **Matched voice, the web room and more languages** come after the first release.
+- Next: the foundation, then the first translated call.
+
 ## 2026-11-19 — Plan version 1.1: Spanish first, phone before languages
 - Nico answered the plan's open questions.
 - **v0 is English ↔ Spanish only.** Spanish is the largest language gap in US schools. The other seven languages (M5) come right after v0.

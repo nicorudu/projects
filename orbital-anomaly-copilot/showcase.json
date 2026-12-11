@@ -1,0 +1,83 @@
+{
+  "slug": "orbital-anomaly-copilot",
+  "title": "Orbital Anomaly Copilot",
+  "tagline": "Ask plain-English questions about what satellites in geostationary orbit have been doing and see the answer on a 3D globe. Built on public orbit data: code computes every number, the AI only picks the question and words the answer.",
+  "status": "build",
+  "status_text": "Built end to end on public data; demo video next",
+  "updated": "2026-12-11",
+  "tags": "Python, DuckDB, SGP4, FastAPI, CesiumJS, Claude API, tool use",
+  "hero": "media/web/globe-overview.webp",
+  "hero_alt": "About 550 geostationary satellites in a ring around Earth, foreign-owned in red and US and allied in blue, with flagged events on the left and the copilot on the right",
+  "repo": "https://github.com/nicorudu/projects/tree/main/orbital-anomaly-copilot",
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "title": "A shareable copy with a live copilot",
+      "summary": "The same globe, events and replay as a hosted page that reads a snapshot of the server's answers. Typed questions run on the viewer's own Claude account, and the six queries run as plain code over the snapshot, so Claude still only picks the query and words the answer.",
+      "images": [
+        {
+          "src": "media/web/copilot-answer.webp",
+          "alt": "The copilot's answer about Chinese satellites near USA 283, with caveats and the two queries it ran"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Replaying the Shijian docking without hindsight",
+      "summary": "Replay rebuilds any past window from the orbits published at each step. Shijian-25 and Shijian-21 go from about 12,700 km apart in May 2025 to a few km on June 13 and 0 km from July 3. The public catalog only showed them separating about three weeks after telescopes did.",
+      "images": [
+        {
+          "src": "media/web/replay-july3.webp",
+          "alt": "Replay of July 3, 2025: the two Shijian satellites 0.8 km apart, with the distance chart"
+        },
+        {
+          "src": "media/web/replay-june13.webp",
+          "alt": "Replay of June 13, 2025: the first close pass, 6.7 km apart"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The globe",
+      "summary": "About 550 satellites on a CesiumJS globe, colored by role with rings for recent unusual events. Click one for its profile, track and nearest neighbour; the copilot's answers light up the satellites they mention.",
+      "images": [
+        {
+          "src": "media/web/globe-overview.webp",
+          "alt": "The globe with flagged events and the copilot"
+        },
+        {
+          "src": "media/web/satellite-detail.webp",
+          "alt": "LUCH-5X's profile: parked at 10.01°E after moving 50.24° west in 30 days"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Questions answered, and the rule behind them",
+      "summary": "Claude picks one of a fixed set of queries and fills in the blanks; code computes every number. The first version subtracted two longitudes itself and called a westward move east, which is why the rule exists.",
+      "images": []
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Anomalies flagged and measured",
+      "summary": "Burns found per satellite against its own noise, glitchy public orbits filtered out, each burn scored against the satellite's previous 180 days. On MIT's SPLID test set it caught 89% of relocations within a day, and 77% of what it flagged was real.",
+      "images": [
+        {
+          "src": "media/web/board-architecture.webp",
+          "alt": "The architecture board: one band per week, from data sources to replay"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Data flowing",
+      "summary": "548 active geosynchronous satellites tagged by owner, newest orbits every 4 hours from CelesTrak and two years of history from Space-Track, about 765,000 orbits in one DuckDB file.",
+      "images": [
+        {
+          "src": "media/web/board-plan.webp",
+          "alt": "The build plan board: how it works, the timeline and key choices"
+        }
+      ]
+    }
+  ]
+}

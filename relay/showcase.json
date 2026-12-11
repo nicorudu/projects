@@ -4,7 +4,7 @@
   "tagline": "A Mac menu-bar app that warns when Codex or Claude Code nears its usage limit and hands the work to the other agent, with a checkpoint of where things stand.",
   "status": "build",
   "status_text": "Mac source beta (0.3.0 beta 1), tested with Codex CLI and Claude Code on Apple silicon",
-  "updated": "2026-11-25",
+  "updated": "2026-12-11",
   "tags": "Swift, AppKit, Python, Codex CLI, Claude Code hooks, macOS",
   "hero": "media/web/usage-warning.webp",
   "hero_alt": "Relay's warning: Codex is at 90% of its weekly window, with a button to save and hand off to Claude Code",
@@ -13,13 +13,33 @@
     {
       "date": "2026-11-25",
       "title": "Mac source beta",
-      "summary": "Relay watches both tools' usage, warns at 90%, and with one click checkpoints the current chat, saves a private snapshot, and opens the other agent in the same folder with the note.",
+      "summary": "Relay watches both tools' usage, warns at 90%, and with one click checkpoints the current chat, saves a private snapshot, and opens the other agent in the same folder with the note. It is now a native Swift menu-bar app with a build script and an installer for the Claude Code hooks, and a Codex to Claude Code to Codex round trip worked through the menu.",
       "images": [
         {
           "src": "media/web/usage-warning.webp",
           "alt": "Relay's warning: Codex is at 90% of its weekly window, with a button to save and hand off to Claude Code"
         }
       ]
+    },
+    {
+      "title": "One click from warning to the other agent",
+      "summary": "Relay sends the source chat a checkpoint request with a fresh ticket ID, waits up to ten minutes for a note between matching markers, archives the working files, writes a versioned note in the project and a private copy, then opens the other CLI in Terminal on that exact note.",
+      "images": []
+    },
+    {
+      "title": "Finding the right project and chat",
+      "summary": "Every five seconds Relay ranks project folders from running Codex and Claude Code processes and recent session activity, and works out which chats can actually receive a request. A manual switch covers a wrong guess.",
+      "images": []
+    },
+    {
+      "title": "A local service behind a token",
+      "summary": "Usage readings and actions moved into a small server on 127.0.0.1 with a token made fresh at each launch. It polls Codex every minute, opens Terminal through AppleScript, and spends an earned Codex reset only after a confirmation.",
+      "images": []
+    },
+    {
+      "title": "Reading both tools' usage",
+      "summary": "A terminal monitor reads Codex's rate-limit windows from its app server and Claude Code's five-hour and seven-day readings from its status line, and rings once at 90%. The first handoffs were by hand: copy a checkpoint request, paste it into the chat, open the other CLI on the note.",
+      "images": []
     }
   ]
 }

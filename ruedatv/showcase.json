@@ -4,28 +4,34 @@
   "tagline": "Our living room TV's own home screen, with the family calendar, the weather and sketches sent from a phone.",
   "status": "use",
   "status_text": "In use every day on our TV",
-  "updated": "2026-11-18",
+  "updated": "2026-12-11",
   "tags": "Android TV, Java, JavaScript, HDMI-CEC, Cloudflare Workers",
   "hero": "",
   "hero_alt": "",
   "repo": "https://github.com/nicorudu/projects/tree/main/ruedatv",
   "timeline": [
     {
+      "date": "2026-12-02",
+      "title": "Its own private repository",
+      "summary": "RuedaTV moved into its own private repository with the full history. The old fork left the Free My TV fork network and is archived as a private snapshot; this folder stays the public write-up.",
+      "images": []
+    },
+    {
       "date": "2026-11-18",
       "title": "A setup guide anyone can follow",
-      "summary": "Install it with Claude Code, then add a shared calendar, sketches from a phone, reminders and your own intro, one at a time. No personal details live in the code: private links go straight to the TV.",
+      "summary": "Install it with Claude Code, then add a shared calendar, sketches from a phone, reminders and your own intro, one at a time. No personal details live in the code: private links go straight to the TV, and a privacy check runs before every commit and on every push.",
       "images": []
     },
     {
       "date": "2026-11-12",
-      "title": "Reminders and sketch shortcuts",
-      "summary": "A shared reminders card fed by an iPhone Shortcut, and a sketch page that says who a drawing is from and sends a heart in one tap.",
+      "title": "Reminders, weather and sketch shortcuts",
+      "summary": "A shared reminders card fed by an iPhone Shortcut, the weather location picked on the TV instead of stored in the code, and a sketch page that says who a drawing is from and sends a heart in one tap.",
       "images": []
     },
     {
       "date": "2026-11-08",
       "title": "The web home screen and its intro",
-      "summary": "The week across the middle, a big sketch square and frosted glass, scaled to the TV. A RuedaTV intro plays when the TV reports power-on over HDMI-CEC.",
+      "summary": "The week across the middle, a big sketch square and frosted glass, scaled to the TV. A RuedaTV intro plays when the TV reports power-on over HDMI-CEC, after the TV's input card clears.",
       "images": []
     }
   ]

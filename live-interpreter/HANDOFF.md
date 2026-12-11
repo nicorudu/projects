@@ -5,7 +5,7 @@ Updated 2026-12-11. Read this first, then the [README](README.md).
 ## 1. Where it stands
 
 - **What it is.** Real-time translated phone calls to any phone. A server places two calls through Twilio and passes only translated speech between them, using OpenAI `gpt-realtime-translate`, one session per direction. A matched voice, a web room and in-person mode come after the first release.
-- **Status.** Planning: plan restarted as a production build, phone calls first.
+- **Status.** Building: foundation done, first translated call next.
 - **Done.** Research, use cases, the decision log and plan version 2.0 (2026-12-09), which replaces the November plan, updated to 2.1 on 2026-12-10. Release 1.0 is English ↔ Spanish, for one user, built to production standard on cloud APIs. The technical design, version 1 (2026-12-10).
 - **What works.** Phase 0, the foundation: audio conversion, the call bridge, a fake engine, the timing log, configuration, secrets and a health check, run by GitHub Actions on every push. From Phase 1: the Twilio audio connection with one-time tokens per leg, the coordinator that pairs the two legs, and the OpenAI translation engine. 116 tests pass, and a live check translates a Spanish sentence through the real API on every push (first translated speech 2.6 s after the speaker began). No real phone call has been made yet.
 - **Two repositories.**

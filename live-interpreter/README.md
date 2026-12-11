@@ -14,7 +14,7 @@ Both sides want the conversation to happen. This project is my attempt to make i
 
 ## Status
 
-Planning: plan restarted as a production build, phone calls first.
+Building: foundation done, first translated call next.
 
 | Area | State |
 |---|---|

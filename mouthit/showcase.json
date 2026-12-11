@@ -4,7 +4,7 @@
   "tagline": "Mouth words silently at a webcam and it types them. For quiet places and late-night writing when someone nearby is asleep. Recognition stays in the browser.",
   "status": "build",
   "status_text": "Building: silent lip dictation in the browser, with a personal training studio",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "tags": "TypeScript, Next.js, ONNX Runtime Web, MediaPipe, Auto-AVSR, lip reading",
   "hero": "media/web/dictation-desktop.webp",
   "hero_alt": "MouthIt dictation desk with the camera off: English and Español toggles, empty webcam stage, Mouth Mode, and empty Raw and Cleaned panels",
@@ -13,13 +13,19 @@
     {
       "date": "2026-12-10",
       "title": "English and Spanish language scopes",
-      "summary": "A language toggle scopes clips, vocabulary, corrections, and cleanup per language. Spanish prompts and lexicon work; live Spanish decode waits on a public in-browser ONNX.",
+      "summary": "A language toggle scopes clips, vocabulary, corrections, memory, eval and cleanup per language. Spanish prompts and lexicon work; live Spanish decode waits on a public in-browser ONNX.",
       "images": [
         {
           "src": "media/web/dictation-desktop.webp",
           "alt": "Dictation desk showing English and Español toggles with the camera still off"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "A bounded personal fine-tune",
+      "summary": "An overnight Colab run hung on a download with no time limit, so the runner now has a hard time budget, writes corrections first and disconnects when done. The stock model scored a raw word error rate of 36% on five of my held-out clips, and its mistakes became 19 correction pairs that install in one click.",
+      "images": []
     },
     {
       "date": "2026-12-10",
@@ -34,8 +40,15 @@
     },
     {
       "date": "2026-12-10",
+      "title": "Fixing empty transcripts",
+      "summary": "Live transcripts came back empty until MediaPipe's WASM version matched, frame capture was freed up, ONNX ran on the WASM path and Mouth Mode held longer before decode.",
+      "images": []
+    },
+    {
+      "date": "2026-12-10",
       "title": "Silent lip dictation in the browser",
-      "summary": "The desk captures webcam video with no microphone, runs Auto-AVSR LRS3 int8 CTC in the browser, and shows Raw vs Cleaned text with a confidence meter. Live video is not uploaded for recognition."
+      "summary": "The desk captures webcam video with no microphone, runs Auto-AVSR LRS3 int8 CTC in the browser, and shows Raw vs Cleaned text with a confidence meter. Live video is not uploaded for recognition.",
+      "images": []
     }
   ]
 }

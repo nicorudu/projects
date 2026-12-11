@@ -45,7 +45,6 @@ I build AI software and hardware: tools I use every day, and devices that put AI
 | [mouthit](./mouthit) | Building: silent lip dictation in the browser, with a personal training studio | Mouth words silently at a webcam and it types them; recognition stays in the browser (TypeScript + ONNX) |
 | [wispr-faux](./wispr-faux) | In daily use: steps 1–6 of the plan done; a week of real use to find what needs fixing | Push-to-talk dictation for the Mac (and Windows), transcribed and cleaned up on the computer (Swift + C#) |
 | [relay](./relay) | Mac source beta (0.3.0 beta 1), tested with Codex CLI and Claude Code on Apple silicon | Menu-bar app that warns when Codex or Claude Code nears its usage limit and hands the work to the other agent (Swift + Python) |
-| [ruedatv](./ruedatv) | In use every day on our TV | Our living room TV's own home screen: family calendar, weather, sketches from a phone, built on Free My TV (Java + JavaScript) |
 | [live-interpreter](./live-interpreter) | Building: foundation done, first translated call next | Real-time translated phone calls to any phone (TypeScript) |
 
 ## How this repo works

@@ -4,21 +4,37 @@
   "tagline": "A desk dock and detachable controller for running AI coding agents: glance, flick, approve, speak.",
   "status": "build",
   "status_text": "Building: the dock's display runs on the bench, showing live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions and a shared to-do list; shell ready to print",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "tags": "ESP32-S3, LVGL, Python, Claude Code, Codex, Cursor, Whisper, CadQuery, 3D printing",
   "hero": "media/web/rev3b-print-v02-01-front.webp",
   "hero_alt": "Render of the agent controller: a small screen fixed at a tilt in a faceted wedge on a ribbed base, with a detachable controller in front that has three large keys and a joystick block",
   "repo": "https://github.com/nicorudu/projects/tree/main/agent-controller",
   "timeline": [
     {
-      "date": "2026-12-04",
-      "title": "To-dos on the dock, kept by Jamie",
-      "summary": "To-dos now live in one shared Apple Reminders list that the phone, the companion app, the agents and the dock all use. The dock has a To-dos page next to Agents: swipe to it, tap a box to tick it off, and it ticks on the phone too. This is also the first time the dock's touch screen works. Jamie, the executive-assistant bot, keeps the list: she adds what Nico mentions, ticks what's done, and covers it in her morning brief and an evening wrap.",
-      "images": []
+      "date": "2026-12-09",
+      "title": "Sending a to-do to Claude Code, and keeping the rows right",
+      "summary": "Tap a to-do on the dock, tap Claude Code and pick a folder, and Claude Code starts on it in a new Terminal window; the to-do then shows WORKING, then DONE. Every page got a Back button, and Back on an approval never answers it. Codex now shows \"Needs you\" when it asks Allow or Deny, the app readers stopped crash-looping while the Mac sleeps, and ChatGPT chats came back after an app update renamed its message box.",
+      "images": [
+        {
+          "src": "media/web/sim-16-todo-sent-working.webp",
+          "alt": "A to-do sent to Claude Code, with Claude's logo and WORKING in the top right"
+        }
+      ]
     },
     {
       "date": "2026-12-04",
-      "title": "The display works, and every agent shows up on it",
+      "title": "A shared to-do list, kept by Jamie",
+      "summary": "To-dos now live in one shared Apple Reminders list that the phone, the companion app, the agents and the dock all use. The dock has a To-dos page next to Agents: swipe to it, tap a box to tick it off, and it ticks on the phone too. This is also the first time the dock's touch screen works. Jamie, the executive-assistant bot, keeps the list: she adds what I mention, ticks what's done, and covers it in her morning brief and an evening wrap.",
+      "images": [
+        {
+          "src": "media/web/sim-15-todo-page.webp",
+          "alt": "A to-do added by Jamie, \"Order 100 ohm resistors\", with its notes, a Back button and \"Send to Claude Code\""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "The real display, and every agent on it",
       "summary": "The 4\" display is wired to the dock board and runs the real screens, fed over USB by the companion app with live sessions. Claude Code is joined by Codex, Cursor, ChatGPT and Claude chats from the Mac apps, and Grok bots, each with its app's logo, its automatic title and the start of its reply. Risky Cursor commands show as \"Needs you\". The header shows how much of the 5-hour and 7-day Claude limits is used. Rare glitches on the screen turned out to be the long clock wire ringing; a 100 Ω resistor in that wire fixed them.",
       "images": [
         {
@@ -35,14 +51,14 @@
         },
         {
           "src": "media/web/dock-02-breadboard.webp",
-          "alt": "Nico's breadboard with the resistor placed between columns 10 and 15"
+          "alt": "My breadboard with the resistor placed between columns 10 and 15"
         }
       ]
     },
     {
       "date": "2026-11-29",
-      "title": "Fixed-tilt screen, and the first printable dock",
-      "summary": "The screen no longer folds: it sits in a wedge at 55°, so everything fits solidly inside and no display pins get bent. The controller still detaches. The dock is a printable set of five parts that need no supports, checked by the CAD script before printing. A second pass the same morning gave it crease lines, a leaning back and coin weights low in the front, so a tap on the screen cannot rock it back.",
+      "title": "A fixed-tilt screen and the first printable dock",
+      "summary": "The screen no longer folds: it sits in a wedge at 55°, so everything fits solidly inside and no display pins get bent. The controller still detaches. The dock is a printable set of five parts, checked by the CAD script before printing. A second pass the same morning gave it crease lines, a leaning back and coin weights low in the front, so a tap on the screen cannot rock it back. On December 8 the slicer found two screw blocks that start in mid-air, so the screen part gets supports in those spots.",
       "images": [
         {
           "src": "media/web/rev3b-print-v02-01-front.webp",
@@ -59,13 +75,21 @@
         {
           "src": "media/web/rev3b-print-v02-03-xray.webp",
           "alt": "See-through view of where the parts sit"
+        },
+        {
+          "src": "media/web/rev3b-print-v02-05-plate1.webp",
+          "alt": "Print set v0.2, build plate 1 as laid out in the file: the base ring and the screen part"
+        },
+        {
+          "src": "media/web/rev3b-print-01-front.webp",
+          "alt": "Print set v0.1, the first printable dock, which rolled over at a firm tap"
         }
       ]
     },
     {
       "date": "2026-11-26",
-      "title": "The dock's screens run in a simulator",
-      "summary": "The screens are built with LVGL: the agent list, a detail page, approvals, a voice screen, toasts and a Disconnected banner. They run in a window on the Mac, driven by the real companion app, and the same code already compiles for the dock board. Each row is named after its task, then its project folder.",
+      "title": "First firmware, and the screens in a simulator",
+      "summary": "Most of the parts arrived. The dock board (ESP32-S3) was flashed from the Mac Mini and reports 16 MB of flash and 8 MB of PSRAM, as ordered, and the display and touch test was written. The app's controls now match the reference: stick right opens, stick left goes back, only Send confirms. The screens are built with LVGL and run in a window on the Mac, driven by the real companion app, from the same code that compiles for the dock board. Each row is named after its task, then its project folder.",
       "images": [
         {
           "src": "media/web/sim-01-agents.webp",
@@ -118,21 +142,9 @@
       ]
     },
     {
-      "date": "2026-11-26",
-      "title": "The app's controls match the reference",
-      "summary": "Stick right opens a session, stick left goes back, and only Send confirms an approval. Resting the stick on a session brings its window to the front. Checked on the Mac Mini with real Claude Code sessions.",
-      "images": []
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Parts on the bench, first firmware on the dock board",
-      "summary": "Most of the parts arrived. The dock board (ESP32-S3) was flashed from the Mac Mini and reports 16 MB of flash and 8 MB of PSRAM, as ordered. The display and touch test is written and waits for jumper wires.",
-      "images": []
-    },
-    {
       "date": "2026-11-18",
       "title": "Rev 3: the joystick block pivots",
-      "summary": "A full re-check of the reference product. The joystick block now swings out 90° under your thumb, the keys became large plates, and the plan and blueprint were rebuilt around that. A 3D concept model places every part and checks that nothing collides.",
+      "summary": "A full re-check of the reference product. The joystick block now swings out 90° under your thumb, the keys became large plates, and the plan and blueprint were rebuilt around that. A 3D concept model places every part and checks that nothing collides. The same day, a fixed-tilt option (rev 3b) was mocked up at 60°: no hinge, no flexing wires, but it can't close flat. Not chosen then.",
       "images": [
         {
           "src": "media/web/rev3-02-device-open.webp",
@@ -169,14 +181,7 @@
         {
           "src": "media/web/rev3-09-controller-off-dock.webp",
           "alt": "Concept render: the controller lifted off the dock, with its magnets and spring contacts"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "title": "Option: a fixed-tilt screen (rev 3b)",
-      "summary": "A mock-up of a version where the screen never folds: it sits in a rigid wedge at 60°, with the same base and controller. It removes the hinge, the wires that flex across it and the lid magnets, and gives up closing flat. Not chosen: the folding lid stays the plan.",
-      "images": [
+        },
         {
           "src": "media/web/rev3b-01-compare.webp",
           "alt": "The folding lid and the fixed tilt side by side"
@@ -209,14 +214,14 @@
     },
     {
       "date": "2026-11-11",
-      "title": "Approving Claude Code from the device",
-      "summary": "The companion app now follows every Claude Code session through its hooks. A real permission request popped up on the fake device, and one key press approved it.",
+      "title": "Approving Claude Code from a stand-in device",
+      "summary": "The companion app now follows every Claude Code session through its hooks. A real permission request popped up on the fake device, and one key press approved it. A full test on the Mac Mini found three issues, all fixed the same day: hooks that printed errors when the app was off, a stale approval after answering in the terminal, and \"Approve for session\" changing Claude Code's mode.",
       "images": []
     },
     {
       "date": "2026-11-11",
-      "title": "Rev 2: dock + detachable controller",
-      "summary": "Rigid controller bar that charges on the dock, USB + Wi-Fi data paths, voice pipeline and platform plug-in plan.",
+      "title": "Rev 2: a dock and a detachable controller, and the code plan",
+      "summary": "Rigid controller bar that charges on the dock, USB + Wi-Fi data paths, voice pipeline and platform plug-in plan. The software architecture: three programs and one protocol, with four milestones built before any hardware arrived.",
       "images": [
         {
           "src": "media/web/rev2-01-docked-open.webp",
@@ -250,7 +255,7 @@
     },
     {
       "date": "2026-11-09",
-      "title": "Rev 1: parametric clamshell",
+      "title": "Rev 1: a clamshell, then the pivot",
       "summary": "First printed-shell design with automatic fit checks. The checks showed the joystick was too tall, which led to rev 2.",
       "images": [
         {
@@ -273,8 +278,8 @@
     },
     {
       "date": "2026-11-08",
-      "title": "Companion app works end to end",
-      "summary": "A task sent over WebSocket runs Claude Code and streams tool and done events back to the device.",
+      "title": "The spec, and a companion app that runs Claude Code",
+      "summary": "A first spec for a physical controller for AI coding agents, inspired by SlashVibe. A task sent over WebSocket runs Claude Code and streams tool and done events back to the device.",
       "images": []
     }
   ]

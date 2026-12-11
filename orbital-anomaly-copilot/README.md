@@ -10,11 +10,11 @@ In May 2025 two Chinese satellites, Shijian-25 and Shijian-21, were about 12,700
 
 ## Watch the walkthrough
 
-A video walking through the whole build, week by week, is being filmed now. It will be linked here.
+A video walking through the whole build, step by step, is being filmed now. It will be linked here.
 
 ## Why I built this
 
-The idea came from the Space Force Association's Spacepower Hackathon in Orlando in December 2026. I wanted to go and couldn't, so I built the project I would have built there.
+The idea came from the Space Force Association's Spacepower Hackathon in Orlando. I wanted to go and couldn't, so I built the project I would have built there.
 
 Say a foreign satellite quietly shifts its orbit to park next to an American one. Today that often gets noticed by someone working through orbit data by hand. I wanted to know whether one person with public data could build something that does that digging, flags what's unusual, and answers questions in plain English, without ever letting an AI invent a number.
 
@@ -85,7 +85,7 @@ flowchart LR
 
 I built it in five layers, each sitting on the one before it.
 
-### Week 1: getting the data in
+### Step 1: getting the data in
 
 ```mermaid
 flowchart LR
@@ -101,7 +101,7 @@ flowchart LR
 - **DuckDB in one file.** There's no server to run, and it's fast at exactly this kind of history query.
 - **Nothing is ever deleted.** The two sources overlap, so instead of deleting duplicates, a view picks one orbit per satellite per second, and everything after it reads that view.
 
-### Week 2: finding the unusual
+### Step 2: finding the unusual
 
 ```mermaid
 flowchart LR
@@ -119,7 +119,7 @@ flowchart LR
 - **Scored against its own past only.** The score goes up if a satellite starts drifting, parks somewhere new, makes a much bigger burn than usual, or ends up near a protected satellite. Proximity is measured as the real 3D distance, projected seven days ahead. Only the 180 days before a burn count, so nothing from the future leaks in.
 - **Honest confidence.** If the slot is crowded, confidence goes down, because public data sometimes mixes up satellites parked next to each other.
 
-### Week 3: asking questions
+### Step 3: asking questions
 
 ```mermaid
 flowchart LR
@@ -132,7 +132,7 @@ flowchart LR
 
 The original question this project started from, *"Which GEO objects changed inclination by more than 0.2° in the last 72 hours?"*, maps to one query with three blanks filled in. The copilot is told to state how fresh the data is, to flag uncertainty, and never to call a satellite hostile or guess what it's for.
 
-### Week 4: the globe
+### Step 4: the globe
 
 ```mermaid
 flowchart LR
@@ -142,7 +142,7 @@ flowchart LR
 
 About 550 dots, colored by role, with rings for recent unusual events. Click one for its profile, its 24-hour track and its nearest neighbour. Text from the data is always put on the page as plain text, never HTML, so a strange satellite name can't inject code. Event distances are labeled as *predicted* passes, because my first version made them read like today's distance.
 
-### Week 5: replay, without hindsight
+### Step 5: replay, without hindsight
 
 ```mermaid
 flowchart LR
@@ -152,7 +152,7 @@ flowchart LR
 
 The hard part was keeping it honest. Every step of a replay uses only orbits that had been published by that moment, so you see what an analyst could have known at the time, not what we know now.
 
-### After week 5: a shareable copy
+### Step 6: a shareable copy
 
 ```mermaid
 flowchart LR
@@ -166,11 +166,11 @@ The live app runs on my laptop. The hosted copy is the same page reading a froze
 
 ## Design boards
 
-The architecture board shows the build one week per band. The plan board was the starting point: how it works, the timeline and the key choices.
+The architecture board shows the build one step per band. The plan board was the starting point: how it works, the timeline and the key choices.
 
 | Architecture as built | Build plan |
 |---|---|
-| ![The whole architecture board at a distance: five bands, one per week, from data sources down to the replay](media/web/board-architecture.webp) | ![The whole build plan board at a distance: how it works, the five-week timeline and the key choices](media/web/board-plan.webp) |
+| ![The whole architecture board at a distance: five bands, one per build step, from data sources down to the replay](media/web/board-architecture.webp) | ![The whole build plan board at a distance: how it works, the build steps and the key choices](media/web/board-plan.webp) |
 
 ## How well it works
 

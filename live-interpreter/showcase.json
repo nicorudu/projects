@@ -4,12 +4,42 @@
   "tagline": "Call any phone and speak your language; the other person hears you live in theirs, and you hear them in yours.",
   "status": "planning",
   "status_text": "Planning: plan restarted as a production build, phone calls first",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "tags": "Real-time speech translation, OpenAI Realtime API, Twilio, TypeScript, Fly.io",
   "hero": "",
   "hero_alt": "",
   "repo": "https://github.com/nicorudu/projects/tree/main/live-interpreter",
   "timeline": [
+    {
+      "date": "2026-12-10",
+      "title": "The OpenAI connection, tested live",
+      "summary": "The server translates through OpenAI, one live session per direction of a call. On GitHub, a synthesised Spanish sentence came back as \"Good morning, the meeting with the teacher is on Tuesday at 4 p.m.\" both times, with the first translated speech 2.6 seconds after the speaker began. 116 tests pass, plus the live check.",
+      "images": []
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The phone connection",
+      "summary": "The server takes phone audio from Twilio. Each leg of a call needs a one-time token, and a coordinator pairs the two legs and starts the bridge. Tested against a stand-in for Twilio over real connections.",
+      "images": []
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The foundation",
+      "summary": "A strict TypeScript server with tests on every push. Phone audio is converted for the translation engine and back, and a whole call runs end to end with a fake engine. The two people are never connected directly: each hears only the other's translated speech.",
+      "images": []
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Plan restarted as a production build",
+      "summary": "A real service built to production standard on cloud APIs: phone calls first, English and Spanish, one user to start. The free path on open models and a Mac mini is parked, not deleted.",
+      "images": []
+    },
+    {
+      "date": "2026-11-19",
+      "title": "A formal plan, then Spanish first",
+      "summary": "Every doc audited and the facts re-checked, then a formal plan with milestones, decision gates, a schedule and a budget. Version 1.1 made the first release English and Spanish only, with the phone call first.",
+      "images": []
+    },
     {
       "date": "2026-11-12",
       "title": "Why I'm building a live interpreter",

@@ -4,7 +4,7 @@
   "tagline": "For teachers who are fed up and tired of turning their frustration into parent-friendly emails. Say what you actually mean, and it rewrites it into a professional email for the family. Drafting runs in the browser.",
   "status": "build",
   "status_text": "Live demo for fictional classroom notes, with an optional account page",
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "tags": "TypeScript, React, WebGPU, WebLLM, Clerk, Cloudflare Workers, education",
   "hero": "media/web/desk-desktop.webp",
   "hero_alt": "The writing desk: \"What happened?\" over a folded paper plane, Speak and Type, and the fictional Objection! example: \"Get your kid together. If I hear 'objection' one more time, I'm going to need a law degree…\"",
@@ -13,18 +13,27 @@
     {
       "date": "2026-12-06",
       "title": "The examples talk like a fed-up teacher",
-      "summary": "The three fictional examples now read like what a teacher actually types after a rough day (\"Get your kid together…\"), while the family emails they turn into stay professional. The desk now says what it's for: say what you actually mean, and get a professional email for the family.",
+      "summary": "The three fictional examples now read like what a teacher actually types after a rough day (\"Get your kid together…\"), while the family emails they turn into stay professional. The desk now says what it's for: say what you actually mean, and get a professional email for the family. Checked on the live site; 27 unit checks and 17 Chrome journeys pass.",
       "images": [
         {
           "src": "media/web/desk-desktop.webp",
           "alt": "The writing desk with the Objection! example's teacher recap"
+        },
+        {
+          "src": "media/web/desk-kindness-desktop.webp",
+          "alt": "The fictional \"A little kindness\" example: a teacher's recap about a student who invited a new classmate to look at a picture book"
+        },
+        {
+          "src": "media/web/desk-unclear-desktop.webp",
+          "alt": "The fictional \"What actually happened?\" example: a vague music-class recap with a Next question tab"
         }
       ]
     },
     {
       "date": "2026-12-05",
       "title": "An optional account page, checked on the live site",
-      "summary": "The live site has an Account page with email sign-in through Clerk; the writing desk still works for guests and loads nothing from it. On the public site a clean browser drafted a fictional incident in 197 seconds, and 70 seconds once the model was cached, with no off-site requests."
+      "summary": "The live site has an Account page with email sign-in through Clerk; the writing desk still works for guests, loads nothing from it, and saves no drafts. On the public site a clean browser drafted a fictional incident in 197 seconds, and 70 seconds once the model was cached, with no off-site requests.",
+      "images": []
     },
     {
       "date": "2026-12-05",
@@ -40,12 +49,8 @@
     {
       "date": "2026-12-05",
       "title": "A new writing desk",
-      "summary": "The desk was redesigned around a folded paper plane, with equal Speak and Type actions and three fictional examples that switch between the teacher's recap and the family email.",
+      "summary": "The desk was redesigned around a folded paper plane, with equal Speak and Type actions and three fictional examples that switch between the teacher's recap and the family email. Typing, the follow-up question and the review share one writing column.",
       "images": [
-        {
-          "src": "media/web/desk-desktop.webp",
-          "alt": "The writing desk with its three fictional examples"
-        },
         {
           "src": "media/web/composer-desktop.webp",
           "alt": "Type your recap: a What happened? box, three tones, and a note that the writer runs on the device"
@@ -59,12 +64,13 @@
     {
       "date": "2026-12-05",
       "title": "Fictional demo goes live",
-      "summary": "Teachers can try a prepared example, or type a fictional recap on a compatible WebGPU browser and edit the resulting family email."
+      "summary": "Teachers can try a prepared example, or type a fictional recap on a compatible WebGPU browser and edit the resulting family email. An analytics request the host injected was switched off, and a fresh check saw only same-origin requests.",
+      "images": []
     },
     {
       "date": "2026-12-05",
       "title": "First on-device draft",
-      "summary": "Desktop Chrome generated and rephrased a fictional positive update on an Apple M4. Tests with reported conduct and ambiguous notes exposed gaps in factual accuracy.",
+      "summary": "Desktop Chrome generated and rephrased a fictional positive update on an Apple M4 in 56 seconds with the model cached, keeping the count and the praise. Tests with reported conduct and ambiguous notes exposed gaps in factual accuracy, so checks for lost uncertainty, changed action words and borrowed names were added.",
       "images": [
         {
           "src": "media/web/home-desktop.webp",
@@ -75,6 +81,12 @@
           "alt": "The phone view shows the editable fictional math email and its Copy email and Finish & clear buttons."
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "A plan and a held-out test set",
+      "summary": "Before any app, a product blueprint, a build brief with four milestones, the writing rules and 30 fictional evaluation cases. The cases never go into the prompt or the app, so they can test the writer fairly later.",
+      "images": []
     }
   ]
 }

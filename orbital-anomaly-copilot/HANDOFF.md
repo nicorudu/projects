@@ -13,7 +13,7 @@ Updated 2026-12-11. Read this first, then the [README](README.md).
 
 ## 2. Next
 
-- **Demo video.** A walkthrough of the build, week by week. Link it here and in `showcase.json`.
+- **Demo video.** A walkthrough of the build, step by step. Link it here and in `showcase.json`.
 - **Data terms.** Read the Space-Track user agreement before sharing the hosted copy or anything derived from their data.
 - **Later.** Use the replay-tested state machine in live scoring to cut repeated flags; push alerts for highly unusual events.
 
@@ -27,4 +27,4 @@ Updated 2026-12-11. Read this first, then the [README](README.md).
 
 ## 4. Refreshing the pictures
 
-The five app screenshots come from the hosted copy (snapshot of public data as of 2026-12-11 00:19 UTC), with the claude.ai header cropped off. The two `board-*` images are the architecture and plan whiteboards at reduced resolution; the README redraws each week's architecture as Mermaid diagrams so the detail stays sharp.
+The five app screenshots come from the hosted copy (snapshot of public data as of 2026-12-11 00:19 UTC), with the claude.ai header cropped off. The two `board-*` images are the architecture and plan whiteboards at reduced resolution; the README redraws each step's architecture as Mermaid diagrams so the detail stays sharp.

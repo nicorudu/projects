@@ -4,7 +4,7 @@
   "tagline": "Type what you want to show someone in a web app. Aggie does it once in a test copy of the app and writes the how-to guide, with real screenshots and a check that it worked.",
   "status": "build",
   "status_text": "Building a local guide studio with five verified fictional app demos",
-  "updated": "2026-12-02",
+  "updated": "2026-12-11",
   "tags": "Claude API, TypeScript, Node.js, headless Chrome, browser agents",
   "hero": "media/web/studio-guide.webp",
   "hero_alt": "Aggie Studio shows six recorded steps and confirms Maple Street Bakery changed from Central to West after reopening the record",
@@ -76,18 +76,32 @@
       "date": "2026-12-02",
       "title": "Asking Studio to add a client",
       "summary": "In the local Fieldbook demo, I can type “Show me how to add a client” and answer a follow-up for the name and territory. Studio reopens the saved record before it writes the guide. The Northstar Training example produced four steps and left all ten original clients unchanged.",
-      "images": []
+      "images": [
+        {
+          "src": "media/web/studio-client-question.webp",
+          "alt": "Aggie Studio asking for the client’s name and territory after the request “Show me how to add a client”"
+        }
+      ]
     },
     {
       "date": "2026-12-02",
       "title": "Five narrated walkthroughs from verified runs",
-      "summary": "In Fieldbook, Aggie assigns a sales territory. Four more purpose-built apps exercise scheduling a visit, creating an editorial story, changing a ticket priority and updating a reorder point. Each walkthrough pairs the real browser run with a saved-result check, narration and English captions.",
-      "images": []
+      "summary": "In Fieldbook, Aggie assigns a sales territory. Four more purpose-built apps exercise scheduling a visit, creating an editorial story, changing a ticket priority and updating a reorder point. Each walkthrough pairs the real browser run with a saved-result check, narration and English captions. The full suite passed 63 of 63 tests.",
+      "images": [
+        {
+          "src": "media/web/dispatch-walkthrough-result.png",
+          "alt": "The Harbor Pump inspection reopened in Dispatch with its appointment set to Thursday afternoon"
+        },
+        {
+          "src": "media/web/folio-poster.webp",
+          "alt": "Poster for the Folio walkthrough: creating The Night Orchard in the Culture section"
+        }
+      ]
     },
     {
       "date": "2026-12-02",
-      "title": "One verified walkthrough in the branded Studio",
-      "summary": "I asked Aggie to assign Maple Street Bakery to West in the fictional Fieldbook CRM. It reopened the saved record, confirmed the change from Central, and produced six guide steps and fourteen evidence frames. These screens show the same run, from the project workspace through review, editing and mobile reading.",
+      "title": "Studio gets its look, and a verified run to show it",
+      "summary": "I asked Aggie to assign Maple Street Bakery to West in the fictional Fieldbook CRM. It reopened the saved record, confirmed the change from Central, and produced six guide steps and fourteen evidence frames. The screens show the same run, from the workspace through review, editing, App knowledge and mobile reading. All 52 tests passed in 26.3 seconds.",
       "images": [
         {
           "src": "media/web/studio-workspace.webp",
@@ -112,14 +126,7 @@
         {
           "src": "media/web/studio-mobile.webp",
           "alt": "Maple Street Bakery’s saved West territory in the phone-sized guide view"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "title": "The Studio and identity boards",
-      "summary": "The Studio board maps the project workspace, captured evidence and guide editor. The identity board shows how the visual design developed across the full canvas.",
-      "images": [
+        },
         {
           "src": "media/web/design-studio-overview.webp",
           "alt": "Entire Studio design board showing how the workspace, review and editing screens are arranged"
@@ -131,27 +138,26 @@
       ]
     },
     {
-      "date": "2026-12-02",
-      "title": "Studio gets its look, and answers from saved guides",
-      "summary": "The Studio has a finished design now. The workspace keeps the request, the connected test app and the latest guide together. A guide shows its steps next to the reopened record and the value before and after. I can also ask a question in plain words and get the saved guide that answers it, or a clear no when nothing matches. It runs on my own machine with one fictional CRM.",
-      "images": []
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Studio browser checks pass",
-      "summary": "I fixed a browser shutdown delay. The full suite passed all 52 tests in 26.3 seconds, including an end-to-end check of creating, editing and exporting a guide. The production build passed.",
-      "images": []
-    },
-    {
       "date": "2026-12-01",
       "title": "The first walkthrough runs in Studio",
       "summary": "I can assign a client to a territory from the local Studio, inspect the screenshots and checked result, edit the guide, and export it as illustrated HTML or text-only Markdown. The December 1 build passed all 51 automated checks.",
+      "images": [
+        {
+          "src": "media/web/first-studio-guide.webp",
+          "alt": "The first working Studio: a verified six-step Acme Training run with its guide preview"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "The test answers are locked",
+      "summary": "Nine of the ten answer keys are frozen so the target can't move to fit the result. The add-a-client key got stricter first: a run that fills in a contact nobody asked for fails. The first user is a sales-operations lead who brings new reps on board.",
       "images": []
     },
     {
       "date": "2026-11-27",
       "title": "41 runs, 41 correct answers",
-      "summary": "A Claude model ran eight cases five times each, plus one separate short-session case. All 41 passed the grader used that day on the fictional CRM. The short-session run completed before sign-in expired.",
+      "summary": "A Claude model ran eight cases five times each, plus one separate short-session case. All 41 passed the grader used that day on the fictional CRM, for about $1.62 in model use. The short-session run completed before sign-in expired.",
       "images": [
         {
           "src": "media/web/guide-02-checked.webp",
@@ -161,20 +167,20 @@
     },
     {
       "date": "2026-11-27",
-      "title": "It can add a record and prove the record is new",
-      "summary": "The second kind of task: add a client. Saying it was created is not enough. The record has to appear for the first time right after the step that sent the form, and no other record with that name may have been on screen. A record that was already there comes back as not confirmed.",
-      "images": []
-    },
-    {
-      "date": "2026-11-25",
-      "title": "The first guide from one real run",
-      "summary": "I typed one sentence: show a new rep how to assign a client to a territory. Aggie signed in to a test CRM, did the task in a real browser, opened the record again to read the result, and wrote the guide from the screens it had just seen. When the check fails there is no guide, only a note of what happened.",
+      "title": "A real model, new records and expired sign-ins",
+      "summary": "All seven assignment cases passed with a real model. Aggie can now add a record and prove it is new: the record has to appear for the first time right after the step that sent the form. A sign-in that runs out mid-run is handled without making the change twice, and guides now say where to start.",
       "images": [
         {
           "src": "media/web/guide-01-steps.webp",
           "alt": "A guide written by Aggie: the request, what you need before you start, and step 1 with a real screenshot"
         }
       ]
+    },
+    {
+      "date": "2026-11-25",
+      "title": "The first guide from one real run",
+      "summary": "I typed one sentence: show a new rep how to assign a client to a territory. Aggie signed in to a test CRM, did the task in a real browser, opened the record again to read the result, and wrote the guide from the screens it had just seen. When the check fails there is no guide, only a note of what happened.",
+      "images": []
     }
   ]
 }

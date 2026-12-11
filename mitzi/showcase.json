@@ -3,8 +3,8 @@
   "title": "Mitzi",
   "tagline": "Glasses with a language tutor inside: they label your world, build your flashcards, and give you a friend to talk to who sees what you see.",
   "status": "planning",
-  "status_text": "Planning: idea, research and Phase 0 done; phone prototype next",
-  "updated": "2026-11-25",
+  "status_text": "Planning: Phase 0 write-up done; a week of talking with Suki, then the phone prototype",
+  "updated": "2026-12-11",
   "tags": "AR glasses, Language learning, Japanese, Computer vision, Voice AI, Spaced repetition (FSRS), 3D printing",
   "hero": "",
   "hero_alt": "",
@@ -13,25 +13,37 @@
     {
       "date": "2026-11-25",
       "title": "Second session with Suki: yesterday's words came back",
-      "summary": "The new tutor prompt worked: review first, then a short list of new words. All four review words came back after one day, three of them with help or a small slip. The next problem showed up too: Suki reads a transcript, so she can't judge sounds that differ only in length. She now says those words slowly and moves on.",
+      "summary": "The new tutor prompt worked: review first, then a short list of new words. All four review words came back after one day, three of them with help or a small slip, and I chose between two forms of one verb in my own sentences. The next problem showed up too: Suki reads a transcript, so she can't judge sounds that differ only in length. She now says those words slowly and moves on.",
       "images": []
     },
     {
       "date": "2026-11-24",
-      "title": "First session with Suki, and a speaking-only path",
-      "summary": "Ten minutes as a total beginner, in full sentences from the first object. It was too much too fast: 13 new items, and the longest sentence didn't stick. The tutor prompt now reviews first and adds at most 5 new items. One decision came out of it: these are glasses for speaking, so written Japanese is optional, and a Read mode for signs and menus comes later.",
+      "title": "Speaking only: written Japanese becomes optional",
+      "summary": "These are glasses for speaking, so I won't study kana. Labels use romaji, which read with Spanish vowels lands close to the real sound, and every label comes with audio. The label ladder is now English and romaji, then romaji only, then say it, then use it. A Read mode for signs and menus comes later, so reading becomes the glasses' job.",
+      "images": []
+    },
+    {
+      "date": "2026-11-24",
+      "title": "First session with Suki",
+      "summary": "Ten minutes as a total beginner, in full sentences from the first object. It was too much too fast: 13 new items, and the longest sentence didn't stick. The tutor prompt now reviews first and adds at most 5 new items. The big finding: she reads a transcript, so pronunciation feedback has to come from the audio itself.",
+      "images": []
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Rules for the models and the hardware",
+      "summary": "Every AI model sits behind an adapter so cloud and self-hosted models can be swapped, and each is chosen by measured results. A listening test joined Phase 1. The full Kimi K3 in 8 GB is real but takes about 33 seconds per token, so it's ruled out for live conversation. The glasses need both a display and audio.",
+      "images": []
+    },
+    {
+      "date": "2026-11-24",
+      "title": "The plan: prove the learning before building the hardware",
+      "summary": "Research shows labels on real objects beat flashcards. Mitzi adds labels that fade as you learn, a deck that builds itself from your own home, and Suki, a conversation partner who uses the words you're due to review. Phase 0 set the goal (a 10-minute, mostly-Japanese conversation by 2027-05-24), the success measures and ten risks. Step one is a phone prototype; the glasses come after the method works.",
       "images": []
     },
     {
       "date": "2026-11-24",
       "title": "Why I'm building glasses that teach me Japanese",
       "summary": "My wife's grandmother speaks Japanese, and her English is limited. I'm learning Japanese from zero so I can talk with her in her own language, and I'm building the glasses that teach me. The project is named after her.",
-      "images": []
-    },
-    {
-      "date": "2026-11-24",
-      "title": "The plan: prove the learning before building the hardware",
-      "summary": "Research shows labels on real objects beat flashcards. Mitzi adds labels that fade as you learn, a deck that builds itself from your own home, and Suki, a conversation partner who uses the words you're due to review. Step one is a phone prototype; the glasses come after the method works.",
       "images": []
     }
   ]

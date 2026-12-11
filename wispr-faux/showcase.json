@@ -4,7 +4,7 @@
   "tagline": "Hold a key, speak, release: the text appears in whatever app you're typing in, transcribed and cleaned up on the Mac.",
   "status": "build",
   "status_text": "In daily use: steps 1–6 of the plan done; a week of real use to find what needs fixing",
-  "updated": "2026-11-12",
+  "updated": "2026-12-11",
   "tags": "Swift, SwiftUI, AppKit, WhisperKit, Whisper large-v3 turbo, MLX, Qwen3, C#/.NET, whisper.cpp",
   "hero": "",
   "hero_alt": "",
@@ -12,14 +12,50 @@
   "timeline": [
     {
       "date": "2026-11-12",
-      "title": "Lists, emails and other languages",
-      "summary": "Cleanup lays out dictated lists and emails, handles longer corrections like \"make that 60k, no sorry, 55,000\", and works in Spanish and French without translating. A Windows version with the same features followed the same day.",
+      "title": "Lists, emails, longer corrections and other languages",
+      "summary": "Cleanup lays out dictated lists and emails, handles longer corrections like \"make that 60k, no sorry, 55,000\", and works in Spanish and French without translating. On the 25-case bench, Qwen3 1.7B passed 22 at about 0.55 s; Qwen3 4B passed 21 and was twice as slow.",
+      "images": []
+    },
+    {
+      "date": "2026-11-12",
+      "title": "A Windows version",
+      "summary": "A C#/.NET version with the same features: hold Ctrl, whisper.cpp with Whisper large-v3 turbo, stumble cleanup on the PC or in the cloud, clipboard-safe paste, a tray icon and opening at sign-in. The microphone stays ready so first words aren't cut off.",
       "images": []
     },
     {
       "date": "2026-11-11",
-      "title": "Dictation end to end, in one day",
-      "summary": "Hold Control, speak, release: the text is transcribed on the Mac and pasted where the cursor is, in 1.2–1.7 seconds for a long dictation. Stumbles are cleaned up by a small local model, with a guard that rejects any reply that adds or rewords.",
+      "title": "Stumble cleanup, ready for daily use, and a new name",
+      "summary": "Stumbles are cleaned up by a small local model, with a guard that rejects any reply that adds or rewords. It installs to /Applications, opens at login and relaunches after a crash. Renamed from Dictate to Wispr Faux.",
+      "images": []
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Dictation end to end",
+      "summary": "Hold Control, speak, release: the text is transcribed on the Mac and pasted where the cursor is, in 1.2–1.7 seconds for a long dictation. Never into a password field, with spacing, silence handling and a history of recent transcripts.",
+      "images": []
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Transcription on the Mac",
+      "summary": "Whisper large-v3 turbo through WhisperKit on the Neural Engine. It matched small.en's 1.1% errors on synthetic test speech, punctuated better and loads in seconds once compiled.",
+      "images": []
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Recording",
+      "summary": "16 kHz mono while the key is held, and only then. Accidental taps and silence are skipped, because Whisper invents text for silence.",
+      "images": []
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Pasting without losing the clipboard",
+      "summary": "Every clipboard item is backed up, ⌘V is sent for the current keyboard layout, and the clipboard comes back 500 ms later.",
+      "images": []
+    },
+    {
+      "date": "2026-11-11",
+      "title": "The app and the hotkey",
+      "summary": "The Mac app scaffold, permissions setup, and a hotkey on an active event tap, with Control as the default.",
       "images": []
     }
   ]

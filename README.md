@@ -32,7 +32,7 @@ I build AI software and hardware: tools I use every day, and devices that put AI
 |---|---|---|
 | [agent-controller](./agent-controller) | Building: the dock's display runs on the bench, showing live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions and a shared to-do list; shell ready to print | Desk dock + detachable controller for Claude Code and other AI agents (hardware + firmware + Python) |
 | [neuralband](./neuralband) | Building. Mac pinch preview ready for MyoWare integration. | Camera-free wrist controller for pointing, grabbing, and dragging (XIAO firmware + Swift) |
-| [mitzi](./mitzi) | Planning: idea, research and Phase 0 done; phone prototype next | Glasses with a language tutor inside: they label your world, build your flashcards, and give you a conversation partner who sees what you see (first language: Japanese) |
+| [mitzi](./mitzi) | Planning: Phase 0 write-up done; a week of talking with Suki, then the phone prototype | Glasses with a language tutor inside: they label your world, build your flashcards, and give you a conversation partner who sees what you see (first language: Japanese) |
 
 ## Software
 
@@ -45,7 +45,7 @@ I build AI software and hardware: tools I use every day, and devices that put AI
 | [mouthit](./mouthit) | Building: silent lip dictation in the browser, with a personal training studio | Mouth words silently at a webcam and it types them; recognition stays in the browser (TypeScript + ONNX) |
 | [wispr-faux](./wispr-faux) | In daily use: steps 1–6 of the plan done; a week of real use to find what needs fixing | Push-to-talk dictation for the Mac (and Windows), transcribed and cleaned up on the computer (Swift + C#) |
 | [relay](./relay) | Mac source beta (0.3.0 beta 1), tested with Codex CLI and Claude Code on Apple silicon | Menu-bar app that warns when Codex or Claude Code nears its usage limit and hands the work to the other agent (Swift + Python) |
-| [live-interpreter](./live-interpreter) | Planning: plan restarted as a production build, phone calls first | Real-time translated phone calls to any phone (TypeScript) |
+| [live-interpreter](./live-interpreter) | Building: foundation done, first translated call next | Real-time translated phone calls to any phone (TypeScript) |
 
 ## How this repo works
 

@@ -4,7 +4,7 @@
   "tagline": "A camera-free wrist controller for pointing, grabbing, and dragging on a computer.",
   "status": "build",
   "status_text": "Building. Mac pinch preview ready for MyoWare integration.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "tags": "XIAO nRF52840 Sense, Swift, macOS, IMU, sEMG",
   "hero": "media/web/cursor-test.webp",
   "hero_alt": "The Mac cursor test window showing a completed simulated drag",
@@ -12,45 +12,53 @@
   "timeline": [
     {
       "date": "2026-12-03",
-      "title": "Mac pinch-to-click preview",
-      "summary": "The workspace app calibrates a muscle signal for click and held drag. Synthetic tests passed. The current bracelet keeps its keyboard shortcuts while the MyoWare wireless setup is planned.",
+      "title": "Pinch to click, in preview",
+      "summary": "The Mac app calibrates a forearm muscle signal: pinch to press, keep pinching while steering to drag, relax to release. Synthetic tests passed and 24 Swift tests pass. The current bracelet keeps its keyboard shortcuts while the MyoWare wireless setup is planned.",
       "images": []
     },
     {
       "date": "2026-12-02",
-      "title": "Workspace control preview",
-      "summary": "Both bracelet steering profiles completed the FPV course. The next priority is everyday Mac control, starting with wrist steering across apps and keyboard shortcuts for click, drag, and scroll.",
+      "title": "Workspace control",
+      "summary": "Wrist steering stays active across Mac apps, with keyboard shortcuts for click, drag, right-click and scroll. Clicks reached a separate window, and stopping releases a held button. Everyday Mac control is now the priority.",
       "images": []
     },
     {
       "date": "2026-12-02",
-      "title": "First FPV gate course on the Mac",
-      "summary": "A first-person five-gate trainer uses the bracelet for steering and the keyboard for altitude and yaw. Both wrist profiles are ready to compare. Keyboard flight and pausing were verified in the Mac app.",
+      "title": "The FPV gate course",
+      "summary": "A first-person five-gate trainer uses the bracelet for pitch and roll and the keyboard for altitude and yaw. Both wrist profiles finished with zero misses in 10.9 seconds on their latest runs, and a filmed Guided run took 10.5 seconds.",
       "images": []
     },
     {
       "date": "2026-12-02",
-      "title": "Guided wrist calibration tested on the Mac",
-      "summary": "Twelve held tilts teach the band how a straight movement tends to drift. The original and guided profiles were both tested live. The pointer traces were mixed, and Nico preferred how guided steering felt. FPV simulator gates are the next target.",
+      "title": "Guided calibration",
+      "summary": "Twelve held tilts teach the band how a straight movement tends to drift. The original and guided profiles were both tested live on the Mac pointer. The traces were mixed, and guided steering felt better to me.",
       "images": []
     },
     {
       "date": "2026-12-02",
-      "title": "Joystick mode for the next wrist test",
-      "summary": "Held tilt keeps the Mac pointer moving and returning to neutral stops it. The original gyro-rate mode and its tuning remain available for a side-by-side test. The new mode passed simulated sensor tests and awaits a live wrist trial.",
+      "title": "Joystick mode",
+      "summary": "Held tilt keeps the Mac pointer moving and returning to neutral stops it. New NB2 firmware adds the accelerometer, and the original gyro-rate mode and its tuning stay available for side-by-side tests.",
       "images": []
     },
     {
       "date": "2026-11-29",
-      "title": "First live wrist control on the Mac",
-      "summary": "The taped XIAO in the printed v0.3 cradle streamed at about 100 Hz. Three wrist-steered puck drops registered, and the band moved the real Mac pointer. The next prototype will move continuously while a tilt is held.",
+      "title": "Live wrist steering on the Mac",
+      "summary": "The taped XIAO in the printed v0.3 cradle streamed at about 100 Hz. Three wrist-steered puck drops registered, and the band moved the real Mac pointer, but crossing a wide display took too much wrist rotation.",
       "images": []
     },
     {
       "date": "2026-11-29",
-      "title": "Concept renders for every stage",
-      "summary": "AI-generated design studies of where the band is going: the USB bench cradle, the teal muscle-sensing prototype, and finished woven and titanium wearables, with exploded views of both. They are concepts to aim the build, not photos of hardware.",
+      "title": "Bench build, cradle and concept renders",
+      "summary": "Firmware rebuilt for the XIAO Sense, and three printable cradle revisions, from a flat bench cradle to a wrist-fit one with a 2 mm curved underside. Six AI-generated concept renders aim the build; they are concepts, not photos of hardware.",
       "images": [
+        {
+          "src": "media/web/cradle-evolution.webp",
+          "alt": "The three cradle revisions rendered from their 3MF meshes at the same scale, with the v0.3 underside and a 2 mm relief section"
+        },
+        {
+          "src": "media/web/concept-07-bench-cradle-cad.webp",
+          "alt": "CAD preview of the orange XIAO bench cradle with two strap slots"
+        },
         {
           "src": "media/web/concept-01-usb-bench-concept.webp",
           "alt": "AI-generated concept: an orange cradle holds the XIAO, tethered to the Mac cursor test"
@@ -78,26 +86,9 @@
       ]
     },
     {
-      "date": "2026-11-29",
-      "title": "A print file for the first XIAO test",
-      "summary": "The bench cradle leaves room for the USB-C cable and an optional strap. Its mesh was checked against the board CAD and sliced without supports. First printed fit is next.",
-      "images": [
-        {
-          "src": "media/web/concept-07-bench-cradle-cad.webp",
-          "alt": "CAD preview of the orange XIAO bench cradle with two strap slots"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "title": "The first bench build is ready",
-      "summary": "The gyroscope sketch rebuilt for the XIAO Sense and the Mac test app passed four automated tests. The first physical board session will check live readings, wrist axes, and drag release on disconnect.",
-      "images": []
-    },
-    {
       "date": "2026-11-27",
-      "title": "Point, grab, and drop in the Mac simulator",
-      "summary": "The test app uses the same gyroscope calibration and cursor code for keyboard simulation and USB readings. A simulated drag was completed in the packaged app.",
+      "title": "A Mac cursor trainer and the first firmware",
+      "summary": "Point, grab, and drop in the Mac simulator. The test app uses the same calibration and cursor code for keyboard simulation and USB readings, and the firmware streams three gyro axes with sequence numbers and timestamps.",
       "images": [
         {
           "src": "media/web/cursor-test.webp",

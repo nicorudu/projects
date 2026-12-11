@@ -4,7 +4,7 @@
   "tagline": "A studio sidekick for my short videos: one desktop app that finds topics, writes the scripts, edits the reels and gets the post ready.",
   "status": "build",
   "status_text": "Building: runs my real pipeline end to end; topic research, scripting and finishing a reel tested through the app",
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "tags": "Claude Code, Claude Agent SDK, Node.js, Preact, HyperFrames, FFmpeg",
   "hero": "media/web/app-01-pipeline.webp",
   "hero_alt": "The pipeline board in Pimi: every reel as a frame, grouped by what it needs next, with the Pimi mascot saying five reels are ready to post",
@@ -13,7 +13,7 @@
     {
       "date": "2026-12-03",
       "title": "The whole system on one page",
-      "summary": "A new architecture page walks through everything behind the reels, bottom to top: the single-purpose skills, the reel skill that puts them in order, the folders where reference reels turn into the house style, the engine, the app, and a day's batch from topic research to posting. It covers the full setup with HeyGen connected through its API: I approve each script before any credits are spent, and each reel before it posts.",
+      "summary": "A new architecture page walks through everything behind the reels, bottom to top: the single-purpose skills, the reel skill that puts them in order, the folders where reference reels turn into the house style, the engine, the app, and a day's batch from topic research to posting. It draws the full setup with HeyGen connected through its API: I approve each script before any credits are spent, and each reel before it posts.",
       "images": [
         {
           "src": "media/web/architecture-system.svg",
@@ -28,17 +28,33 @@
     {
       "date": "2026-11-28",
       "title": "The first reel finished through the app",
-      "summary": "One reel went from the avatar video to ready to post in 19 minutes, without a question to me. The video came with white bars instead of black, which the import had never seen. The app noticed it in the frames, fixed the import and carried on.",
-      "images": []
+      "summary": "One reel went from the HeyGen export to ready to post in 19 minutes, without a question to me. The video came with white bars instead of black, which the import had never seen. The run noticed it in the frames, fixed the import and carried on. It also showed five faults, all fixed the same day.",
+      "images": [
+        {
+          "src": "media/web/app-03-finish.webp",
+          "alt": "The Finish step: one frame per beat, as checked before rendering, and the finished video"
+        }
+      ]
     },
     {
       "date": "2026-11-28",
       "title": "Every reel gets its cover",
-      "summary": "The pipeline has a new step: a thumbnail for the profile grid, with my face, the tool's logo and two short lines. One script draws it from four fields, and the app shows it on the Post step with a box to ask for changes.",
+      "summary": "The pipeline has a new step: a thumbnail for the profile grid, with my face, the tool's logo and two short lines. One script in the reel template draws it, and the app shows it on the Post step with a box to ask for changes.",
       "images": [
         {
           "src": "media/web/app-04-post.webp",
           "alt": "The Post step in Pimi: the caption, the thumbnail with its two lines, and the finished reel"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Two homes, and pictures of the real app",
+      "summary": "A private repo holds the working copy, and the portfolio folder holds the write-up. The source art and the scripts that build the brand assets and take screenshots moved into the project, and the write-up now shows the running app.",
+      "images": [
+        {
+          "src": "media/web/app-02-script.webp",
+          "alt": "The Script step: the text to paste into HeyGen, and what is on screen in each beat"
         }
       ]
     },
@@ -61,14 +77,6 @@
         {
           "src": "media/web/app-01-pipeline.webp",
           "alt": "The pipeline board in Pimi: every reel as a frame, grouped by what it needs next"
-        },
-        {
-          "src": "media/web/app-02-script.webp",
-          "alt": "The Script step: the text to paste into HeyGen, and what is on screen in each beat"
-        },
-        {
-          "src": "media/web/app-03-finish.webp",
-          "alt": "The Finish step: one frame per beat, as checked before rendering, and the finished video"
         }
       ]
     }

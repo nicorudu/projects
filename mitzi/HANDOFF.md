@@ -5,7 +5,7 @@ Updated 2026-12-11. Read this first, then the [README](README.md).
 ## 1. Where it stands
 
 - **What it is.** Glasses with a language tutor inside: labels that fade as you learn, a review deck built from your own world, and Suki, a conversation partner who sees what you see. First language: Japanese.
-- **Status.** Planning: idea, research and Phase 0 done; phone prototype next.
+- **Status.** Planning: Phase 0 write-up done; a week of talking with Suki, then the phone prototype.
 - **What works.** The brainstorm, a check of prior work, a five-phase plan, the Phase 0 write-up and two test sessions with Suki in an AI voice app (2026-11-24 and 2026-11-25). Her prompt is on version 1.1. No code and no hardware yet.
 - **Two repositories.**
   - Private `nicorudu/mitzi`: the working home, with the plan, research, Suki's prompts, session notes and, from Phase 1, the code.

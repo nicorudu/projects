@@ -14,7 +14,7 @@ There's a bigger reason too. I grew up with Spanish and English, and I believe l
 
 ## Status
 
-Planning: idea, research and Phase 0 done; phone prototype next.
+Planning: Phase 0 write-up done; a week of talking with Suki, then the phone prototype.
 
 | Area | State |
 |---|---|

@@ -2,6 +2,10 @@
 
 Newest first, one entry per build step.
 
+## Step 7 · The walkthrough video
+
+The walkthrough is out on YouTube: [I Built a Satellite Tracker With Claude. It Flagged a Russian One Parking Next to a French One](https://www.youtube.com/watch?v=k17ulF26o-M). It goes through the build step by step and shows the copilot working on the live data.
+
 ## Step 6 · A shareable copy with a live copilot
 
 The app now has a hosted copy: the same globe, events, profiles and replay, reading a snapshot of the server's answers instead of my laptop. Typed questions run on the viewer's own Claude account through the page, so no API key goes into it. The six queries run as plain code over the snapshot, so Claude still only picks the query and words the answer. On the real data, "inclination changed by more than 0.2° in the last 72 hours" returned one satellite, TDRS 7, down 0.233°. It stays private until I've checked the Space-Track terms on redistributing their data.

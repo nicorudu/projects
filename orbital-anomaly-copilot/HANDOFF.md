@@ -5,7 +5,7 @@ Updated 2026-12-11. Read this first, then the [README](README.md).
 ## 1. Where it stands
 
 - **What it is.** A plain-English copilot for geostationary satellites on public orbit data: code detects and scores unusual moves, Claude answers questions through six fixed queries, and a 3D globe shows the result. A replay rebuilds any past window without hindsight.
-- **Status.** Built end to end on public data. The demo video is next.
+- **Status.** Built end to end on public data. The walkthrough video is out: [I Built a Satellite Tracker With Claude. It Flagged a Russian One Parking Next to a French One](https://www.youtube.com/watch?v=k17ulF26o-M).
 - **What works.** Data pipeline every 4 hours (CelesTrak + Space-Track history), per-satellite burn detection and scoring, accuracy measured on MIT's SPLID test set (recall 0.89, precision 0.77), the copilot, the globe, replay, and a hosted copy whose copilot runs on each viewer's own Claude account. 44 automated tests pass.
 - **Two repositories.**
   - Private `nicorudu/orbital-anomaly-copilot`: the code, plans and data pipeline.
@@ -13,7 +13,6 @@ Updated 2026-12-11. Read this first, then the [README](README.md).
 
 ## 2. Next
 
-- **Demo video.** A walkthrough of the build, step by step. Link it here and in `showcase.json`.
 - **Data terms.** Read the Space-Track user agreement before sharing the hosted copy or anything derived from their data.
 - **Later.** Use the replay-tested state machine in live scoring to cut repeated flags; push alerts for highly unusual events.
 

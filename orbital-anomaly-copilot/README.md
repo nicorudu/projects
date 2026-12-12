@@ -10,7 +10,9 @@ In May 2025 two Chinese satellites, Shijian-25 and Shijian-21, were about 12,700
 
 ## Watch the walkthrough
 
-A video walking through the whole build, step by step, is being filmed now. It will be linked here.
+[![I Built a Satellite Tracker With Claude. It Flagged a Russian One Parking Next to a French One](https://i.ytimg.com/vi/k17ulF26o-M/hqdefault.jpg)](https://www.youtube.com/watch?v=k17ulF26o-M)
+
+**[I Built a Satellite Tracker With Claude. It Flagged a Russian One Parking Next to a French One](https://www.youtube.com/watch?v=k17ulF26o-M)** (YouTube). The whole build, step by step, and what the copilot flagged on the live data.
 
 ## Why I built this
 
@@ -20,7 +22,7 @@ Say a foreign satellite quietly shifts its orbit to park next to an American one
 
 ## Status
 
-Built end to end on public data. The demo video is next.
+Built end to end on public data. The walkthrough video is out.
 
 | Area | State |
 |---|---|
@@ -31,6 +33,7 @@ Built end to end on public data. The demo video is next.
 | Globe | CesiumJS globe with click-through profiles, tracks, nearest neighbours and a flagged-events list |
 | Replay | Any past window for up to six satellites, using only orbits published at the time |
 | Hosted copy | A shareable snapshot of the app whose copilot runs on each viewer's own Claude account. Private for now |
+| Video | [The walkthrough](https://www.youtube.com/watch?v=k17ulF26o-M) on YouTube |
 | Tests | 44 automated tests |
 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)

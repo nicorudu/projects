@@ -38,7 +38,7 @@ I build AI software and hardware: tools I use every day, and devices that put AI
 
 | Project | Status | Description |
 |---|---|---|
-| [orbital-anomaly-copilot](./orbital-anomaly-copilot) | Built end to end on public data; demo video next | Ask plain-English questions about satellites in geostationary orbit and see the answer on a 3D globe; code computes every number, the AI only picks the query and words the answer (Python + CesiumJS + Claude API) |
+| [orbital-anomaly-copilot](./orbital-anomaly-copilot) | Built end to end on public data; walkthrough video out | Ask plain-English questions about satellites in geostationary orbit and see the answer on a 3D globe; code computes every number, the AI only picks the query and words the answer (Python + CesiumJS + Claude API) |
 | [aggie](./aggie) | Building a local guide studio with five verified fictional app demos | Type a task; it does it once in a test copy of a web app and writes the how-to guide with real screenshots and a check that it worked (TypeScript + Claude API). [Watch the case study](https://aggie.nicorueda.com/case-study/) |
 | [per-my-last-nerve](./per-my-last-nerve) | Live demo for fictional classroom notes, with an optional account page  | Teachers say what they actually mean about a rough day; it rewrites that into a professional, parent-facing email, on the device (TypeScript + WebGPU). [Try the demo](https://permylastnerve.nicorueda.com/) |
 | [pimi](./pimi) | Building: runs my real pipeline end to end; topic research, scripting and finishing a reel tested through the app | A studio sidekick for my short videos: a desktop app in front of Claude Code that finds topics, writes the scripts, edits the reels and gets the post ready (Node.js + Preact) |

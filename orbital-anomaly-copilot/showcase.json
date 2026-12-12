@@ -3,13 +3,18 @@
   "title": "Orbital Anomaly Copilot",
   "tagline": "Ask plain-English questions about what satellites in geostationary orbit have been doing and see the answer on a 3D globe. Built on public orbit data: code computes every number, the AI only picks the question and words the answer.",
   "status": "build",
-  "status_text": "Built end to end on public data; demo video next",
-  "updated": "2026-12-11",
+  "status_text": "Built end to end on public data; walkthrough video out",
+  "updated": "2026-12-12",
   "tags": "Python, DuckDB, SGP4, FastAPI, CesiumJS, Claude API, tool use",
   "hero": "media/web/globe-overview.webp",
   "hero_alt": "About 550 geostationary satellites in a ring around Earth, foreign-owned in red and US and allied in blue, with flagged events on the left and the copilot on the right",
   "repo": "https://github.com/nicorudu/projects/tree/main/orbital-anomaly-copilot",
   "timeline": [
+    {
+      "title": "The walkthrough video",
+      "summary": "The walkthrough is out on YouTube: \"I Built a Satellite Tracker With Claude. It Flagged a Russian One Parking Next to a French One\". It goes through the build step by step and shows the copilot working on the live data.",
+      "images": []
+    },
     {
       "title": "A shareable copy with a live copilot",
       "summary": "The same globe, events and replay as a hosted page that reads a snapshot of the server's answers. Typed questions run on the viewer's own Claude account, and the six queries run as plain code over the snapshot, so Claude still only picks the query and words the answer.",

@@ -1,39 +1,28 @@
 # Handoff — Pimi
 
-Updated 2026-12-11. Read this first, then the [README](README.md) and the [architecture](ARCHITECTURE.md).
+Updated 2026-12-15. Read this first, then the [README](README.md).
 
 ## 1. Where it stands
 
-- **What it is.** A local desktop app that puts a UI in front of Claude Code for my short-video pipeline. Every button sends Claude Code the request I used to type, with the same skills, memory and sign-in.
-- **Status.** Building: runs my real pipeline end to end; topic research, scripting and finishing a reel tested through the app
-- **What works.** Topic research, scripting, and finishing a reel from a HeyGen export to "Ready to post" in 19 minutes, plus approvals, questions, follow-ups and uploads.
-- **Not tested yet.** The keyword-DM buttons, asking for a thumbnail, and the notification toggle.
-- **Not built yet.** Recording through the HeyGen API, the script and reel approvals and the `ready` status that [ARCHITECTURE.md](ARCHITECTURE.md) describes. Today the export is still dropped in on the Record step.
-- **Two repositories.**
-  - Private `nicorudu/pimi`: the working home, with the code and the design system.
-  - Public `nicorudu/projects`, folder `pimi/`: this write-up and screenshots of the real app. No source.
+- **What it is.** Pimi for any creator: it finds topics in your niche, writes the script, records you with a teleprompter (or takes an upload) and edits every take in one of seven looks. You approve the topic, the script and the final reel.
+- **Status.** Building: desktop demo out; waitlist open at pimivideo.com
+- **Public.** The waitlist site [pimivideo.com](https://pimivideo.com) and the 40-second desktop demo in `media/web/`.
+- **Repositories.**
+  - Private `nicorudu/pimi-app`: the version for creators. This folder follows it.
+  - Private `nicorudu/pimi`: my own version, which made my Shorts. It is no longer the source of this folder.
+  - Public `nicorudu/projects`, folder `pimi/`: this write-up and pictures of the real app. No source.
 
-## 2. Next
+## 2. Rules
 
-1. A second finished reel, checking that every progress line ticks at the right moment and that the frame review shows.
-2. Try a thumbnail change and the keyword-DM buttons once each.
-3. Turn on Windows notifications and check them with a short run.
-4. Record as a phase of the skill, through the HeyGen API, with my approval of each script before any credits are spent and of each reel before it posts.
-5. A finished reel made through Pimi, linked here and in the README as the walkthrough.
-6. Idea noted, not started: "Finish all", for when I hand over several HeyGen videos at once. Today the app finishes one reel per button press.
+1. **This folder describes the version for creators only.** My own version stays private and out of the write-up.
+2. **Don't run the old sync tool.** `tools/sync-portfolio.mjs` in `nicorudu/pimi` copied that version's write-up here and would put it back.
+3. **Public repo: branch and pull request, never straight to `main`.** Its `main` feeds the website.
+4. **No secrets, prices or plans here.** No keys, no pricing, no unbuilt features. Only what pimivideo.com or the app already shows.
+5. **Keep the status line the same** in `showcase.json`, this page and the top-level README.
 
-## 3. Rules
+## 3. Refreshing the pictures
 
-1. **The process lives in the reel skill.** The app never does a step itself; it sends the request I would have typed.
-2. **Files are the state.** The app reads the reel index and reel folders and keeps no copy.
-3. **Private first, then this folder.** Update the write-up here after the work lands in the private repository. Keep the status line in `showcase.json`, this page and the top-level README the same.
-4. **Public repo: branch and pull request, never straight to `main`.** Its `main` feeds the website.
-5. **No secrets or raw data here.** No content, run history or keys in this folder, and no HeyGen account details, avatar or voice ids, or social account tokens. Screenshots go in `media/web/` as WebP files and are retaken when a screen changes.
-
-## 4. Refreshing the pictures
-
-- **`app-01-pipeline.webp` to `app-04-post.webp`** are screenshots of the running app, taken with `tools/shot.mjs` in the private repo and saved as WebP. They show my face and the titles of reels that are not posted yet. Retake them when a screen changes.
-- **`pimi-01-brand.webp`** is the brand card made by `tools/brand-card.mjs` from the traced logo and the mascot poses.
-- **`mascot-search.webp`, `mascot-clapper.webp`, `mascot-thumbs.webp`** are the three mascot poses with their soft-white sticker edge, cut out of the supplied artwork by `tools/brand.py`.
-- **`architecture-system.svg` and `architecture-batch.svg`** were drawn for [ARCHITECTURE.md](ARCHITECTURE.md) in Pimi's colours and checked by rendering them in Chrome. They show the full setup, with HeyGen through its API. The README redraws the app as built in Mermaid.
-- **The sync tool.** `tools/sync-portfolio.mjs` in the private repo copies `showcase.json`, `ARCHITECTURE.md`, `BUILDLOG.md` and `media/web/` into this folder. The README and this page are written by hand. Since 2026-12-11 the private `BUILDLOG.md` and `showcase.json` are in the same step format as this folder, so a sync keeps it.
+- **`pimi-desktop-demo.mp4`** is the desktop demo, re-encoded for the web (H.264, 1080p, 40 s). `showcase.json` lists its SHA-256: change both together.
+- **`pimi-cover.webp`** is the demo's cover, used as the hero and the video's poster.
+- **`app-01-topics.webp` to `app-06-ready.webp`** are stills from the demo, one per step.
+- **`pimi-01-brand.webp`** and the three `mascot-*.webp` poses are the shared brand art.

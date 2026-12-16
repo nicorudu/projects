@@ -10,12 +10,6 @@ Reels in your style, from topic to final cut. Pimi finds what your niche is talk
 
 [The desktop demo](media/web/pimi-desktop-demo.mp4) (40 seconds): one reel from topic to final cut.
 
-## Why I'm building this
-
-Pimi started as my own tool. I make short videos about AI tools, and the whole process (topic research, a script in my house style, the edit, captions and the post) grew up as one long conversation with Claude Code. I put a desktop app in front of it and used it for my own Shorts.
-
-It worked, so I'm building a version any creator can use. The process is the same, rebuilt so it runs for anyone: plain code for the mechanical steps, and single Claude calls for writing and checking. You film yourself instead of using an avatar, and you pick a look instead of having one built for you. My own version stays private.
-
 ## Status
 
 Building: desktop demo out; waitlist open at pimivideo.com

@@ -32,6 +32,10 @@
         {
           "src": "media/web/app-06-ready.webp",
           "alt": "Ready to post: the finished reel, its thumbnail to download, the caption with a copy button, and the minutes used this month"
+        },
+        {
+          "src": "media/web/pimi-01-brand.webp",
+          "alt": "The Pimi logo above the mascot in its three poses"
         }
       ]
     },
@@ -64,16 +68,6 @@
         {
           "src": "media/web/app-03-teleprompter.webp",
           "alt": "Recording beat 5 of 9: the teleprompter line above, the list of beats, the camera and the speed and text size controls"
-        }
-      ]
-    },
-    {
-      "title": "From my own tool to one for any creator",
-      "summary": "Pimi started as my own tool: a desktop app in front of Claude Code that ran my short-video pipeline. It worked, so I am rebuilding the same process for other creators: plain code for the mechanical steps, single Claude calls for writing and checking, and the same name, logo and mascot. My own version stays private.",
-      "images": [
-        {
-          "src": "media/web/pimi-01-brand.webp",
-          "alt": "The Pimi logo above the mascot in its three poses"
         }
       ]
     }

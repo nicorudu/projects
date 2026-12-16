@@ -14,7 +14,7 @@ Updated 2026-12-15. Read this first, then the [README](README.md).
 
 ## 2. Rules
 
-1. **This folder describes the version for creators.** My own version stays private and is only mentioned as where Pimi started.
+1. **This folder describes the version for creators only.** My own version stays private and out of the write-up.
 2. **Don't run the old sync tool.** `tools/sync-portfolio.mjs` in `nicorudu/pimi` copied that version's write-up here and would put it back.
 3. **Public repo: branch and pull request, never straight to `main`.** Its `main` feeds the website.
 4. **No secrets, prices or plans here.** No keys, no pricing, no unbuilt features. Only what pimivideo.com or the app already shows.

@@ -1,82 +1,79 @@
 {
   "slug": "pimi",
   "title": "Pimi",
-  "tagline": "A studio sidekick for my short videos: one desktop app that finds topics, writes the scripts, edits the reels and gets the post ready.",
+  "tagline": "Reels in your style, from topic to final cut. Pimi finds what your niche is talking about, writes the script, records you with a teleprompter and edits every take in the look you pick. You approve the topic, the script and the final reel.",
   "status": "build",
-  "status_text": "Building: runs my real pipeline end to end; topic research, scripting and finishing a reel tested through the app",
-  "updated": "2026-12-11",
-  "tags": "Claude Code, Claude Agent SDK, Node.js, Preact, HyperFrames, FFmpeg",
-  "hero": "media/web/app-01-pipeline.webp",
-  "hero_alt": "The pipeline board in Pimi: every reel as a frame, grouped by what it needs next, with the Pimi mascot saying five reels are ready to post",
+  "status_text": "Building: desktop demo out; waitlist open at pimivideo.com",
+  "updated": "2026-12-15",
+  "tags": "Claude API, teleprompter, video editing",
+  "hero": "media/web/pimi-cover.webp",
+  "hero_alt": "Pimi's cover: the logo and \"Reels in your style. From topic to final cut.\" next to the recording screen, with the teleprompter beats, the camera and the Pimi mascot giving a thumbs-up",
   "repo": "https://github.com/nicorudu/projects/tree/main/pimi",
+  "walkthroughs": [
+    {
+      "id": "desktop-demo",
+      "src": "media/web/pimi-desktop-demo.mp4",
+      "poster": "media/web/pimi-cover.webp",
+      "title": "Pimi · From topic to final cut",
+      "description": "The whole flow in 40 seconds: Pimi finds topics, writes the script, runs the teleprompter, edits the take in the look you pick and hands back a reel ready to post.",
+      "duration_seconds": 40.0,
+      "sha256": "ed1d8bf3fcbe856979486547788d6b19c0d19752a5a565fafa570d0a03de6cd5"
+    }
+  ],
   "timeline": [
     {
-      "date": "2026-12-03",
-      "title": "The whole system on one page",
-      "summary": "A new architecture page walks through everything behind the reels, bottom to top: the single-purpose skills, the reel skill that puts them in order, the folders where reference reels turn into the house style, the engine, the app, and a day's batch from topic research to posting. It draws the full setup with HeyGen connected through its API: I approve each script before any credits are spent, and each reel before it posts.",
+      "title": "The desktop demo and the waitlist",
+      "summary": "A 40-second demo shows one reel from topic to final cut, and the waitlist is open at pimivideo.com. The first reel is free, with no card.",
       "images": [
         {
-          "src": "media/web/architecture-system.svg",
-          "alt": "Pimi's five layers, from the single-purpose skills up to the app, with the services outside the PC"
+          "src": "media/web/pimi-cover.webp",
+          "alt": "Pimi's cover: the logo and \"Reels in your style. From topic to final cut.\" next to the recording screen and the mascot"
         },
         {
-          "src": "media/web/architecture-batch.svg",
-          "alt": "A day's batch in three lanes, from topic research to posting, with its three checkpoints"
+          "src": "media/web/app-06-ready.webp",
+          "alt": "Ready to post: the finished reel, its thumbnail to download, the caption with a copy button, and the minutes used this month"
         }
       ]
     },
     {
-      "date": "2026-11-28",
-      "title": "The first reel finished through the app",
-      "summary": "One reel went from the HeyGen export to ready to post in 19 minutes, without a question to me. The video came with white bars instead of black, which the import had never seen. The run noticed it in the frames, fixed the import and carried on. It also showed five faults, all fixed the same day.",
+      "title": "Seven looks, and an edit you can watch",
+      "summary": "You pick one of seven looks for the reel, on camera or voice only, and each look shifts a little from reel to reel so a feed never looks copy-pasted. Then Pimi brings in your takes, matches your words to the script, times the motion to your voice, builds the reel, checks every frame and renders the preview, and shows each step as it goes.",
       "images": [
         {
-          "src": "media/web/app-03-finish.webp",
-          "alt": "The Finish step: one frame per beat, as checked before rendering, and the finished video"
+          "src": "media/web/app-04-looks.webp",
+          "alt": "Pick a look: seven looks such as Graph Paper, Cutaway, Studio Black and Sticker Notes, with a preview of Graph Paper"
+        },
+        {
+          "src": "media/web/app-05-edit.webp",
+          "alt": "Making your reel: a checklist of six edit steps, four done and Check every frame working"
         }
       ]
     },
     {
-      "date": "2026-11-28",
-      "title": "Every reel gets its cover",
-      "summary": "The pipeline has a new step: a thumbnail for the profile grid, with my face, the tool's logo and two short lines. One script in the reel template draws it, and the app shows it on the Post step with a box to ask for changes.",
+      "title": "You record it yourself",
+      "summary": "No avatar. Pimi suggests five topics from your niche and writes a script for the one you pick, beat by beat, and lists the facts in it for you to check before you approve. You read it off a teleprompter one beat at a time, or upload footage you already have.",
       "images": [
         {
-          "src": "media/web/app-04-post.webp",
-          "alt": "The Post step in Pimi: the caption, the thumbnail with its two lines, and the finished reel"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Two homes, and pictures of the real app",
-      "summary": "A private repo holds the working copy, and the portfolio folder holds the write-up. The source art and the scripts that build the brand assets and take screenshots moved into the project, and the write-up now shows the running app.",
-      "images": [
+          "src": "media/web/app-01-topics.webp",
+          "alt": "Pick your topic: five topics from your niche, each with a hook and why it matters now"
+        },
         {
           "src": "media/web/app-02-script.webp",
-          "alt": "The Script step: the text to paste into HeyGen, and what is on screen in each beat"
+          "alt": "Your script: the lines to read, beat by beat, with its length and the facts to check before you approve"
+        },
+        {
+          "src": "media/web/app-03-teleprompter.webp",
+          "alt": "Recording beat 5 of 9: the teleprompter line above, the list of beats, the camera and the speed and text size controls"
         }
       ]
     },
     {
-      "date": "2026-11-28",
-      "title": "It has a name, a face and a colour",
-      "summary": "Content Machine became Pimi. The two dots of the logo are the mascot's eyes, and in the app they are the activity light: they look around while a job runs and wink when it is done. Each of the three poses has one job: finding topics, script ready to film, reel ready to post.",
+      "title": "From my own tool to one for any creator",
+      "summary": "Pimi started as my own tool: a desktop app in front of Claude Code that ran my short-video pipeline. It worked, so I am rebuilding the same process for other creators: plain code for the mechanical steps, single Claude calls for writing and checking, and the same name, logo and mascot. My own version stays private.",
       "images": [
         {
           "src": "media/web/pimi-01-brand.webp",
           "alt": "The Pimi logo above the mascot in its three poses"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "title": "My video pipeline gets a control room",
-      "summary": "I had been running the whole pipeline as one long chat with Claude Code. Now it is an app: every reel is a frame on a board, each one walks Script, Record, Finish and Post, and I can watch the work and answer when it needs me. The process did not change. The app only sends the requests I used to type.",
-      "images": [
-        {
-          "src": "media/web/app-01-pipeline.webp",
-          "alt": "The pipeline board in Pimi: every reel as a frame, grouped by what it needs next"
         }
       ]
     }

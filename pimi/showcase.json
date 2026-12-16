@@ -5,7 +5,7 @@
   "status": "build",
   "status_text": "Building: desktop demo out; waitlist open at pimivideo.com",
   "updated": "2026-12-15",
-  "tags": "Claude API, teleprompter, video editing",
+  "tags": "Claude API, TypeScript, HTML, CSS, JavaScript, SQL, Python, Modal, Vercel, Clerk, Neon, Inngest, Cloudflare",
   "hero": "media/web/pimi-cover.webp",
   "hero_alt": "Pimi's cover: the logo and \"Reels in your style. From topic to final cut.\" next to the recording screen, with the teleprompter beats, the camera and the Pimi mascot giving a thumbs-up",
   "repo": "https://github.com/nicorudu/projects/tree/main/pimi",

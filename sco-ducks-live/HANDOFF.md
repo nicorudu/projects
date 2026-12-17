@@ -11,6 +11,8 @@ Updated 2026-12-16. Read this first, then the [README](README.md).
   - Private `nicorudu/sco-ducks-live`: the code, story files and release notes.
   - Public `nicorudu/projects`, folder `sco-ducks-live/`: this write-up and pictures of real output. No source and no game builds.
 
+- **Launch trailer.** `media/web/launch-trailer.mp4` is the 90-second cinematic, 720p, with the audio removed. Its soundtrack is not cleared for public use, so the public copy has no sound.
+
 ## 2. Next
 
 - Decide whether the playable online beta gets a public link on the site.
@@ -25,4 +27,4 @@ Updated 2026-12-16. Read this first, then the [README](README.md).
 
 ## 4. About the pictures
 
-The pictures are game screenshots at web size. Older screenshots that show the game's earlier title are not used.
+The pictures are game screenshots at web size, and the site shows nine of them next to the trailer. The rest stay in `media/web/` unused. Older screenshots that show the game's earlier title are not used.

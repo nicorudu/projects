@@ -5,7 +5,7 @@ Updated 2026-12-16. Read this first, then the [README](README.md).
 ## 1. Where it stands
 
 - **What it is.** A voice receptionist for appointment-based businesses, part of ctrlshft AI. It answers calls, books visits, asks before it texts and leaves the front desk a task.
-- **Status.** Pilot built and tested on practice calls. No phone line is connected, and there is no public demo.
+- **Status.** In use with clients. There is no public demo.
 - **What works.** The workspace, guided practice, the seven restricted tools with the text-consent rule, live voice in the browser, and the phone path with signed webhooks, keypad consent, transfers and a text outbox. 66 automated tests pass.
 - **Two repositories.**
   - Private `nicorudu/maya-voice-agent`: the code, docs and sample data.

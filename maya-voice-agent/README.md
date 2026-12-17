@@ -10,7 +10,7 @@ Maya is part of ctrlshft AI. It is meant for businesses that run on appointments
 
 ## Status
 
-Pilot built and tested on practice calls. No phone line is connected yet, and there is no public demo.
+In use with clients. There is no public demo.
 
 | Area | State |
 |---|---|
@@ -18,7 +18,7 @@ Pilot built and tested on practice calls. No phone line is connected yet, and th
 | Voice | Browser microphone and a phone line, both through one server-owned bridge to the OpenAI Realtime API |
 | Rules | Seven restricted tools, and a text goes out only with the caller's recorded yes |
 | Practice | A scripted rehearsal call with preset caller lines, so the flow can be tried with no model and no phone |
-| Phone | Twilio support is built with signed webhooks, keypad consent, transfers and a text outbox. The carrier switches are off by default |
+| Phone | Twilio support is built with signed webhooks, keypad consent, transfers and a text outbox. The carrier switches are off by default in the code |
 | Tests | 66 automated tests |
 | Not yet tested | Native Windows and macOS startup, a physical microphone and speaker, a production deployment, real carrier calls and real texts |
 

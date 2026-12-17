@@ -55,17 +55,21 @@ flowchart LR
 
 I built it in eleven steps, each one on the one before.
 
-### Steps 1 to 4: the foundation and the first two years
+### Steps 1 to 3: the foundation, freshman and sophomore years
 
 The opening, the save service and the academic bank came first. Freshman year followed, then sophomore year with its own separate writing files.
 
-### Steps 5 to 7: junior, senior and the town
+### Steps 4 and 5: junior and senior years
 
-Junior and senior years added the film festival, the buzzer and the anchor leg, then graduation. Living Eugene and furnished interiors made the town worth walking.
+Junior year added the film festival, the buzzer and the anchor leg. Senior year ends in graduation.
 
-### Steps 8 to 9: play, sport and release
+### Steps 6 to 8: the town, play and sport
 
-Open-world activities, social life and Ducks Athletics came next, then the finished offline v1.0.0.
+Living Eugene and furnished interiors made the town worth walking. Open-world activities, social life and Ducks Athletics came next, with weather and a photo mode.
+
+### Step 9: release
+
+The offline v1.0.0 was finished and checked.
 
 ### Steps 10 and 11: online
 

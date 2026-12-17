@@ -10,7 +10,7 @@ Maya is part of ctrlshft AI. It is meant for businesses that run on appointments
 
 ## Status
 
-In use with clients. There is no public demo.
+In use with ctrlshft AI clients. There is no public demo.
 
 | Area | State |
 |---|---|

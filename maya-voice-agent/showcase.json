@@ -3,7 +3,7 @@
   "title": "Maya",
   "tagline": "An AI voice receptionist for appointment-based businesses. It answers calls, books visits, asks permission before texting and leaves the front desk a task for what comes next.",
   "status": "use",
-  "status_text": "In use with clients",
+  "status_text": "In use with ctrlshft AI clients.",
   "updated": "2026-12-16",
   "tags": "Python, FastAPI, SQLite, OpenAI Realtime API, Twilio, WebSockets, voice AI",
   "hero": "media/web/overview.webp",

@@ -1,0 +1,93 @@
+{
+  "slug": "learn-language-models",
+  "title": "Learn Language Models",
+  "tagline": "Three hands-on courses that teach how a language model works: build and train a tiny one in the browser, learn how a tokenizer joins letters into pieces, and run controlled training experiments.",
+  "status": "live",
+  "status_text": "Live at learn.nicorueda.com: three courses, 17 chapters and 124 lesson sections, with a free guest preview and email sign-in to save progress.",
+  "updated": "2026-12-17",
+  "tags": "JavaScript, Python, Clerk, Node, browser model training, education",
+  "hero": "media/web/home.webp",
+  "hero_alt": "The Learn Language Models home page: Build your first LLM, a Start learning button, and the mascot Pip waving from a small machine, with three courses listed below",
+  "repo": "https://github.com/nicorudu/projects/tree/main/learn-language-models",
+  "timeline": [
+    {
+      "title": "The checks",
+      "summary": "Verified on 2026-12-17, in a scratch copy of the private repository rebuilt with the sample hosting file. 128 automated tests passed: 17 for the Worker and hosted pages, 13 for the model engine and curriculum, and 98 for the game. A full-game check played each course from the first lesson to a passed final and a certificate link, including a real 240-step training run for the campaign, and reloaded to confirm the saves. A second check compared the Python and JavaScript models on 25 routes at 4 checkpoints, with a largest difference of 6.7e-16. Not checked: email sign-in and certificate claiming on the live site. The repository says those need a live test with Clerk.",
+      "images": []
+    },
+    {
+      "title": "The public site",
+      "summary": "The site opens at learn.nicorueda.com. A learner can play as a guest or sign in with a one-time code sent by email through Clerk, with passwords and social sign-in turned off. A small Worker checks the short-lived session signature, allows only the exact site address and serves the pages. The app does not store the email address. Progress and model weights are kept per account in the browser, and a certificate is claimed on the same browser. The certificate is unofficial.",
+      "images": [
+        {
+          "src": "media/web/signin.webp",
+          "alt": "The sign-in screen, Ready for the lab?, with Sign in with email, Play as guest and Create an account, beside a drawing of Pip"
+        },
+        {
+          "src": "media/web/home-mobile.webp",
+          "alt": "The home page at phone width, with the Start learning button and Pip"
+        },
+        {
+          "src": "media/web/course-mobile.webp",
+          "alt": "The Build an LLM course page at phone width, with the course tabs, the guest preview note and the first chapter"
+        }
+      ]
+    },
+    {
+      "title": "124 lesson sections",
+      "summary": "Each chapter grows into short sections that teach one skill, work an example and give feedback on every choice: 44 sections on foundations, 40 on model mechanics and 40 on model training. A guest can open two per topic. Earlier saves stay, and old passes do not mark the new sections complete.",
+      "images": [
+        {
+          "src": "media/web/course-map-locks.webp",
+          "alt": "Chapter 1 of Build an LLM on the circuit map: two open lesson sections and three that need sign-in, a lesson and guided practice ready, two locked labs and the chapter checkpoint"
+        },
+        {
+          "src": "media/web/lesson.webp",
+          "alt": "The lesson How does a model guess what comes next? with a worked example that counts endings after please turn"
+        },
+        {
+          "src": "media/web/practice.webp",
+          "alt": "Guided practice, question 1 of 2: after pack a, what fraction of matching lines end in map? Three answers and a Check answer button"
+        }
+      ]
+    },
+    {
+      "title": "Three courses, 17 chapters",
+      "summary": "The three games become three courses with ordered chapters: 9 for Build an LLM, 4 for Tokenizer Lab and 4 for Training Arena. A chapter runs from an overview to lessons, guided practice, labs and a checkpoint, and passing the checkpoint opens the next chapter. Each course ends with a final of 8 questions, and 6 correct earns an unofficial certificate.",
+      "images": [
+        {
+          "src": "media/web/course-map.webp",
+          "alt": "The Build an LLM course page with its syllabus and the circuit map, Pip's signal path"
+        },
+        {
+          "src": "media/web/tokenizer-lab.webp",
+          "alt": "The Tokenizer Lab course page: 40 lesson sections in 4 chapters, a syllabus and the merge circuit"
+        },
+        {
+          "src": "media/web/training-arena.webp",
+          "alt": "The Training Arena course page: 40 lesson sections in 4 chapters, a syllabus and the experiment grid"
+        }
+      ]
+    },
+    {
+      "title": "Build it again in Python",
+      "summary": "One Python file with no packages trains a separate small model that sends a ship to a destination. It learns from 20 routes and is checked on 5 combinations it never saw. A quickstart gives three one-line changes to try, such as adding a new ship, and a terminal player asks a downloaded browser model questions.",
+      "images": []
+    },
+    {
+      "title": "A real model in the browser",
+      "summary": "Pip is a one-block transformer with a single attention head, written in JavaScript. The standard recipe learns 2,805 numbers. On the tested run the held-out loss fell from about 4.18 to 0.013 after 240 updates. You can chat with it, change the temperature, and select a word in a reply to see the odds and attention at that step. A trained model downloads as a JSON checkpoint that keeps the weights and the optimizer state, so training can resume. A low loss on the held-out prompts shows a narrow pattern was learned, not general knowledge, and the course says so.",
+      "images": []
+    },
+    {
+      "title": "Seven parts and Pip",
+      "summary": "The first game is a campaign of seven stations: a predictor, a dataset, a tokenizer, embeddings, attention, a sampler and an optimizer. Each station starts with a small action, and a lesson comes before every activity. Replaying a station can only raise its star score. The seven parts come together as Pip, the model you train.",
+      "images": [
+        {
+          "src": "media/web/home.webp",
+          "alt": "The Learn Language Models home page: Build your first LLM, a Start learning button, and the mascot Pip waving from a small machine, with three courses listed below"
+        }
+      ]
+    }
+  ]
+}

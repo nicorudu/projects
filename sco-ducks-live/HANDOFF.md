@@ -11,7 +11,7 @@ Updated 2026-12-16. Read this first, then the [README](README.md).
   - Private `nicorudu/sco-ducks-live`: the code, story files and release notes.
   - Public `nicorudu/projects`, folder `sco-ducks-live/`: this write-up and pictures of real output. No source and no game builds.
 
-- **Launch trailer.** `media/web/launch-trailer.mp4` is the 90-second cinematic, 720p, with the audio removed. Its soundtrack is not cleared for public use, so the public copy has no sound.
+- **Launch trailer.** `media/web/launch-trailer-sound.mp4` is the 90-second cinematic, 720p, with the Eugene story mix soundtrack (Nico added the sound on 2026-12-16). `launch-trailer.mp4` is the earlier silent copy, kept in the folder and no longer used.
 
 ## 2. Next
 

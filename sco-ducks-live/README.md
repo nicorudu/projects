@@ -4,7 +4,7 @@ A first-person college life game set in an imagined, compressed Eugene, Oregon. 
 
 ![Driving a shared Gold Coupe on 13th Avenue with Moss Fox in the passenger seat](media/web/online-driver.webp)
 
-**[Watch the 90-second launch trailer](media/web/launch-trailer.mp4)** (no sound)
+**[Watch the 90-second launch trailer](media/web/launch-trailer-sound.mp4)**
 
 ## What it is
 

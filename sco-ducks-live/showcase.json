@@ -109,12 +109,12 @@
   "walkthroughs": [
     {
       "id": "launch-trailer",
-      "src": "media/web/launch-trailer.mp4",
+      "src": "media/web/launch-trailer-sound.mp4",
       "poster": "media/web/launch-poster-frame.webp",
       "title": "Sco Ducks: Live · Launch trailer",
-      "description": "A 90-second cinematic trailer, from the Room 214 moving box to graduation, rendered from the game. It plays without sound.",
+      "description": "A 90-second cinematic trailer, from the Room 214 moving box to graduation, rendered from the game.",
       "duration_seconds": 90.0,
-      "sha256": "f8df0087966d783a70df6fa6e93af1ed9a473c5931251c548690efa4878a96e6"
+      "sha256": "ec7a5929db2346f718a224b0f9f049184b0e2a665d7170212f5847e3d8ba1c63"
     }
   ]
 }

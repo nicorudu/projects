@@ -1,0 +1,192 @@
+{
+  "slug": "sco-ducks-live",
+  "title": "Sco Ducks: Live",
+  "tagline": "A first-person college life game set in an imagined, compressed Eugene, Oregon: twelve terms from freshman fall to graduation, plus free roam. The people and teams are fictional.",
+  "status": "live",
+  "status_text": "Offline v1.0.0 finished; online beta with invite rooms open",
+  "updated": "2026-12-16",
+  "tags": "JavaScript, Three.js, Vite, WebGL 2, Cloudflare Workers, Playwright, Node.js",
+  "hero": "media/web/online-driver.webp",
+  "hero_alt": "Driving a shared Gold Coupe on 13th Avenue with Moss Fox in the passenger seat",
+  "repo": "https://github.com/nicorudu/projects/tree/main/sco-ducks-live",
+  "timeline": [
+    {
+      "title": "Shared vehicles and seat counts",
+      "summary": "Players in an invite room can now share a car. A vehicle has seats, the driver and passengers see the same ride, and rooms keep the count of who sits where. The room rules were checked in a three-player test and a mixed Chromium, WebKit and Firefox session.",
+      "images": [
+        {
+          "src": "media/web/online-driver.webp",
+          "alt": "Driving a shared Gold Coupe on 13th Avenue with Moss Fox in the passenger seat"
+        },
+        {
+          "src": "media/web/online-passenger.webp",
+          "alt": "Riding as a passenger in a shared Gold Coupe, looking through the windshield at the next ring on 13th Avenue"
+        }
+      ]
+    },
+    {
+      "title": "The online beta: invite rooms",
+      "summary": "A small Cloudflare Worker now runs live rooms for up to eight people who join by an invite code. There are no accounts, no chat, no voice and no public list of rooms, and an empty room disappears. Players can rally, make gestures and move together through Eugene. A loopback test with eight players checked the load.",
+      "images": [
+        {
+          "src": "media/web/online-together.webp",
+          "alt": "Two players beside the Gold Coupe on 13th Avenue near the University of Oregon sign, one waving, with Talk and Drive prompts on screen"
+        }
+      ]
+    },
+    {
+      "title": "Release v1.0.0",
+      "summary": "The offline release is finished. The checks behind it are 869 unit checks, 33 browser suites run in five browser profiles, and 13 authored save versions.",
+      "images": []
+    },
+    {
+      "title": "Ducks Athletics, and the look of the place",
+      "summary": "Game Day replays use original animation and fictional athletes at Autzen Stadium, Matthew Knight Arena, PK Park, Jane Sanders Stadium and Hayward Field. Weather and a photo mode came with this step.",
+      "images": [
+        {
+          "src": "media/web/athletics-autzen.webp",
+          "alt": "Cheering on a long touchdown run at Autzen Stadium"
+        },
+        {
+          "src": "media/web/athletics-arena.webp",
+          "alt": "An Oregon dunk in front of the crowd at Matthew Knight Arena"
+        },
+        {
+          "src": "media/web/athletics-toss.webp",
+          "alt": "A first-person toss under the tents outside Autzen"
+        },
+        {
+          "src": "media/web/immersion-taylors.webp",
+          "alt": "Looking down 13th Avenue toward Taylor's on a rainy evening"
+        },
+        {
+          "src": "media/web/immersion-hamilton.webp",
+          "alt": "A pair of students walks under an umbrella past Hamilton Hall"
+        },
+        {
+          "src": "media/web/immersion-kappa.webp",
+          "alt": "The Kappa Sigma porch at sunset"
+        },
+        {
+          "src": "media/web/immersion-river.webp",
+          "alt": "Evening light on the Willamette from the Autzen footbridge"
+        }
+      ]
+    },
+    {
+      "title": "Open-world freedom and social life",
+      "summary": "Free roam got 13 activities and a garage. Social life added six hangouts with friends and a party.",
+      "images": [
+        {
+          "src": "media/web/drive-pickup.webp",
+          "alt": "The yellow arrow selects the passing pickup, with the starting coupe still parked on 13th"
+        },
+        {
+          "src": "media/web/drive-river.webp",
+          "alt": "Jumping the Willamette in the High Roller with Autzen Stadium ahead"
+        },
+        {
+          "src": "media/web/social-kappa.webp",
+          "alt": "Six friends on the Kappa Sigma lawn for House Requests"
+        },
+        {
+          "src": "media/web/social-mira.webp",
+          "alt": "Choosing how to respond after Mira remembers the bike photo"
+        },
+        {
+          "src": "media/web/social-walk.webp",
+          "alt": "Choosing a pose by the University of Oregon sign after walking with Mira"
+        }
+      ]
+    },
+    {
+      "title": "Living Eugene, and buildings you can enter",
+      "summary": "The town now moves: traffic, pedestrians and events. 665 street doors open into furnished interiors, so a house or a hall is a place you walk through, not a picture.",
+      "images": [
+        {
+          "src": "media/web/living-hamilton.webp",
+          "alt": "The block party at Hamilton Hall"
+        },
+        {
+          "src": "media/web/living-kappa.webp",
+          "alt": "Kappa Sigma's porch DJ playing under string lights after midnight"
+        },
+        {
+          "src": "media/web/living-zia.webp",
+          "alt": "Zia remembers a delivery to Taylor's during her evening shift at Sweet Basil"
+        },
+        {
+          "src": "media/web/rooms-hamilton.webp",
+          "alt": "Inside Hamilton Hall's third-floor screening room, with the projector pointed at the Autzen footbridge"
+        },
+        {
+          "src": "media/web/rooms-kappa.webp",
+          "alt": "Upstairs at Kappa Sigma, looking down the bedroom hall toward the record player"
+        }
+      ]
+    },
+    {
+      "title": "Senior year and graduation",
+      "summary": "Senior fall, \"Between the Uprights\", has 43 routes. Senior winter, \"Light Up the Court\", has 43. Senior spring ends in graduation, with 6 main missions, 8 side quests and 40 routes. Graduation Sunday includes the walk to the stage at Villard Hall, and a yearbook keepsake card closes the run.",
+      "images": [
+        {
+          "src": "media/web/senior-autzen.webp",
+          "alt": "A 40-yard field goal in flight at Autzen Stadium"
+        },
+        {
+          "src": "media/web/senior-band.webp",
+          "alt": "The Autzen drum line playing the saved eight-count pattern at midfield"
+        },
+        {
+          "src": "media/web/senior-winter-serve.webp",
+          "alt": "A serve in flight over the net at Matthew Knight Arena"
+        },
+        {
+          "src": "media/web/senior-winter-lights.webp",
+          "alt": "The final green cue lights all four sections of the arena"
+        },
+        {
+          "src": "media/web/senior-commencement.webp",
+          "alt": "The walk to the stage at Villard Hall"
+        },
+        {
+          "src": "media/web/senior-yearbook.webp",
+          "alt": "The Senior Yearbook card for Nick Wheels: Psychology, degree earned, 192 credits earned and graded, GPA 4.00, labeled a fictional game keepsake"
+        }
+      ]
+    },
+    {
+      "title": "Junior year",
+      "summary": "Junior fall, \"Under the Lights\", is a film festival with 44 routes. Junior winter, \"Beat the Buzzer\", has 45. Junior spring, \"The Anchor Leg\", has 43.",
+      "images": [
+        {
+          "src": "media/web/junior-premiere.webp",
+          "alt": "Nick's Kappa Sigma shot projected during the Under the Lights premiere on the Knight Library lawn"
+        },
+        {
+          "src": "media/web/junior-shootout.webp",
+          "alt": "A live shot at Matthew Knight Arena with the release meter in the green"
+        },
+        {
+          "src": "media/web/junior-relay.webp",
+          "alt": "The last 12.5 meters of The Anchor Leg, with the baton and timing meter in view at Hayward Field"
+        }
+      ]
+    },
+    {
+      "title": "Sophomore year",
+      "summary": "Sophomore fall has 41 routes. Sophomore winter, \"Rain on the Sill\", has 43. Sophomore spring, \"A Second Pocket\" with River Day, has 47. The new writing stays in separate files, so the freshman records stay untouched.",
+      "images": []
+    },
+    {
+      "title": "Freshman year",
+      "summary": "Fall, winter and spring of freshman year came next, with mouse look added along the way. The story package supplied 128 routes and 48 quests, and I kept every freshman record as written.",
+      "images": []
+    },
+    {
+      "title": "The foundation",
+      "summary": "The first phase built the opening, a save service, 13 opening routes and an academic bank for credits and grades. Nothing is inferred: a quest is complete or a grade is earned only when the game records it, never from dialogue alone.",
+      "images": []
+    }
+  ]
+}

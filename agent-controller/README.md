@@ -2,9 +2,9 @@
 
 A desk dock with a 4" screen plus a detachable controller with keys, a thumbstick and mics. It lets you watch, approve and talk to AI coding agents (Claude Code first) without switching windows. A Python companion app on the computer bridges it to your tools over USB or Wi-Fi. Inspired by SlashVibe.
 
-![Print set v0.2: the dock with its screen fixed at 55°, and the controller in front](media/web/rev3b-print-v02-01-front.webp)
+![The printed dock in black PLA on my bench mat, beside the dock board and its jumper wires](media/web/photo-01-dock-first-print.webp)
 
-On November 11 a real Claude Code session asked for permission to run a Bash command. The approval popped up on a stand-in for the device, one press of Approve let it run, and the command wrote its file. On December 4 the same screens ran on the real 4" display on my breadboard, fed over USB by the companion app, with live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions on it. The same day I tapped a to-do on the dock, picked Claude Code and a folder, and Claude Code started on it in a new Terminal window.
+On November 11 a real Claude Code session asked for permission to run a Bash command. The approval popped up on a stand-in for the device, one press of Approve let it run, and the command wrote its file. On December 4 the same screens ran on the real 4" display on my breadboard, fed over USB by the companion app, with live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions on it. The same day I tapped a to-do on the dock, picked Claude Code and a folder, and Claude Code started on it in a new Terminal window. On December 10 the dock's shell came off my 3D printer.
 
 ![The approval screen as the dock draws it, shown in the simulator: a Bash command waiting for Approve, Approve for session, Reject or Ask in terminal, with "Send confirms · Cancel rejects" at the bottom](media/web/sim-14-approval.webp)
 
@@ -16,18 +16,18 @@ The use case is running several agent sessions at once: glance at a small screen
 
 ## Status
 
-Building: the dock's display runs on the bench, showing live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions and a shared to-do list; shell ready to print.
+Building: the dock's shell is printed and being fitted; its screen shows live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions and a shared to-do list; the controller is next.
 
 | Area | State |
 |---|---|
 | Design | Rev 3b: the screen sits in a wedge at a fixed 55° and never folds. The controller still detaches from the dock's front wall. |
-| Shell | Print set v0.2 of the dock is ready: five parts, with coin weights low in the front so a tap on the screen cannot rock it back. Sliced; the screen part needs supports in four small spots. Not printed yet. The controller's printable shell is next. |
+| Shell | Print set v0.2 of the dock is printed in black PLA (December 10). The base ring, the bottom plate and the back panel fit, and the display's board fits between the screen part's walls. The four small tabs meant to hold the display don't fit, a mistake in the model, so new clips come next. The controller's printable shell follows. |
 | Parts | On hand, from a shopping list that names one exact product and quantity per line |
-| Companion app | Live status from Claude Code, Codex, Cursor, the ChatGPT and Claude Mac apps and Grok bots, sent to the dock over USB. Approvals from Claude Code; risky Cursor commands and Codex's Allow/Deny show as "Needs you". A shared to-do list in Apple Reminders, and a to-do can be sent to Claude Code from the dock |
+| Companion app | Live status from Claude Code, Codex, Cursor, the ChatGPT and Claude Mac apps and Grok bots, sent to the dock over USB. Approvals from Claude Code; risky Cursor commands and Codex's Allow/Deny show as "Needs you". A shared to-do list in Apple Reminders, and a to-do can be sent to Claude Code from the dock. It starts by itself when I log in to the Mac, and comes back within seconds after a crash |
 | Dock screens | Agent list with each app's logo and the Claude usage in the header, detail page, approvals, To-dos, a to-do's page, a folder picker, voice screen, toasts and a disconnect banner. They run on the real display and in a simulator |
 | Firmware | The dock board drives the 4" display and its touch layer on the breadboard, talks to the Mac over USB and reconnects by itself. The controller's keys and stick come next |
 | Voice pipeline, platform plug-ins | Voice planned; Claude Code, Codex, Cursor, ChatGPT, Claude and Grok built |
-| Tests | 162 automated tests in the companion app |
+| Tests | 177 automated tests in the companion app |
 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
 
@@ -35,7 +35,13 @@ The code, CAD and planning notes are in a private repository. This folder holds 
 
 ## What it looks like
 
-**The dock.** Print set v0.2, the version going to the printer. The back leans to a longer foot, 48 nickels sit low in the front, and the dock board sits at the back.
+**The printed dock.** Print set v0.2 in black PLA, before anything is mounted in it. The base ring and the bottom plate fit together, and the display's board fits between the screen part's walls; what holds the display is being redesigned.
+
+| Inside the base | The display, from behind |
+|---|---|
+| ![The base ring with the bottom plate in it, from above: six coin pockets beside the ribbed front strip, and the slot for the dock board's USB-C sockets in the back wall](media/web/photo-02-base-and-bottom-plate.webp) | ![The display laid into the screen part from behind, its board between the side walls, with jumper wires running back to the dock board](media/web/photo-03-display-fit-from-behind.webp) |
+
+**The design.** Print set v0.2 as modelled, with the controller in front. The back leans to a longer foot, 48 nickels sit low in the front, and the dock board sits at the back.
 
 | Front | Back |
 |---|---|
@@ -135,6 +141,7 @@ flowchart LR
 - **The model checks itself.** No two parts overlap, every printed part is a closed solid, and both plates fit the 220 × 220 mm bed. The rev 1 checks showed the joystick forced a 24 mm-thick base; the rev 3 checks found the display's pins taller than the room behind them.
 - **Stable on purpose.** A calculation showed the first printable dock rolls over at a firm tap on the top of the screen. v0.2 takes about six times the push.
 - **What the script missed.** The slicer found two screw blocks that start in mid-air when the screen part lies face down. The script measured surface angles only.
+- **What the first print found.** The base, the bottom plate and the back panel fit. The four display tabs don't: the model put each screw post 1.8 mm from the side wall, but a tab needs 3 to 3.5 mm around its hole, so the hole can never reach the post. The tabs were never placed in the model, so its overlap check never saw them.
 
 ### Step 3: the screens, one library for the simulator and the dock
 
@@ -187,6 +194,7 @@ flowchart LR
 - **"Needs you".** Risky Cursor commands (deleting, pushing, installing, downloading, deploying) and Codex's Allow/Deny show as WAITING. Until the controller's keys exist, I answer them in the agent's own prompt.
 - **Usage in the header.** Claude Code's status line is the only documented place with the plan's limits, so a small status line command forwards them.
 - **Rows that stay honest.** A Cursor chat stuck working for 30 minutes turns idle, and a window read that fails while the Mac sleeps is logged once instead of every 2 seconds.
+- **Always running.** The Mac starts the companion app at login and restarts it after a crash. The permission to read the ChatGPT, Claude and Grok windows belongs to one small app made for the job, not to Terminal or to every Python script.
 
 ### Step 6: a shared to-do list
 
@@ -224,15 +232,18 @@ The rev 3 layout drawing set the size targets for every part. The fixed-tilt moc
 | Push that lifts the front of the dock, at the top of the screen | v0.1: about 1 N. v0.2 with 48 nickels: 6.4 N |
 | Push that slides the dock back | Bare plastic 2.0 N; on rubber feet 9.8 N or more |
 | Print time, sliced | Plate 1: 3 h 58 min, 59.5 g. Plate 2: 2 h 07 min, 40.6 g |
+| First print, fitted by hand | Base ring and bottom plate fit; back panel fits with a tiny gap; the display's board fits; the display tabs don't (a model mistake) |
 | Reading the to-do list | About 0.4 s a read |
 | Log while the Mac sleeps | Before the fix: 122 MB overnight. After: one line per app through a 25-minute sleep |
-| Automated tests | 162 in the companion app |
+| Companion back after a forced crash | About 1 s; the dock live again 2 s after the crash |
+| After a full restart of the Mac | The dock went live with nothing started by hand |
+| Automated tests | 177 in the companion app |
 
 ## Limits
 
 - **No controller yet.** The keys, stick and mics come next, so the dock can show an approval but not answer it. Until then I answer in the agent's own prompt.
 - **No voice yet.** The voice screen is drawn; the pipeline behind it is planned.
-- **Not printed yet.** Part sizes still come from listings, not calipers. The first print is there to find the misfits.
+- **Printed, not assembled.** Nothing is mounted in the shell yet, and the display needs new clips. Part sizes still come from listings, not calipers: the first print is there to find the misfits, and it found one.
 - **Mac first.** Reading the ChatGPT, Claude and Grok apps works on the Mac only, and only for chats open in a window. Those apps give no approvals.
 - **Reading app windows can break.** When the ChatGPT app renamed its message box in an update, every ChatGPT chat was skipped until I fixed it.
 - **Built-in fonts.** Accents are dropped and emoji show as `?`.
@@ -240,7 +251,7 @@ The rev 3 layout drawing set the size targets for every part. The fixed-tilt moc
 
 ## Built with
 
-ESP32-S3 · Arduino core with ESP-IDF `esp_lcd` · LVGL · arduino-cli · SDL (simulator) · Python (asyncio, aiohttp, websockets, pyserial, PyObjC) · pytest · Claude Code, Codex and Cursor hooks · macOS Accessibility · Apple Reminders · CadQuery · Creality Print.
+ESP32-S3 · Arduino core with ESP-IDF `esp_lcd` · LVGL · arduino-cli · SDL (simulator) · Python (asyncio, aiohttp, websockets, pyserial, PyObjC) · pytest · Claude Code, Codex and Cursor hooks · macOS Accessibility · Apple Reminders · launchd · CadQuery · Creality Print · PLA on a Creality Ender-3 V3 SE.
 
 ## Layout
 
@@ -250,5 +261,5 @@ agent-controller/
 ├── HANDOFF.md      where it stands and what's next
 ├── BUILDLOG.md     build steps, newest first
 ├── showcase.json   short summary for the portfolio site (nicorueda.com)
-└── media/web/      CAD renders, simulator screens and bench diagrams
+└── media/web/      CAD renders, simulator screens, bench diagrams and photos of the print
 ```

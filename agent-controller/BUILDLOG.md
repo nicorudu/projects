@@ -2,6 +2,20 @@
 
 Newest first, one entry per build step.
 
+## Step 11 · The dock is printed, and the companion starts by itself
+
+December 10 to 12. Print set v0.2 of the dock came off my printer, a Creality Ender-3 V3 SE, in black PLA: the base ring, the screen part, the bottom plate, the back panel and four small tabs meant to hold the display. The edges came out crisp, the grooves on the front strip are clean, and the coin pockets sit where they should. Nothing is mounted yet; the electronics still live on the breadboard.
+
+On December 12 I tried the parts together. The base ring and the bottom plate fit perfectly, and the back panel drops into the screen part with a tiny gap. The display's board fits between the screen part's side walls, and the live picture shows through the window. The four display tabs don't fit. The model put each screw post only 1.8 mm from the side wall, but a tab needs 3 to 3.5 mm around its hole, so its hole can never reach the post; on one side the display's plugs are in the way too. The tabs were never placed in the model, so its overlap check never saw them. New clips shaped for the printed posts come next, and the four big parts stay as printed.
+
+The same evening the companion app learned to start by itself. Until then it ran only while a Claude Code session kept it alive, and when that session ended the dock fell back to its demo pictures. Now the Mac starts it at login and brings it back after a crash. The permission to read the ChatGPT, Claude and Grok windows now belongs to one small app made for the job, not to Terminal or to every Python script. A forced crash was back in about 1 second, with the dock live again 2 seconds after the crash. After a full restart of the Mac, the dock went live with nothing started by hand.
+
+![The printed dock in black PLA on my bench mat, beside the dock board and its jumper wires](media/web/photo-01-dock-first-print.webp)
+
+![The base ring with the bottom plate in it, from above: six coin pockets beside the ribbed front strip, and the slot for the dock board's USB-C sockets in the back wall](media/web/photo-02-base-and-bottom-plate.webp)
+
+![The display laid into the screen part from behind, its board between the side walls, with jumper wires running back to the dock board](media/web/photo-03-display-fit-from-behind.webp)
+
 ## Step 10 · Sending a to-do to Claude Code, and keeping the rows right
 
 December 4 to 9. Tap a to-do on the dock to open its page, tap Claude Code, and pick a folder: a fresh Scratch folder for that to-do or one of my recent projects. Claude Code starts on it in a new Terminal window. The to-do's row then shows Claude's logo and how the work is going, WORKING, then DONE, and it stays open until it's ticked. Confirmed on the real dock. Every page on the dock now has a Back button, so I can always back out. On an approval it only leaves the page: the request keeps waiting, and nothing is approved or rejected.

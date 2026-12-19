@@ -16,8 +16,8 @@ Meta released version 1.2.0 of its glasses toolkit on December 17. Reading the d
 
 What came out of it, and what it changed:
 
-- **Every screen is drawn.** 76 for the phone and 42 for the lens, from first launch to what she says when the glasses get too warm.
-- **352 Japanese words and phrases,** in three packs. Each was read by two independent AI reviewers, and it was worth it: one sample exchange went "Do I look good?" "Look in the mirror!", which is an insult. A paid native tutor checks a sample next.
+- **Every screen is drawn.** 80 for the phone and 42 for the lens, from first launch to what she says when the glasses get too warm.
+- **447 Japanese words and phrases,** in four packs. AI reviewers who hadn't written them read every line, and it was worth it: one sample exchange went "Do I look good?" "Look in the mirror!", which is an insult. A paid native tutor checks a sample next.
 - **The word ladder was too slow.** I simulated a learner who never misses. A word wasn't asked for in a full sentence until day 223, and the date I'm aiming for is day 147. Now she asks you to say a word out loud the day after you meet it.
 - **Three AI models tried out for her part** in 36 test conversations, scored by an AI reader that didn't know which was which. The automatic checks said all was well. The reader caught one model teaching Japanese while the learner described a gas leak. Her rules now say it plainly: if something is really wrong, the lesson stops.
 - **Text can't hear length.** A small speech recognizer told apart none of 24 short-and-long word pairs, like *biru* (building) and *bīru* (beer). So she never judges length from a transcript.

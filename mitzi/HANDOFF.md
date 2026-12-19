@@ -6,7 +6,7 @@ Updated 2026-12-19. Read this first, then the [README](README.md).
 
 - **What she is.** An AI language tutor, planned as an iPhone app for Meta Ray-Ban Display glasses, with Pocket mode on the phone alone. She labels the things around you, keeps them as flashcards of your own life, and talks with you until you speak. First language: Japanese.
 - **Status.** Planning: design done, no app code yet; the iPhone app comes next, then Meta Ray-Ban Display glasses.
-- **What exists.** The whole design, signed off on December 19: what she teaches and how, her look and twelve faces, every screen for the phone and the lens, her sounds, the system behind her, the tests and the dates. Also three word packs and two throwaway prototypes. Before that: the brainstorm, a check of prior work, and two practice sessions with her in an AI voice app (2026-11-24 and 2026-11-25).
+- **What exists.** The whole design, signed off on December 19: what she teaches and how, her look and twelve faces, every screen for the phone and the lens, her sounds, the system behind her, the tests and the dates. Also four word packs and two throwaway prototypes. Before that: the brainstorm, a check of prior work, and two practice sessions with her in an AI voice app (2026-11-24 and 2026-11-25).
 - **What changed since the first plan.** Building my own glasses is parked; she's an app for Meta's. Mitzi is now the one name for the app, the brand and the character. The whole design comes before any code.
 - **Two repositories.**
   - Private `nicorudu/mitzi`: the working home, with the plan, research, her prompts, session notes and, once the build starts, the app code.

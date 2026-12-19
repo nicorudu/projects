@@ -16,18 +16,18 @@ The use case is running several agent sessions at once: glance at a small screen
 
 ## Status
 
-Building: the dock's shell is printed and being fitted; its screen shows live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions and a shared to-do list; the controller is next.
+Building: voice, Codex approvals and the controller's firmware are written and tested on a computer, and a full reprint of the dock is designed; the bench and the printer are next.
 
 | Area | State |
 |---|---|
 | Design | Rev 3b: the screen sits in a wedge at a fixed 55° and never folds. The controller still detaches from the dock's front wall. |
-| Shell | Print set v0.2 of the dock is printed in black PLA (December 10). The base ring, the bottom plate and the back panel fit, and the display's board fits between the screen part's walls. The four small tabs meant to hold the display don't fit, a mistake in the model, so new clips come next. The controller's printable shell follows. |
+| Shell | Print set v0.2 of the dock is printed in black PLA (December 10); its display tabs didn't fit, a mistake in the model. Print set v0.3 (full) replaces every part (designed December 19, not printed yet): the screen opening sits over the picture and the dock board lies upside down, so the jumper wires plug onto its pins with nothing soldered. The controller's shell v0.1 is designed, with four small test prints to try first. |
 | Parts | On hand, from a shopping list that names one exact product and quantity per line |
-| Companion app | Live status from Claude Code, Codex, Cursor, the ChatGPT and Claude Mac apps and Grok bots, sent to the dock over USB. Approvals from Claude Code; risky Cursor commands and Codex's Allow/Deny show as "Needs you". A shared to-do list in Apple Reminders, and a to-do can be sent to Claude Code from the dock. It starts by itself when I log in to the Mac, and comes back within seconds after a crash |
-| Dock screens | Agent list with each app's logo and the Claude usage in the header, detail page, approvals, To-dos, a to-do's page, a folder picker, voice screen, toasts and a disconnect banner. They run on the real display and in a simulator |
-| Firmware | The dock board drives the 4" display and its touch layer on the breadboard, talks to the Mac over USB and reconnects by itself. The controller's keys and stick come next |
-| Voice pipeline, platform plug-ins | Voice planned; Claude Code, Codex, Cursor, ChatGPT, Claude and Grok built |
-| Tests | 177 automated tests in the companion app |
+| Companion app | Live status from Claude Code, Codex, Cursor, the ChatGPT and Claude Mac apps and Grok bots, sent to the dock over USB. Approvals from Claude Code and Codex, answered only as the dock showed them; risky Cursor commands show as "Needs you". Claude Code's multiple-choice questions on the dock (switched off until tested on the Mac). A shared to-do list in Apple Reminders; a to-do can be sent to Claude Code or Codex. The voice flow: audio from the controller, text from a copy of my own dictation app. It starts by itself when I log in, and comes back within seconds after a crash |
+| Dock screens | Agent list with each app's logo and the Claude usage in the header, detail page, approvals, To-dos, a to-do's page, a folder picker, voice screen, toasts and a disconnect banner run on the real display. New in the simulator, not yet flashed: questions, a Connecting page, a mute button, the pairing page |
+| Firmware | The dock board drives the 4" display and its touch layer on the breadboard, talks to the Mac over USB and reconnects by itself. Written and tested on a computer, not yet on the boards: the controller's keys, stick and mics, the encrypted radio through the dock, pairing that asks on the dock, the dock's sound, light and Wi-Fi |
+| Voice pipeline, platform plug-ins | Voice written end to end, not yet run on the hardware; Claude Code, Codex, Cursor, ChatGPT, Claude and Grok built |
+| Tests | 518 automated tests in the companion app, plus firmware tests and the simulator's touch checks on every change |
 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
 

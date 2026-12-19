@@ -1,0 +1,98 @@
+{
+  "slug": "afib-ecg-explorer",
+  "title": "AFib ECG Explorer",
+  "tagline": "A neural network that scores how much a 10-second, 12-lead ECG looks like atrial fibrillation, tested honestly: against simple rules, at two hospitals it never saw, on damaged ECGs, and with a direct check of what it looks at. A research demo on public data, not a medical device.",
+  "status": "build",
+  "status_text": "Building: 12-lead AFib model trained, stress-tested and tested at two outside hospitals; one-lead, diagnostic and hidden-risk results in; demo ready to deploy",
+  "updated": "2026-12-19",
+  "tags": "Python, PyTorch, 1D ResNet, scikit-learn, Gradio, Hugging Face Spaces, PhysioNet, explainability",
+  "hero": "media/web/app-afib-example.webp",
+  "hero_alt": "The app reading a test ECG labelled atrial fibrillation: the AFib score above both thresholds, the 12-lead ECG on paper with blue shading where the score came from, and the rhythm and diagnostic-group scores",
+  "repo": "https://github.com/nicorudu/projects/tree/main/afib-ecg-explorer",
+  "timeline": [
+    {
+      "title": "Stress test: messy ECGs",
+      "summary": "The 2,098 test ECGs, damaged on purpose (white noise, a wandering baseline, flat leads, only some of the leads), went back through the unchanged 12-lead model. The ranking survived moderate damage: AUROC 0.981 or higher with noise up to 0.1 mV, wander up to 0.5 mV or up to 6 flat leads. A fixed threshold didn't: at 0.2 mV of noise the balanced threshold caught 50.0% of AFib ECGs instead of 90.1%. Fed lead I alone, the 12-lead model scored 0.735, while the network trained on lead I scores 0.989, so a device needs its own model and threshold.",
+      "images": [
+        {
+          "src": "media/web/stress-test.webp",
+          "alt": "For each kind of damage, AFib AUROC with 95% CI (left) and sensitivity and specificity at the balanced threshold (right): the AUROC mostly stays near its clean value, the threshold results move much more"
+        }
+      ]
+    },
+    {
+      "title": "One lead and five diagnoses",
+      "summary": "Two more networks with the same recipe: one that reads only lead I, the single lead a smartwatch-style device records, and one that sorts 12-lead ECGs into five diagnostic groups. From lead I alone the AFib AUROC is 0.989 (95% CI 0.982-0.995), against 0.990 with 12 leads, and unchanged at the outside hospitals 0.927 in Georgia and 0.981 in China; the diagnostic model's macro AUROC is 0.930.",
+      "images": []
+    },
+    {
+      "title": "Hidden risk in normal-rhythm ECGs",
+      "summary": "Does a normal-rhythm ECG carry hints that the same person has AFib on another day? 238 normal ECGs from 156 people with AFib on another visit, against 3,800 from 1,721 people without, with every model required to beat age and sex alone and cross-fitted detectors that never saw the patient they score. Matched for age and sex, the detector's score alone reached AUROC 0.609 (95% CI 0.539-0.673) on normal ECGs recorded before a first AFib ECG; unmatched, it added little over age and sex, and counted per patient, or 30 or more days before AFib, it was close to chance. A weak signal, not an early warning.",
+      "images": []
+    },
+    {
+      "title": "The demo app",
+      "summary": "A Gradio app that draws an ECG on paper, shades the moments the AFib score came from and compares it with two thresholds, never as a diagnosis, next to every rhythm score and five diagnostic groups. Six test ECGs to try, or upload your own; ready for a free Hugging Face Space.",
+      "images": [
+        {
+          "src": "media/web/app-afib-example.webp",
+          "alt": "The app reading a test ECG labelled AFib, with the score, both thresholds, the shaded 12-lead ECG and the rhythm and diagnostic-group scores"
+        }
+      ]
+    },
+    {
+      "title": "What the network looks at",
+      "summary": "Grad-CAM came out blank for 88 of 137 confident AFib ECGs; HiResCAM's faithful maps suggested the network weighs the place where a P wave should be. Erasing the P waves of 277 normal ECGs raised their median AFib score from 0.00003 to 0.285 and pushed 112 over the alarm line; erasing part of the T wave did almost nothing.",
+      "images": [
+        {
+          "src": "media/web/p-wave-erasure.webp",
+          "alt": "AFib score of 277 normal ECGs before and after erasing their P waves or, as a control, part of their T waves"
+        },
+        {
+          "src": "media/web/saliency-examples.webp",
+          "alt": "Six test ECGs with HiResCAM shading: orange between beats in the AFib ECGs, mostly purple on the normal one"
+        }
+      ]
+    },
+    {
+      "title": "Two hospitals it never saw",
+      "summary": "The same model, unchanged, on 10,292 ECGs from Georgia, USA, and 10,247 from Chapman-Shaoxing, China: AUROC 0.990 in China and 0.936 in Georgia. Part of Georgia's drop is contradictory labels; in China most false alarms were other fast atrial rhythms such as atrial flutter; at both sites the probabilities ran too high.",
+      "images": [
+        {
+          "src": "media/web/other-hospitals-roc.webp",
+          "alt": "ROC curves on PTB-XL, Georgia and Chapman-Shaoxing for the 12-lead model and, added later, the one-lead model: China's curves lie close to PTB-XL's, Georgia's rise more slowly"
+        }
+      ]
+    },
+    {
+      "title": "The 30 minutes before an episode",
+      "summary": "On the 2001 PhysioNet challenge, early beats piled up before AFib started. Rules frozen before reading the test answers picked the right recording for 19 of 28 people, against 22 of 28 for the best 2001 entry; with p = 0.087, not distinguishable from a coin flip.",
+      "images": [
+        {
+          "src": "media/web/early-beats-before-afib.webp",
+          "alt": "Mean early beats per 5 minutes climbing toward AFib onset, flat far from an episode and without AFib"
+        }
+      ]
+    },
+    {
+      "title": "The network, against simple rules",
+      "summary": "A 1D ResNet on 12 leads, trained on 2 CPU cores: AFib AUROC 0.990 (95% CI 0.978-0.997) on 2,098 test ECGs it never saw. To catch the same 137 AFib ECGs, it raises 12 false alarms where a beat-timing baseline raises 75.",
+      "images": [
+        {
+          "src": "media/web/network-vs-baselines-roc.webp",
+          "alt": "ROC curves of the network, two beat-timing models and an age-and-sex model, with a zoom on the top-left corner"
+        }
+      ]
+    },
+    {
+      "title": "The data, and why accuracy lies",
+      "summary": "21,799 public 12-lead ECGs from 18,869 people, split by person. About 7 in 100 show AFib, so a model that always says no is 93.08% accurate and useless; a simple beat-timing baseline reaches AUROC 0.979 and age and sex alone 0.768.",
+      "images": [
+        {
+          "src": "media/web/sinus-vs-afib-rhythm-strip.webp",
+          "alt": "Lead II of a normal and an AFib ECG with the gap between each pair of beats in milliseconds"
+        }
+      ]
+    }
+  ]
+}

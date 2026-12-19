@@ -1,6 +1,6 @@
 # Nico Rueda · Projects
 
-I build AI software and hardware: tools I use every day, and devices that put AI on the desk, the wrist and the face. Each folder here is the public story of one build, with its status, a build log and pictures of real output.
+I build AI software and hardware: tools I use every day, and projects that put AI on the desk, the wrist and the face. Each folder here is the public story of one build, with its status, a build log and pictures of real output.
 
 **[nicorueda.com](https://nicorueda.com)** · **[The Lab](https://nicorueda.com/lab)**
 
@@ -32,7 +32,6 @@ I build AI software and hardware: tools I use every day, and devices that put AI
 |---|---|---|
 | [agent-controller](./agent-controller) | Building: the dock's shell is printed and being fitted; its screen shows live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions and a shared to-do list; the controller is next | Desk dock + detachable controller for Claude Code and other AI agents (hardware + firmware + Python) |
 | [neuralband](./neuralband) | Building. Mac pinch preview ready for MyoWare integration. | Camera-free wrist controller for pointing, grabbing, and dragging (XIAO firmware + Swift) |
-| [mitzi](./mitzi) | Planning: Phase 0 write-up done; a week of talking with Suki, then the phone prototype | Glasses with a language tutor inside: they label your world, build your flashcards, and give you a conversation partner who sees what you see (first language: Japanese) |
 
 ## Software
 
@@ -49,6 +48,7 @@ I build AI software and hardware: tools I use every day, and devices that put AI
 | [wispr-faux](./wispr-faux) | In daily use: steps 1–6 of the plan done; a week of real use to find what needs fixing | Push-to-talk dictation for the Mac (and Windows), transcribed and cleaned up on the computer (Swift + C#) |
 | [relay](./relay) | Mac source beta (0.3.0 beta 1), tested with Codex CLI and Claude Code on Apple silicon | Menu-bar app that warns when Codex or Claude Code nears its usage limit and hands the work to the other agent (Swift + Python) |
 | [live-interpreter](./live-interpreter) | Building: foundation done, first translated call next | Real-time translated phone calls to any phone (TypeScript) |
+| [mitzi](./mitzi) | Planning: design done, no app code yet; the iPhone app comes next, then Meta Ray-Ban Display glasses | An AI language tutor who lives in your glasses and your phone: she labels the things around you, turns them into flashcards of your own life, and talks with you until you actually speak (iPhone app for Meta Ray-Ban Display glasses; first language: Japanese) |
 
 ## How this repo works
 

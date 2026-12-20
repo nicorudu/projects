@@ -3,13 +3,32 @@
   "title": "AI Agent Controller",
   "tagline": "A desk dock and detachable controller for running AI coding agents: glance, flick, approve, speak.",
   "status": "build",
-  "status_text": "Building: the dock's shell is printed and being fitted; its screen shows live Claude Code, Codex, Cursor, ChatGPT, Claude and Grok sessions and a shared to-do list; the controller is next",
-  "updated": "2026-12-18",
-  "tags": "ESP32-S3, LVGL, Python, Claude Code, Codex, Cursor, Whisper, CadQuery, 3D printing",
+  "status_text": "Building: voice, Codex approvals and the controller's firmware are written and tested on a computer, and a full reprint of the dock is designed; the bench and the printer are next",
+  "updated": "2026-12-19",
+  "tags": "ESP32-S3, ESP-NOW, LVGL, Python, Claude Code, Codex, Cursor, Whisper, CadQuery, 3D printing",
   "hero": "media/web/photo-01-dock-first-print.webp",
   "hero_alt": "The printed dock in black PLA on a bench mat: a base ring with a ribbed front strip and the screen part on top, with the dock board and its jumper wires beside it",
   "repo": "https://github.com/nicorudu/projects/tree/main/agent-controller",
   "timeline": [
+    {
+      "date": "2026-12-19",
+      "title": "Voice from the start, Codex, and a full reprint designed",
+      "summary": "A week at the desk: nothing new printed or flashed, but a lot written and tested on a computer. A press on the dock now answers only the request it was showing. Codex joined Claude Code: its Allow/Deny requests can be answered from the dock, and to-dos can be sent to it. The controller's firmware is written, mics included: hold Voice, speak, and the audio goes through the dock to the Mac, where a copy of my own dictation app turns it into text for the dock to send. Without the Mac, the dock now says what it is waiting for instead of showing demo pictures. And a full reprint of the dock is designed, with the dock board upside down so the jumper wires plug straight onto its pins.",
+      "images": [
+        {
+          "src": "media/web/rev3b-print-v03-full-01-front.webp",
+          "alt": "Print set v0.3 (full), assembled: every part new, with the screen opening over the picture"
+        },
+        {
+          "src": "media/web/sim-18-voice-review.webp",
+          "alt": "The voice screen: the dictated text, where it goes, and Cancel, Talk and Send"
+        },
+        {
+          "src": "media/web/sim-17-connecting.webp",
+          "alt": "The Connecting page: waiting for the companion app over USB or Wi-Fi, with a timer and a hint"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "title": "The dock is printed, and the companion starts by itself",

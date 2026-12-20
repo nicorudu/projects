@@ -2,6 +2,28 @@
 
 Newest first, one entry per build step.
 
+## Step 12 · Voice from the start, Codex, and a full reprint designed
+
+December 13 to 19. This week was mostly at the desk, not the bench. Nothing new is printed or flashed yet, but a lot is written and tested on a computer: in the simulator, which runs the dock's own screen code, and in 518 automated tests in the companion app.
+
+Approvals got safer. A press on the dock now answers only the request and the option the dock was showing. If the request changed underneath, the dock says "Changed, check again" and nothing is answered. Claude Code's multiple-choice questions can be answered on the dock too, but that stays switched off until a few tests on the Mac show how Claude Code behaves while a question waits.
+
+Codex joined Claude Code. When Codex asks Allow or Deny, the dock shows the request with Approve, Reject and Ask in Codex, and after a minute it hands the question back to Codex. A to-do can now go to Codex as well as to Claude Code. On the way I found that a to-do whose title starts with a dash could have been read as a command-line option; that's fixed for both agents.
+
+Voice is in from the start. The controller's firmware is written: its keys, its stick, an encrypted radio link through the dock, and its two microphones. Hold Voice and speak, and short packets of audio go through the dock to the Mac, where a copy of my own dictation app turns them into text. The text shows on the dock, and Send pastes it into the session I picked. A new controller can only pair after I tap Pair on the dock's own page.
+
+The dock also behaves better without the Mac. Instead of demo pictures it says what it is waiting for. It has a mute button for every sound, shows whether it's on USB or Wi-Fi, keeps finished work marked READY until I've looked at it, and moves its highlight to whatever is waiting on me.
+
+And I decided to reprint the whole dock. Print set v0.3 (full) is designed: the screen opening moves 1.7 mm to the left, over the picture, and the dock board now lies upside down so the jumper wires plug straight onto its pins with nothing soldered to it. Every part, screw and wire was checked in the model: nothing overlaps, every wire has a clear path, and no part needs supports. A few parts get measured before it's printed.
+
+![Print set v0.3 (full), assembled: every part new, with the screen opening over the picture](media/web/rev3b-print-v03-full-01-front.webp)
+
+![A section through the dock: the dock board upside down near the bottom, a jumper housing on each of its pins, the display above at 55°](media/web/rev3b-print-v03-full-02-section.webp)
+
+| Waiting for the Mac | A dictation to send | Pairing a controller |
+|---|---|---|
+| ![The Connecting page: waiting for the companion app over USB or Wi-Fi, with a timer and a hint](media/web/sim-17-connecting.webp) | ![The voice screen: the dictated text, where it goes, and Cancel, Talk and Send](media/web/sim-18-voice-review.webp) | ![The dock's pairing page: a controller wants to pair, its ID and signal, Back or Pair](media/web/sim-19-pair-controller.webp) |
+
 ## Step 11 · The dock is printed, and the companion starts by itself
 
 December 10 to 12. Print set v0.2 of the dock came off my printer, a Creality Ender-3 V3 SE, in black PLA: the base ring, the screen part, the bottom plate, the back panel and four small tabs meant to hold the display. The edges came out crisp, the grooves on the front strip are clean, and the coin pockets sit where they should. Nothing is mounted yet; the electronics still live on the breadboard.

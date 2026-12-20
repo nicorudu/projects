@@ -12,9 +12,9 @@ I took 277 normal ECGs that the network had correctly cleared and erased one sma
 
 ## Watch the walkthrough
 
-[![I Built an AI That Scores ECGs for AFib. Then I Tried to Break It](https://i.ytimg.com/vi/XgS-LdiXdfQ/hqdefault.jpg)](https://www.youtube.com/watch?v=XgS-LdiXdfQ)
+[![I Built an AI That Scores ECGs for AFib. Then I Tried to Break It](https://i.ytimg.com/vi/BconWtgTQOY/hqdefault.jpg)](https://www.youtube.com/watch?v=BconWtgTQOY)
 
-**[I Built an AI That Scores ECGs for AFib. Then I Tried to Break It](https://www.youtube.com/watch?v=XgS-LdiXdfQ)** (YouTube, 7 minutes). The app reading real ECGs, how it's built, how well it does, and what breaks it.
+**[I Built an AI That Scores ECGs for AFib. Then I Tried to Break It](https://www.youtube.com/watch?v=BconWtgTQOY)** (YouTube, 7 minutes). The app reading real ECGs, how it's built, how well it does, and what breaks it.
 
 ## Why I built this
 
@@ -39,7 +39,7 @@ Built and tested end to end on public data, with a walkthrough video; a hosted d
 | Hidden risk | Done, and weak: matched for age and sex, the AF detector's score alone reaches AUROC 0.609 on normal ECGs recorded before a first AFib ECG; unmatched, it adds little over age and sex, and per patient or 30+ days before AFib it is close to chance |
 | Stress test | Done: the ranking survives moderate noise, baseline wander or flat leads, but a fixed threshold doesn't; fed lead I alone, the 12-lead model drops to AUROC 0.735 |
 | One lead, five diagnostic groups | Trained: from lead I alone, AFib AUROC 0.989; five diagnostic groups from 12 leads, macro AUROC 0.930 |
-| Video | [The walkthrough](https://www.youtube.com/watch?v=XgS-LdiXdfQ) on YouTube |
+| Video | [The walkthrough](https://www.youtube.com/watch?v=BconWtgTQOY) on YouTube |
 | Demo | A Gradio app with six example ECGs and uploads, ready for a free Hugging Face Space |
 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)

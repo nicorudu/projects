@@ -4,7 +4,7 @@ Newest first, one entry per build step. A research demo, not a medical device.
 
 ## Step 12 · The walkthrough video
 
-The walkthrough is out on YouTube: [I Built an AI That Scores ECGs for AFib. Then I Tried to Break It](https://www.youtube.com/watch?v=XgS-LdiXdfQ). Seven minutes: the app reading real ECGs, how it's built, how well it does, and what breaks it.
+The walkthrough is out on YouTube: [I Built an AI That Scores ECGs for AFib. Then I Tried to Break It](https://www.youtube.com/watch?v=BconWtgTQOY). Seven minutes: the app reading real ECGs, how it's built, how well it does, and what breaks it.
 
 ## Step 11 · Stress test: messy ECGs
 

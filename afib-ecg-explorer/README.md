@@ -8,11 +8,15 @@ I took 277 normal ECGs that the network had correctly cleared and erased one sma
 
 ![AFib score of the same 277 normal ECGs before and after erasing their P waves, and after erasing part of their T waves as a control: only erasing P waves sends many of them over the threshold](media/web/p-wave-erasure.webp)
 
-**Try it:** The live demo is not deployed yet.
+**Try it:** The live demo is not deployed yet. The video shows the app running.
+
+## Watch the walkthrough
+
+[![I Built an AI That Scores ECGs for AFib. Then I Tried to Break It](https://i.ytimg.com/vi/XgS-LdiXdfQ/hqdefault.jpg)](https://www.youtube.com/watch?v=XgS-LdiXdfQ)
+
+**[I Built an AI That Scores ECGs for AFib. Then I Tried to Break It](https://www.youtube.com/watch?v=XgS-LdiXdfQ)** (YouTube, 7 minutes). The app reading real ECGs, how it's built, how well it does, and what breaks it.
 
 ## Why I built this
-
-<!-- Nico: add your personal "why" here if you want to share it publicly -->
 
 AFib is common, often silent, and dangerous. It's the most common heart rhythm disorder, and it gets more common with age, from under 0.2% of adults younger than 55 to about 10% of people 85 or older. Depending on the group studied, 10% to 40% of people with it have no symptoms, and meta-analyses cited by the 2023 US guideline put the stroke risk with AFib at 2.4 times that without it. It also comes and goes, so an ECG can look normal between episodes.
 
@@ -22,7 +26,7 @@ It's also how I'm learning deep learning properly. Every file explains what it d
 
 ## Status
 
-Building. The 12-lead model is trained, compared with simple methods, tested at two outside hospitals, explained, and stress-tested on damaged ECGs. The one-lead model has been to the outside hospitals too, the five-group model and the hidden-risk study are done, and the demo app is ready to deploy.
+Built and tested end to end on public data; walkthrough video out; the live demo comes next. The 12-lead model is trained, compared with simple methods, tested at two outside hospitals, explained, and stress-tested on damaged ECGs. The one-lead model has been to the outside hospitals too, the five-group model and the hidden-risk study are done, and the demo app is ready to deploy.
 
 | Area | State |
 |---|---|
@@ -34,7 +38,8 @@ Building. The 12-lead model is trained, compared with simple methods, tested at 
 | The minutes before an episode | Right for 19 of 28 people on the 2001 challenge's test set: not significant |
 | Hidden risk | Done, and weak: matched for age and sex, the AF detector's score alone reaches AUROC 0.609 on normal ECGs recorded before a first AFib ECG; unmatched, it adds little over age and sex, and per patient or 30+ days before AFib it is close to chance |
 | Stress test | Done: the ranking survives moderate noise, baseline wander or flat leads, but a fixed threshold doesn't; fed lead I alone, the 12-lead model drops to AUROC 0.735 |
-| One lead, five diagnoses | Trained: from lead I alone, AFib AUROC 0.989; five diagnostic groups from 12 leads, macro AUROC 0.930 |
+| One lead, five diagnostic groups | Trained: from lead I alone, AFib AUROC 0.989; five diagnostic groups from 12 leads, macro AUROC 0.930 |
+| Video | [The walkthrough](https://www.youtube.com/watch?v=XgS-LdiXdfQ) on YouTube |
 | Demo | A Gradio app with six example ECGs and uploads, ready for a free Hugging Face Space |
 
 **Follow along:** [Build log](BUILDLOG.md) · [Handoff](HANDOFF.md)
@@ -116,7 +121,11 @@ The 2001 PhysioNet challenge has 30-minute recordings from people whose AFib com
 
 ### Step 7: hidden risk
 
-Inside PTB-XL, normal-rhythm ECGs of 156 people who have AFib on another visit, against normal-rhythm ECGs of 1,721 people with at least two ECGs and never any AFib. Every model has to beat age and sex alone, and the AF detectors are *cross-fitted*: five smaller networks, each trained without the patients it scores. Matched for age and sex, the detector's score alone separated the 89 normal ECGs recorded before a first AFib ECG from 778 matched control ECGs with AUROC 0.609 (95% CI 0.539–0.673), where age and sex alone scored 0.503. Unmatched, deep features added little over age and sex, and scored per patient the matched result was 0.559 (0.488–0.631), close to chance. Most of that came from ECGs recorded within 30 days of the first AFib ECG (0.638, 0.566–0.713, 55 ECGs); for the 34 recorded 30 or more days before, it was 0.560 (0.439–0.676), an interval that also includes chance. A weak signal on a small cohort, not an early warning.
+Inside PTB-XL, normal-rhythm ECGs of 156 people who have AFib or atrial flutter on another visit, against normal-rhythm ECGs of 1,721 people with at least two ECGs and never any AFib. Every model has to beat age and sex alone, and the AF detectors are *cross-fitted*: five smaller networks, each trained without the patients it scores. Matched for age and sex, the detector's score alone separated the 89 normal ECGs recorded before a first AFib ECG from 778 matched control ECGs with AUROC 0.609 (95% CI 0.539–0.673), where age and sex alone scored 0.503. Unmatched, deep features added little over age and sex, and scored per patient the matched result was 0.559 (0.488–0.631), close to chance. Most of that came from ECGs recorded within 30 days of the first AFib ECG (0.638, 0.566–0.713, 55 ECGs); for the 34 recorded 30 or more days before, it was 0.560 (0.439–0.676), an interval that also includes chance. A weak signal on a small cohort, not an early warning.
+
+![Flow chart of the hidden-risk cohort: from 21,799 PTB-XL ECGs to 238 normal-rhythm ECGs of 156 people with AFib on another visit, and 3,800 control ECGs of 1,721 people, with the age- and sex-matched subsets](media/web/hidden-risk-cohort.webp)
+
+![AUROC with 95% intervals for five feature sets in seven hidden-risk analyses, and each one's gain over age and sex: small gains once groups are matched for age and sex, little or none without matching](media/web/hidden-risk-auroc.webp)
 
 ### Step 8: a stress test
 
@@ -140,6 +149,8 @@ Hospital ECGs are cleaner than what a patch or a watch records. So I damaged the
 Sensitivity is the share of AFib ECGs flagged; specificity the share of the others left alone. Both thresholds were set on validation data: the *screening* one to catch 95% of AFib there, the *balanced* one for the best of both.
 
 **What that means for 1,000 people.** If 2% had AFib (an assumed screening group, not measured), the balanced threshold would catch about 18 and miss 2, with about 7 false alarms: a flag would be right about 72% of the time. In the hospital test fold, where AFib is more common, it's 91%. Same model; rarer AFib means a bigger share of flags are false.
+
+![Four icon arrays of 1,000 people each, at the balanced and screening thresholds, with AFib in 7.2% of people (as in the test fold) or an assumed 2%: caught, missed, false alarms and correctly left alone](media/web/per-1000-people.webp)
 
 **Two hospitals it never saw** (model and thresholds unchanged):
 
@@ -168,7 +179,7 @@ The ranking survives moderate damage: AUROC 0.987 or higher with noise up to 0.1
 | Which of two recordings comes right before AFib? | 19 of 28 (68%, 95% CI 48–84%; p = 0.087) | 22 of 28 (unofficial), 20 of 28 (official winner) |
 | Who has AFib that comes and goes? | 32 of 50 (calling everyone positive: 28 of 50) | 41 of 50 |
 
-Early beats really do pile up before an episode: their mean count per 5 minutes climbed from 9.2 to 19.6 over the half hour. But my best rule isn't statistically better than a coin flip on 28 people, it works minutes ahead, and only in people already known to have AFib. The 2001 entrants could submit several times; mine was scored once.
+On average, early beats pile up before an episode: their mean count per 5 minutes climbed from 9.2 to 19.6 over the half hour. But my best rule isn't statistically better than a coin flip on 28 people, it works minutes ahead, and only in people already known to have AFib. The 2001 entrants could submit several times; mine was scored once.
 
 **The network against simple rules:**
 

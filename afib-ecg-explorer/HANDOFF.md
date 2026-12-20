@@ -1,12 +1,13 @@
 # Handoff — AFib ECG Explorer
 
-Updated 2026-12-19. Read this first, then the [README](README.md).
+Updated 2026-12-20. Read this first, then the [README](README.md).
 
 ## 1. Where it stands
 
 - **What it is.** A 1D ResNet that scores how much a 10-second, 12-lead ECG looks like atrial fibrillation (AFib), tested against simple beat-timing rules, at two outside hospitals, on deliberately damaged ECGs, and with saliency maps plus a P-wave erasure test. Two side questions: can the 30 minutes before an episode give it away, and does a normal-rhythm ECG carry hints of AFib seen on another day? A research demo on public PhysioNet data, not a medical device.
-- **Status.** Building. The 12-lead model is trained, evaluated on PTB-XL's test fold, compared with the baselines, tested at Georgia (USA) and Chapman-Shaoxing (China), explained, and stress-tested: its ranking survives moderate damage, but a threshold set on clean ECGs does not. The minutes-ahead experiment is done (not significant). The hidden-risk experiment is done: a weak signal (AUROC 0.609 for the detector's score alone in the age- and sex-matched pre-AF comparison, close to chance per patient). The demo app is ready to deploy.
+- **Status.** Built and tested end to end on public data; walkthrough video out; the live demo comes next. The 12-lead model is trained, evaluated on PTB-XL's test fold, compared with the baselines, tested at Georgia (USA) and Chapman-Shaoxing (China), explained, and stress-tested: its ranking survives moderate damage, but a threshold set on clean ECGs does not. The minutes-ahead experiment is done (not significant). The hidden-risk experiment is done: a weak signal (AUROC 0.609 for the detector's score alone in the age- and sex-matched pre-AF comparison, close to chance per patient). The demo app is ready to deploy.
 - **Also done.** The lead-I ("smartwatch-style") model (AFib AUROC 0.989 on the test fold, against 0.990 with 12 leads; 0.927 in Georgia and 0.981 in Chapman-Shaoxing) and the five-group diagnostic model (macro AUROC 0.930, PTB-XL test fold only).
+- **Video.** [The walkthrough](https://www.youtube.com/watch?v=XgS-LdiXdfQ) is on YouTube.
 - **Two repositories.**
   - Private `nicorudu/afib`: the code, trained models, every results folder with its report, the data download scripts, the app and its tests, and the study guide.
   - Public `nicorudu/projects`, folder `afib-ecg-explorer/`: this write-up and pictures of real output. No code, no data, no model weights.
@@ -17,7 +18,7 @@ Updated 2026-12-19. Read this first, then the [README](README.md).
 - **Train on damaged copies** of the ECGs (noise, wander, missing leads) and choose thresholds on noisy validation ECGs, as the stress test suggests.
 - **Deploy the demo** to a free Hugging Face Space (`scripts/build_space.sh`, steps in the private repo's `app/README.md`) and put its link in the README's "Try it" line.
 - **Independent number check.** Every number in the write-up against `results/` (the private repo's `docs/NUMBERS_LEDGER.md` lists each one with its source).
-- **Decide:** the code licence (MIT proposed), and whether to add a personal "why" to the README (there's a marked spot for it).
+- **Decide:** the code licence (MIT proposed).
 - **Later.** Train on several hospitals at once, add atrial flutter and other fast atrial rhythms, recalibrate per site.
 
 ## 3. Rules

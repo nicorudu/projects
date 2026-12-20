@@ -22,7 +22,7 @@ Say a foreign satellite quietly shifts its orbit to park next to an American one
 
 ## Status
 
-Built end to end on public data. The walkthrough video is out.
+Built end to end on public data: all six build steps done, with a walkthrough video.
 
 | Area | State |
 |---|---|

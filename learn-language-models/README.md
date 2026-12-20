@@ -16,7 +16,7 @@ Between them there are 17 chapters and 124 lesson sections: 44 on foundations, 4
 
 ## Status
 
-Live. Anyone can open it and try the course as a guest. Signing in with email saves progress.
+Building. The course site is up at learn.nicorueda.com. Anyone can open it and try the course as a guest. Signing in with email saves progress.
 
 | Area | State |
 |---|---|

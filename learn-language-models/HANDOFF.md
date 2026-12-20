@@ -5,7 +5,7 @@ Updated 2026-12-17. Read this first, then the [README](README.md).
 ## 1. Where it stands
 
 - **What it is.** A hands-on course site that teaches how a language model works, with three courses, 17 chapters and 124 lesson sections.
-- **Status.** Live at learn.nicorueda.com. A guest can try two sections per topic and the guided practice. Email sign-in saves progress.
+- **Status.** Building. The course site is up at learn.nicorueda.com. A guest can try two sections per topic and the guided practice. Email sign-in saves progress.
 - **What works.** The campaign and Pip, the Tokenizer Lab, the Training Arena, the Python build, the sign-in and the certificate pages. 128 automated tests pass, and a full-game check plays all three courses to a certificate.
 - **Two repositories.**
   - Private `nicorudu/learn-language-models`: the source, the built Worker and the tests. Its `offline` branch keeps an older edition.

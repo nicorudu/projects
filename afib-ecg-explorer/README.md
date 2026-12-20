@@ -26,7 +26,7 @@ It's also how I'm learning deep learning properly. Every file explains what it d
 
 ## Status
 
-Built and tested end to end on public data; walkthrough video out; the live demo comes next. The 12-lead model is trained, compared with simple methods, tested at two outside hospitals, explained, and stress-tested on damaged ECGs. The one-lead model has been to the outside hospitals too, the five-group model and the hidden-risk study are done, and the demo app is ready to deploy.
+Built and tested end to end on public data, with a walkthrough video; a hosted demo is next. The 12-lead model is trained, compared with simple methods, tested at two outside hospitals, explained, and stress-tested on damaged ECGs. The one-lead model has been to the outside hospitals too, the five-group model and the hidden-risk study are done, and the demo app is ready to deploy.
 
 | Area | State |
 |---|---|

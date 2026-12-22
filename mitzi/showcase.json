@@ -1,30 +1,68 @@
 {
   "slug": "mitzi",
   "title": "Mitzi",
-  "tagline": "Glasses with a language tutor inside: they label your world, build your flashcards, and give you a friend to talk to who sees what you see.",
+  "tagline": "The tutor that gets you speaking. Mitzi is an AI language tutor who lives in your glasses and your phone: she labels the things around you, turns them into flashcards of your own life, and talks with you until you actually speak.",
   "status": "planning",
-  "status_text": "Planning: Phase 0 write-up done; a week of talking with Suki, then the phone prototype",
-  "updated": "2026-12-11",
-  "tags": "AR glasses, Language learning, Japanese, Computer vision, Voice AI, Spaced repetition (FSRS), 3D printing",
-  "hero": "",
-  "hero_alt": "",
+  "status_text": "Planning: design done, no app code yet; the iPhone app comes next, then Meta Ray-Ban Display glasses",
+  "updated": "2026-12-19",
+  "tags": "Meta Ray-Ban Display, iPhone app, Language learning, Japanese, Computer vision, Voice AI, Spaced repetition (FSRS), Product design",
+  "hero": "media/web/lens-walk.webp",
+  "hero_alt": "Design drawing of a label walk on the glasses: the lens shows one word at a time, like koppu with cup under it, next to Mitzi's small yellow tag face and a button to hear it",
   "repo": "https://github.com/nicorudu/projects/tree/main/mitzi",
   "timeline": [
     {
+      "date": "2026-12-19",
+      "title": "The design is done, before any code",
+      "summary": "I split what was left of the design into separate jobs and had AI agents work on them at the same time, from one shared brief. Every screen is drawn, 80 for the phone and 42 for the lens, and four word packs are written. A simulation caught the biggest mistake: a word I never missed wouldn't have been asked for in a sentence until day 223, and my deadline is day 147. Now she asks for a word out loud the day after you meet it. I signed the whole design off on December 19. There's still no app code.",
+      "images": [
+        {
+          "src": "media/web/lens-walk.webp",
+          "alt": "Design drawing of a label walk on the glasses: the lens shows one word at a time, like koppu with cup under it, next to Mitzi's small yellow tag face and a button to hear it"
+        },
+        {
+          "src": "media/web/phone-screens.webp",
+          "alt": "Design drawings of the phone app: talking with Mitzi in Pocket mode, pointing the camera at an object to label it, and the evening review"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Her look, and how she helps you get it right",
+      "summary": "Mitzi is a yellow label tag with twelve faces, chosen after 31 variations. The teaching changed too. When you miss a word she says it slowly, you say it back, and she breaks it into smaller pieces if you need them. She never says \"wrong\" and never just moves on. There's no cap on new words either: five a day is the pace she offers, and you can always ask for more.",
+      "images": [
+        {
+          "src": "media/web/mitzi-faces.webp",
+          "alt": "Mitzi's twelve faces, all on the same tilted yellow label tag, from curious and happy to sleepy and shy"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Design before code, and a tutor that fits in a pocket",
+      "summary": "Day 1 of a new roadmap: six phases from design to a small group learning with her in April 2027, and no app code until the whole design is signed off. Pocket mode joined the plan, so you can practice with Mitzi on the phone alone, with the same memory and the same due words.",
+      "images": []
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Meta's glasses instead of my own",
+      "summary": "Mitzi is now an iPhone app for Meta Ray-Ban Display glasses, and building my own glasses is parked. Everything that makes her Mitzi is software, so it carries over to any pair. It also fits the plan I already had: the glasses see, hear and show, and the phone does the thinking.",
+      "images": []
+    },
+    {
       "date": "2026-11-25",
-      "title": "Second session with Suki: yesterday's words came back",
-      "summary": "The new tutor prompt worked: review first, then a short list of new words. All four review words came back after one day, three of them with help or a small slip, and I chose between two forms of one verb in my own sentences. The next problem showed up too: Suki reads a transcript, so she can't judge sounds that differ only in length. She now says those words slowly and moves on.",
+      "title": "Second session with Mitzi: yesterday's words came back",
+      "summary": "The new tutor prompt worked: review first, then a short list of new words. All four review words came back after one day, three of them with help or a small slip, and I chose between two forms of one verb in my own sentences. The next problem showed up too: Mitzi reads a transcript, so she can't judge sounds that differ only in length. After that session she said those words slowly and moved on, without judging.",
       "images": []
     },
     {
       "date": "2026-11-24",
       "title": "Speaking only: written Japanese becomes optional",
-      "summary": "These are glasses for speaking, so I won't study kana. Labels use romaji, which read with Spanish vowels lands close to the real sound, and every label comes with audio. The label ladder is now English and romaji, then romaji only, then say it, then use it. A Read mode for signs and menus comes later, so reading becomes the glasses' job.",
+      "summary": "Mitzi is for speaking, so I won't study kana. Labels use romaji, which read with Spanish vowels lands close to the real sound, and every label comes with audio. The label ladder is now English and romaji, then romaji only, then say it, then use it. A Read mode for signs and menus comes later, so reading becomes the glasses' job.",
       "images": []
     },
     {
       "date": "2026-11-24",
-      "title": "First session with Suki",
+      "title": "First session with Mitzi",
       "summary": "Ten minutes as a total beginner, in full sentences from the first object. It was too much too fast: 13 new items, and the longest sentence didn't stick. The tutor prompt now reviews first and adds at most 5 new items. The big finding: she reads a transcript, so pronunciation feedback has to come from the audio itself.",
       "images": []
     },
@@ -37,13 +75,13 @@
     {
       "date": "2026-11-24",
       "title": "The plan: prove the learning before building the hardware",
-      "summary": "Research shows labels on real objects beat flashcards. Mitzi adds labels that fade as you learn, a deck that builds itself from your own home, and Suki, a conversation partner who uses the words you're due to review. Phase 0 set the goal (a 10-minute, mostly-Japanese conversation by 2027-05-24), the success measures and ten risks. Step one is a phone prototype; the glasses come after the method works.",
+      "summary": "Research shows labels on real objects beat flashcards. Mitzi adds labels that fade as you learn, a deck that builds itself from your own home, and a conversation partner who uses the words you're due to review. Phase 0 set the goal (a 10-minute, mostly-Japanese conversation by 2027-05-24), the success measures and ten risks. Step one is a phone prototype; the glasses come after the method works.",
       "images": []
     },
     {
       "date": "2026-11-24",
-      "title": "Why I'm building glasses that teach me Japanese",
-      "summary": "My wife's grandmother speaks Japanese, and her English is limited. I'm learning Japanese from zero so I can talk with her in her own language, and I'm building the glasses that teach me. The project is named after her.",
+      "title": "Why I'm building a tutor that teaches me Japanese",
+      "summary": "My wife's grandmother speaks Japanese, and her English is limited. I'm learning Japanese from zero so I can talk with her in her own language, and I'm building the tutor that teaches me. The project is named after her.",
       "images": []
     }
   ]
